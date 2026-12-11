@@ -158,5 +158,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "证明数域整数环中素元幂之和单位化等价刻画，官方 CI 与 LECK 核验通过，因归档竞态关闭"
+  },
+  {
+    "gap": "L-goldbach-ant-waring-qneg7-k-prime-squares-obstruction",
+    "module": "Conjectures.Goldbach.AntWaringQneg7KPrimeSquaresObstruction",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntWaringQneg7KPrimeSquaresObstruction.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明 O_Q(√-7) 中三奇素元平方和的模 8 剩余类障碍（排除 63/64 剩余类），7.1 秒本地严格编译通过"
   }
 ]
