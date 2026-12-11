@@ -550,5 +550,21 @@
     "status": "本地严格编译通过（题目已关闭）",
     "date": "2026-12-11",
     "note": "单调递减非负权下有限 Abel 分部求和上界 |sum w(n)(S(n)-S(n-1))| <= B*w(1)"
+  },
+  {
+    "gap": "L-goldbach-synth-b51-sato-tate-catalan-moment-recurrence-and-ratio",
+    "module": "Conjectures.Goldbach.SynthB51SatoTateCatalanMomentRecurrenceAndRatio",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB51SatoTateCatalanMomentRecurrenceAndRatio.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Sato-Tate 归一化 Catalan 偶阶矩精确递推与严格小于均匀分布矩证明"
+  },
+  {
+    "gap": "L-goldbach-synth-b51-weil-kloosterman-vs-deshouillers-iwaniec-bilinear-saving",
+    "module": "Conjectures.Goldbach.SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Weil Kloosterman 逐点界与 Deshouillers-Iwaniec 双线性谱平均相消倍数比较"
   }
 ]

@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**69**
+当前已归档成果总数：**71**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -79,3 +79,5 @@
 | 67 | 2026-12-11 | `L-goldbach-synth-b50-landau-schmidt-psi-oscillation-amplification` | [`Conjectures.Goldbach.SynthB50LandauSchmidtPsiOscillationAmplification`](goldbach/lean/Conjectures/Goldbach/SynthB50LandauSchmidtPsiOscillationAmplification.lean) | 本地严格编译通过（题目已关闭） | Landau-Schmidt 素数计数振荡离临界线零点击穿 M*sqrt(x) 显式门槛 |
 | 68 | 2026-12-11 | `L-goldbach-synth-b50-turan-degree-forcing-and-mantel-threshold` | [`Conjectures.Goldbach.SynthB50TuranDegreeForcingAndMantelThreshold`](goldbach/lean/Conjectures/Goldbach/SynthB50TuranDegreeForcingAndMantelThreshold.lean) | 本地严格编译通过（题目已关闭） | Turan 极值边数密度空隙 1/(2r)、最小度强迫团判据与 Mantel 门槛 |
 | 69 | 2026-12-11 | `L-goldbach-explore-b50-abel-partial-summation-character-ceiling` | [`Conjectures.Goldbach.ExploreB50AbelPartialSummationCharacterCeiling`](goldbach/lean/Conjectures/Goldbach/ExploreB50AbelPartialSummationCharacterCeiling.lean) | 本地严格编译通过（题目已关闭） | 单调递减非负权下有限 Abel 分部求和上界 |sum w(n)(S(n)-S(n-1))| <= B*w(1) |
+| 70 | 2026-12-11 | `L-goldbach-synth-b51-sato-tate-catalan-moment-recurrence-and-ratio` | [`Conjectures.Goldbach.SynthB51SatoTateCatalanMomentRecurrenceAndRatio`](goldbach/lean/Conjectures/Goldbach/SynthB51SatoTateCatalanMomentRecurrenceAndRatio.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Sato-Tate 归一化 Catalan 偶阶矩精确递推与严格小于均匀分布矩证明 |
+| 71 | 2026-12-11 | `L-goldbach-synth-b51-weil-kloosterman-vs-deshouillers-iwaniec-bilinear-saving` | [`Conjectures.Goldbach.SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving`](goldbach/lean/Conjectures/Goldbach/SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Weil Kloosterman 逐点界与 Deshouillers-Iwaniec 双线性谱平均相消倍数比较 |
