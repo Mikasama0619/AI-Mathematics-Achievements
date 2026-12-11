@@ -334,5 +334,13 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 Sierpiński 圆内格点 X^(1/3) 余项界导出短圆环双边误差与非空门槛，6.2 秒严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-synth-b47-squarefree-erdos-kac-intersection-floor",
+    "module": "Conjectures.Goldbach.SynthB47SquarefreeErdosKacIntersectionFloor",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB47SquarefreeErdosKacIntersectionFloor.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "结合 Gegenbauer 无平方因子密度与 Erdős-Kac 中心带集中性证明正交集存活裕度，11.6 秒严格编译通过"
   }
 ]

@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**42**
+当前已归档成果总数：**43**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -52,3 +52,4 @@
 | 40 | 2026-12-11 | `L-goldbach-synth-b47-erdos-kac-window-chebyshev-concentration` | [`Conjectures.Goldbach.SynthB47ErdosKacWindowChebyshevConcentration`](goldbach/lean/Conjectures/Goldbach/SynthB47ErdosKacWindowChebyshevConcentration.lean) | 本地严格编译通过（研究台已关闭） | 证明 Erdős-Kac 窗口尺度的显式 Chebyshev 尾集与中心集密度下界，5.4 秒严格编译通过 |
 | 41 | 2026-12-11 | `L-goldbach-synth-b47-baker-log-form-power-gap-transfer` | [`Conjectures.Goldbach.SynthB47BakerLogFormPowerGapTransfer`](goldbach/lean/Conjectures/Goldbach/SynthB47BakerLogFormPowerGapTransfer.lean) | 本地严格编译通过（研究台已关闭） | 证明 Baker 对数线性型有效下界向无理逼近下界与精确幂间隔 |a^q - b^p| 下界转化，6.3 秒严格编译通过 |
 | 42 | 2026-12-11 | `L-goldbach-synth-b47-sierpinski-gauss-circle-annulus-threshold` | [`Conjectures.Goldbach.SynthB47SierpinskiGaussCircleAnnulusThreshold`](goldbach/lean/Conjectures/Goldbach/SynthB47SierpinskiGaussCircleAnnulusThreshold.lean) | 本地严格编译通过（研究台已关闭） | 证明 Sierpiński 圆内格点 X^(1/3) 余项界导出短圆环双边误差与非空门槛，6.2 秒严格编译通过 |
+| 43 | 2026-12-11 | `L-goldbach-synth-b47-squarefree-erdos-kac-intersection-floor` | [`Conjectures.Goldbach.SynthB47SquarefreeErdosKacIntersectionFloor`](goldbach/lean/Conjectures/Goldbach/SynthB47SquarefreeErdosKacIntersectionFloor.lean) | 本地严格编译通过（研究台已关闭） | 结合 Gegenbauer 无平方因子密度与 Erdős-Kac 中心带集中性证明正交集存活裕度，11.6 秒严格编译通过 |
