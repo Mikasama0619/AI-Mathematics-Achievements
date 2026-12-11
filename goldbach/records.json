@@ -478,5 +478,13 @@
     "status": "本地严格编译通过（题目已关闭）",
     "date": "2026-12-11",
     "note": "3 不整除 2n 时哥德巴赫素数间距必为 6 的倍数且至少为 6"
+  },
+  {
+    "gap": "L-goldbach-synth-b49-erdos-heilbronn-distinct-sumset-floor",
+    "module": "Conjectures.Goldbach.SynthB49ErdosHeilbronnDistinctSumsetFloor",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB49ErdosHeilbronnDistinctSumsetFloor.lean",
+    "status": "官方 ACCEPTED (+2 分)",
+    "date": "2026-12-11",
+    "note": "Erdos-Heilbronn 互异和集对角剔除亏损界与完全覆盖门槛"
   }
 ]
