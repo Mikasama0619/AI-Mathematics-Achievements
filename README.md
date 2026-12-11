@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**72**
+当前已归档成果总数：**73**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -82,3 +82,4 @@
 | 70 | 2026-12-11 | `L-goldbach-synth-b51-sato-tate-catalan-moment-recurrence-and-ratio` | [`Conjectures.Goldbach.SynthB51SatoTateCatalanMomentRecurrenceAndRatio`](goldbach/lean/Conjectures/Goldbach/SynthB51SatoTateCatalanMomentRecurrenceAndRatio.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Sato-Tate 归一化 Catalan 偶阶矩精确递推与严格小于均匀分布矩证明 |
 | 71 | 2026-12-11 | `L-goldbach-synth-b51-weil-kloosterman-vs-deshouillers-iwaniec-bilinear-saving` | [`Conjectures.Goldbach.SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving`](goldbach/lean/Conjectures/Goldbach/SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Weil Kloosterman 逐点界与 Deshouillers-Iwaniec 双线性谱平均相消倍数比较 |
 | 72 | 2026-12-11 | `L-goldbach-synth-b52-montgomery-gue-sinc-repulsion-gap` | [`Conjectures.Goldbach.SynthB52MontgomeryGueSincRepulsionGap`](goldbach/lean/Conjectures/Goldbach/SynthB52MontgomeryGueSincRepulsionGap.lean) | 本地严格编译通过（题目已关闭） | Montgomery GUE 零点排斥核 R2(u) 全局 [0,1] 界与短尺度 (pi*u)^2/3 二次消失界 |
+| 73 | 2026-12-11 | `L-goldbach-synth-b53-hardy-littlewood-singular-series-factor-amplification` | [`Conjectures.Goldbach.SynthB53HardyLittlewoodSingularSeriesFactorAmplification`](goldbach/lean/Conjectures/Goldbach/SynthB53HardyLittlewoodSingularSeriesFactorAmplification.lean) | 本地严格编译通过（题目已关闭） | Hardy-Littlewood 奇异级数奇素因子放大因子 A(S) 的加性盈余下界与 2^|S| 上界 |
