@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**37**
+当前已归档成果总数：**42**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -47,3 +47,8 @@
 | 35 | 2026-12-11 | `L-goldbach-synth-halasz-pretentious-distance-triangle-inequality` | [`Conjectures.Goldbach.SynthHalaszPretentiousDistanceTriangleInequality`](goldbach/lean/Conjectures/Goldbach/SynthHalaszPretentiousDistanceTriangleInequality.lean) | 官方 ACCEPTED (+2分) | 证明有限素数集上 Halász-Granville-Soundararajan 伪装距离的精确欧氏 L^2 表达与三角不等式，官方核验通过入账 +2 分 |
 | 36 | 2026-12-11 | `L-goldbach-synth-lichtman-pascadi-gln-density-exceptional-budget` | [`Conjectures.Goldbach.SynthLichtmanPascadiGlnDensityExceptionalBudget`](goldbach/lean/Conjectures/Goldbach/SynthLichtmanPascadiGlnDensityExceptionalBudget.lean) | 官方 ACCEPTED (+2分) | 证明 Lichtman-Pascadi 谱密度与 Kuznetsov 权重耦合在 X = Q^A 处的精确相变与端点界，官方权威终审入账 +2 分 |
 | 37 | 2026-12-11 | `L-goldbach-synth-daboussi-cauchy-bilinear-cancellation-budget` | [`Conjectures.Goldbach.SynthDaboussiCauchyBilinearCancellationBudget`](goldbach/lean/Conjectures/Goldbach/SynthDaboussiCauchyBilinearCancellationBudget.lean) | 官方 ACCEPTED (+2分) | 证明 Daboussi (1975) 双线性 Cauchy-Schwarz 预算在 K >= 1/delta 下的 sqrt(2*delta) 节省界，官方核验通过入账 +2 分 |
+| 38 | 2026-12-11 | `L-goldbach-synth-b47-ruzsa-distance-symmetry-and-triangle` | [`Conjectures.Goldbach.SynthB47RuzsaDistanceSymmetryAndTriangle`](goldbach/lean/Conjectures/Goldbach/SynthB47RuzsaDistanceSymmetryAndTriangle.lean) | 官方 ACCEPTED (+2分) | 证明有限整数集 Ruzsa 距离的精确对称性、非负性与三角不等式，官方主归档入账 +2 分（published_sha: 3554fea3） |
+| 39 | 2026-12-11 | `L-goldbach-synth-b47-farey-major-arc-disjointness-and-measure` | [`Conjectures.Goldbach.SynthB47FareyMajorArcDisjointnessAndMeasure`](goldbach/lean/Conjectures/Goldbach/SynthB47FareyMajorArcDisjointnessAndMeasure.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 Farey 间隔下界 1/Q^2、主弧互斥判据与 Euler 总测度上界 2*delta*Q^2，官方 CI 与 LECK 核验通过 |
+| 40 | 2026-12-11 | `L-goldbach-synth-b47-erdos-kac-window-chebyshev-concentration` | [`Conjectures.Goldbach.SynthB47ErdosKacWindowChebyshevConcentration`](goldbach/lean/Conjectures/Goldbach/SynthB47ErdosKacWindowChebyshevConcentration.lean) | 本地严格编译通过（研究台已关闭） | 证明 Erdős-Kac 窗口尺度的显式 Chebyshev 尾集与中心集密度下界，5.4 秒严格编译通过 |
+| 41 | 2026-12-11 | `L-goldbach-synth-b47-baker-log-form-power-gap-transfer` | [`Conjectures.Goldbach.SynthB47BakerLogFormPowerGapTransfer`](goldbach/lean/Conjectures/Goldbach/SynthB47BakerLogFormPowerGapTransfer.lean) | 本地严格编译通过（研究台已关闭） | 证明 Baker 对数线性型有效下界向无理逼近下界与精确幂间隔 |a^q - b^p| 下界转化，6.3 秒严格编译通过 |
+| 42 | 2026-12-11 | `L-goldbach-synth-b47-sierpinski-gauss-circle-annulus-threshold` | [`Conjectures.Goldbach.SynthB47SierpinskiGaussCircleAnnulusThreshold`](goldbach/lean/Conjectures/Goldbach/SynthB47SierpinskiGaussCircleAnnulusThreshold.lean) | 本地严格编译通过（研究台已关闭） | 证明 Sierpiński 圆内格点 X^(1/3) 余项界导出短圆环双边误差与非空门槛，6.2 秒严格编译通过 |
