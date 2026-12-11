@@ -86,5 +86,13 @@
     "status": "官方 ACCEPTED (+3分)",
     "date": "2026-12-11",
     "note": "虚二次整环 Z[(1+sqrt(-11))/2] 范数正定配方与单位群"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg7-norm-posdef-and-units",
+    "module": "Conjectures.Goldbach.AntQneg7NormPosdefAndUnits",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg7NormPosdefAndUnits.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "虚二次整环 Z[(1+sqrt(-7))/2] 范数正定配方与单位群"
   }
 ]
