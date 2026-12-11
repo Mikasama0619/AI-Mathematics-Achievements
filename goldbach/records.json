@@ -606,5 +606,37 @@
     "status": "本地严格编译通过（题目已关闭）",
     "date": "2026-12-11",
     "note": "Bourgain-Demeter-Guth 临界指数 k(k+1) 与华罗庚 2^k 阈值在 k=5 的精确交叉"
+  },
+  {
+    "gap": "L-goldbach-synth-b53-brun-titchmarsh-bv-eh-rich-class-gate",
+    "module": "Conjectures.Goldbach.SynthB53BrunTitchmarshBvEhRichClassGate",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB53BrunTitchmarshBvEhRichClassGate.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "BV 边界 alpha=1/2 比值 4、对数压缩 BT < x/q 与 1/7 富集剩余类正比例下界"
+  },
+  {
+    "gap": "L-goldbach-explore-b53-coprime-residue-average-pigeonhole-max-min",
+    "module": "Conjectures.Goldbach.ExploreB53CoprimeResidueAveragePigeonholeMaxMin",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreB53CoprimeResidueAveragePigeonholeMaxMin.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "Finset 逆 Markov 定理：一致上界 U 强迫 (1-gamma)/(U/pi_bar - gamma) 富集类比例"
+  },
+  {
+    "gap": "L-goldbach-synth-b53-selberg-sieve-2-over-log-vs-trivial-totient-saving",
+    "module": "Conjectures.Goldbach.SynthB53SelbergSieve2OverLogVsTrivialTotientSaving",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB53SelbergSieve2OverLogVsTrivialTotientSaving.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "Brun-Titchmarsh 严格优于平凡同余类计数 x/q 的精确对数阈值"
+  },
+  {
+    "gap": "L-goldbach-synth-b53-waring-wooley-log-vs-classical-2-pow-k-gap",
+    "module": "Conjectures.Goldbach.SynthB53WaringWooleyLogVsClassical2PowKGap",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB53WaringWooleyLogVsClassical2PowKGap.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "k >= 5 时 Waring 圆法变量数 Wooley < BDG < 华罗庚严格三层不等式链"
   }
 ]

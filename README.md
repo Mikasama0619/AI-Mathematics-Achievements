@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**76**
+当前已归档成果总数：**80**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -86,3 +86,7 @@
 | 74 | 2026-12-11 | `L-goldbach-explore-b53-mobius-sieve-parity-signed-weight-split` | [`Conjectures.Goldbach.ExploreB53MobiusSieveParitySignedWeightSplit`](goldbach/lean/Conjectures/Goldbach/ExploreB53MobiusSieveParitySignedWeightSplit.lean) | 本地严格编译通过（题目已关闭） | 有限集奇偶劈分与带符号 Mobius/Liouville 偏差反演恒等式 |
 | 75 | 2026-12-11 | `L-goldbach-synth-b53-brun-titchmarsh-factor-2-vs-prime-number-theorem` | [`Conjectures.Goldbach.SynthB53BrunTitchmarshFactor2VsPrimeNumberTheorem`](goldbach/lean/Conjectures/Goldbach/SynthB53BrunTitchmarshFactor2VsPrimeNumberTheorem.lean) | 本地严格编译通过（题目已关闭） | q = x^alpha 处 Brun-Titchmarsh 相对算术级数素数定理主项精确比 2/(1-alpha) |
 | 76 | 2026-12-11 | `L-goldbach-synth-b53-bdg-vinogradov-k-kplus1-vs-hua-2-pow-k-crossover` | [`Conjectures.Goldbach.SynthB53BdgVinogradovKKplus1VsHua2PowKCrossover`](goldbach/lean/Conjectures/Goldbach/SynthB53BdgVinogradovKKplus1VsHua2PowKCrossover.lean) | 本地严格编译通过（题目已关闭） | Bourgain-Demeter-Guth 临界指数 k(k+1) 与华罗庚 2^k 阈值在 k=5 的精确交叉 |
+| 77 | 2026-12-11 | `L-goldbach-synth-b53-brun-titchmarsh-bv-eh-rich-class-gate` | [`Conjectures.Goldbach.SynthB53BrunTitchmarshBvEhRichClassGate`](goldbach/lean/Conjectures/Goldbach/SynthB53BrunTitchmarshBvEhRichClassGate.lean) | 本地严格编译通过（题目已关闭） | BV 边界 alpha=1/2 比值 4、对数压缩 BT < x/q 与 1/7 富集剩余类正比例下界 |
+| 78 | 2026-12-11 | `L-goldbach-explore-b53-coprime-residue-average-pigeonhole-max-min` | [`Conjectures.Goldbach.ExploreB53CoprimeResidueAveragePigeonholeMaxMin`](goldbach/lean/Conjectures/Goldbach/ExploreB53CoprimeResidueAveragePigeonholeMaxMin.lean) | 本地严格编译通过（题目已关闭） | Finset 逆 Markov 定理：一致上界 U 强迫 (1-gamma)/(U/pi_bar - gamma) 富集类比例 |
+| 79 | 2026-12-11 | `L-goldbach-synth-b53-selberg-sieve-2-over-log-vs-trivial-totient-saving` | [`Conjectures.Goldbach.SynthB53SelbergSieve2OverLogVsTrivialTotientSaving`](goldbach/lean/Conjectures/Goldbach/SynthB53SelbergSieve2OverLogVsTrivialTotientSaving.lean) | 本地严格编译通过（题目已关闭） | Brun-Titchmarsh 严格优于平凡同余类计数 x/q 的精确对数阈值 |
+| 80 | 2026-12-11 | `L-goldbach-synth-b53-waring-wooley-log-vs-classical-2-pow-k-gap` | [`Conjectures.Goldbach.SynthB53WaringWooleyLogVsClassical2PowKGap`](goldbach/lean/Conjectures/Goldbach/SynthB53WaringWooleyLogVsClassical2PowKGap.lean) | 本地严格编译通过（题目已关闭） | k >= 5 时 Waring 圆法变量数 Wooley < BDG < 华罗庚严格三层不等式链 |
