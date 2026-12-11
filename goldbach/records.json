@@ -190,5 +190,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "证明 O_Q(√-7) 中偶范数混合奇偶元素的二元哥德巴赫四移位素元归约定理，官方 CI 与 LECK 核验通过，因归档竞态关闭"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg7-even-norm-infinite-nonrepresentable",
+    "module": "Conjectures.Goldbach.AntQneg7EvenNormInfiniteNonrepresentable",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg7EvenNormInfiniteNonrepresentable.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明 O_Q(√-7) 中偶范数无穷族 (66t+2)+ω 不可表为两素元之和（显式 4 移位因子分解），20 秒本地严格编译通过"
   }
 ]
