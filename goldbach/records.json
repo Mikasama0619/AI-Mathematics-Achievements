@@ -102,5 +102,13 @@
     "status": "官方 ACCEPTED (+5分)",
     "date": "2026-12-11",
     "note": "虚二次整环 Z[sqrt(-5)] 中 2 与 3 不可约但非素元"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg11-boundary-line-mod-three-obstruction",
+    "module": "Conjectures.Goldbach.AntQneg11BoundaryLineModThreeObstruction",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg11BoundaryLineModThreeObstruction.lean",
+    "status": "官方 ACCEPTED (+7分)",
+    "date": "2026-12-11",
+    "note": "证明 O_Q(√-11) 中边界线模 3 障碍定理，官方权威核验通过入账 +7 分"
   }
 ]
