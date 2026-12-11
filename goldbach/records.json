@@ -9,7 +9,10 @@
     "lines": 28,
     "difficulty": "基础",
     "title_zh": "加性能量与表法数 L² Cauchy-Schwarz 下界",
-    "title_en": "Additive Energy & Representation L² Cauchy-Schwarz Lower Bound"
+    "title_en": "Additive Energy & Representation L² Cauchy-Schwarz Lower Bound",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Sumset representation mass conservation and Cauchy-Schwarz additive energy lower bound"
   },
   {
     "gap": "L-goldbach-explore-brun-titchmarsh-sum-over-moduli-reciprocal-totient",
@@ -21,7 +24,10 @@
     "lines": 43,
     "difficulty": "简易",
     "title_zh": "Brun-Titchmarsh 模族求和与欧拉函数倒数转换",
-    "title_en": "Brun-Titchmarsh Sum over Moduli & Reciprocal Totient Transfer"
+    "title_en": "Brun-Titchmarsh Sum over Moduli & Reciprocal Totient Transfer",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Brun-Titchmarsh summation over moduli and reciprocal Euler totient transfer"
   },
   {
     "gap": "L-goldbach-explore-page-siegel-zero-repulsion-exclusion-interval",
@@ -33,7 +39,10 @@
     "lines": 46,
     "difficulty": "简易",
     "title_zh": "Page Siegel 零点排斥与禁区对数幂节省",
-    "title_en": "Page Siegel-Zero Repulsion & Exclusion Interval Log-Power Saving"
+    "title_en": "Page Siegel-Zero Repulsion & Exclusion Interval Log-Power Saving",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Page zero-free region converted to explicit Siegel-Walfisz log-power savings"
   },
   {
     "gap": "L-goldbach-explore-smooth-rough-dickman-complement-conservation",
@@ -45,7 +54,10 @@
     "lines": 32,
     "difficulty": "简易",
     "title_zh": "光滑数与粗糙数 Dickman 互补基数守恒",
-    "title_en": "Smooth-Rough Dickman Complement Cardinality Conservation"
+    "title_en": "Smooth-Rough Dickman Complement Cardinality Conservation",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Disjointness of y-smooth and y-rough subsets and mixed-shell cardinality conservation"
   },
   {
     "gap": "L-goldbach-explore-tatuzawa-effective-siegel-dichotomy-exception",
@@ -57,7 +69,10 @@
     "lines": 44,
     "difficulty": "简易",
     "title_zh": "Tatuzawa 有效 Siegel 零点二分与至多一例外模",
-    "title_en": "Tatuzawa Effective Siegel Dichotomy & Single-Exception Modulus"
+    "title_en": "Tatuzawa Effective Siegel Dichotomy & Single-Exception Modulus",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Tatuzawa isolation of at most one exceptional modulus with effective lower bound"
   },
   {
     "gap": "L-goldbach-synth-burgess-vs-polya-vinogradov-short-sum-crossover",
@@ -69,7 +84,10 @@
     "lines": 39,
     "difficulty": "简易",
     "title_zh": "Burgess 界与 Pólya-Vinogradov 短特征和交叉窗口",
-    "title_en": "Burgess vs. Pólya-Vinogradov Short Character Sum Crossover"
+    "title_en": "Burgess vs. Pólya-Vinogradov Short Character Sum Crossover",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Crossover window between Burgess and Pólya-Vinogradov short character sums"
   },
   {
     "gap": "L-goldbach-synth-motohashi-vs-mv-brun-titchmarsh-strict-improvement",
@@ -81,7 +99,10 @@
     "lines": 21,
     "difficulty": "基础",
     "title_zh": "Motohashi 与 Montgomery-Vaughan Brun-Titchmarsh 严格改进",
-    "title_en": "Motohashi vs. Montgomery-Vaughan Brun-Titchmarsh Strict Improvement"
+    "title_en": "Motohashi vs. Montgomery-Vaughan Brun-Titchmarsh Strict Improvement",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Exact constant difference and ratio between Motohashi and Montgomery-Vaughan bounds"
   },
   {
     "gap": "L-goldbach-synth-sum-product-exponent-hierarchy-elekes-solymosi-rudnev",
@@ -93,7 +114,10 @@
     "lines": 12,
     "difficulty": "基础",
     "title_zh": "Elekes–Solymosi–Rudnev 和积指数阶梯",
-    "title_en": "Elekes–Solymosi–Rudnev Sum-Product Exponent Hierarchy"
+    "title_en": "Elekes–Solymosi–Rudnev Sum-Product Exponent Hierarchy",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Sum-product exponent hierarchy across Elekes, Solymosi, and Rudnev-Stevens"
   },
   {
     "gap": "L-goldbach-ant-ok-unit-scaling-binary-prime-sum",
@@ -105,7 +129,10 @@
     "lines": 28,
     "difficulty": "基础",
     "title_zh": "数域整数环单位放缩下的二元素元和定理",
-    "title_en": "Unit-Scaling Binary Prime Sum in Algebraic Integer Rings O_K"
+    "title_en": "Unit-Scaling Binary Prime Sum in Algebraic Integer Rings O_K",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "官方 ACCEPTED (+2分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Unit scaling preserves binary prime-element sums in algebraic integer rings O_K"
   },
   {
     "gap": "L-goldbach-ant-zsqrt3-no-norm-neg-one-and-fund-unit",
@@ -117,7 +144,10 @@
     "lines": 33,
     "difficulty": "简易",
     "title_zh": "实二次整环 ℤ[√3] 无范数 -1 元与基本单位定理",
-    "title_en": "Absence of Norm -1 Elements & Fundamental Unit in ℤ[√3]"
+    "title_en": "Absence of Norm -1 Elements & Fundamental Unit in ℤ[√3]",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "No norm -1 elements and fundamental unit 2+√3 in real quadratic ring ℤ[√3]"
   },
   {
     "gap": "L-goldbach-ant-qneg11-norm-posdef-and-units",
@@ -129,7 +159,10 @@
     "lines": 55,
     "difficulty": "简易",
     "title_zh": "虚二次整环 ℤ[(1+√-11)/2] 范数正定性与单位群",
-    "title_en": "Norm Positive-Definiteness & Unit Group in O_ℚ(√-11)"
+    "title_en": "Norm Positive-Definiteness & Unit Group in O_ℚ(√-11)",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+3分) / Official ACCEPTED (+3 pts)",
+    "note_en": "Positive-definite norm form and unit group of ℤ[(1+√-11)/2]"
   },
   {
     "gap": "L-goldbach-ant-qneg7-norm-posdef-and-units",
@@ -141,7 +174,10 @@
     "lines": 55,
     "difficulty": "简易",
     "title_zh": "虚二次整环 ℤ[(1+√-7)/2] 范数正定性与单位群",
-    "title_en": "Norm Positive-Definiteness & Unit Group in O_ℚ(√-7)"
+    "title_en": "Norm Positive-Definiteness & Unit Group in O_ℚ(√-7)",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Positive-definite norm form and unit group of ℤ[(1+√-7)/2]"
   },
   {
     "gap": "L-goldbach-ant-zneg5-two-three-irreducible-not-prime",
@@ -153,7 +189,10 @@
     "lines": 109,
     "difficulty": "普通",
     "title_zh": "虚二次整环 ℤ[√-5] 中 2 与 3 不可约而非素元",
-    "title_en": "Irreducibility Without Primality of 2 and 3 in ℤ[√-5]"
+    "title_en": "Irreducibility Without Primality of 2 and 3 in ℤ[√-5]",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+5分) / Official ACCEPTED (+5 pts)",
+    "note_en": "2 and 3 are irreducible but not prime in imaginary quadratic ring ℤ[√-5]"
   },
   {
     "gap": "L-goldbach-ant-qneg11-boundary-line-mod-three-obstruction",
@@ -165,7 +204,10 @@
     "lines": 73,
     "difficulty": "普通",
     "title_zh": "O_ℚ(√-11) 边界线模 3 哥德巴赫障碍定理",
-    "title_en": "Boundary-Line Mod-3 Goldbach Obstruction in O_ℚ(√-11)"
+    "title_en": "Boundary-Line Mod-3 Goldbach Obstruction in O_ℚ(√-11)",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+7分) / Official ACCEPTED (+7 pts)",
+    "note_en": "Boundary-line mod-3 Goldbach obstruction in O_ℚ(√-11)"
   },
   {
     "gap": "L-goldbach-ant-qneg11-quadrant-binary-counterexample-19-42",
@@ -177,7 +219,10 @@
     "lines": 203,
     "difficulty": "困难",
     "title_zh": "O_ℚ(√-11) 第一象限 (19, 42) 二元哥德巴赫反例",
-    "title_en": "First-Quadrant Binary Goldbach Counterexample (19, 42) in O_ℚ(√-11)"
+    "title_en": "First-Quadrant Binary Goldbach Counterexample (19, 42) in O_ℚ(√-11)",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED (+9分) / Official ACCEPTED (+9 pts)",
+    "note_en": "(19, 42) in the first quadrant of O_ℚ(√-11) cannot be written as a sum of two first-quadrant primes"
   },
   {
     "gap": "L-goldbach-ant-qneg11-primes-in-all-nonzero-parities",
@@ -189,7 +234,10 @@
     "lines": 110,
     "difficulty": "普通",
     "title_zh": "O_ℚ(√-11) 全非零奇偶类素元存在性定理",
-    "title_en": "Existence of Primes in All Nonzero Parity Classes in O_ℚ(√-11)"
+    "title_en": "Existence of Primes in All Nonzero Parity Classes in O_ℚ(√-11)",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Existence of prime elements in all three nonzero parity classes in O_ℚ(√-11)"
   },
   {
     "gap": "L-goldbach-ant-zneg2-odd-re-binary-reduction",
@@ -201,7 +249,10 @@
     "lines": 157,
     "difficulty": "困难",
     "title_zh": "ℤ[√-2] 实部奇数二元哥德巴赫归约定理",
-    "title_en": "Odd-Real-Part Binary Goldbach Reduction in ℤ[√-2]"
+    "title_en": "Odd-Real-Part Binary Goldbach Reduction in ℤ[√-2]",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Binary Goldbach reduction theorem for elements with odd real part in ℤ[√-2]"
   },
   {
     "gap": "L-goldbach-ant-okpoly-eisenstein-monic-degree-n-split",
@@ -213,7 +264,10 @@
     "lines": 58,
     "difficulty": "普通",
     "title_zh": "Eisenstein 判别法首一 n 次多项式双不可约拆分",
-    "title_en": "Eisenstein Monic Degree-n Binary Irreducible Split in O_K[X]"
+    "title_en": "Eisenstein Monic Degree-n Binary Irreducible Split in O_K[X]",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Binary irreducible split of monic degree-n polynomials via Eisenstein's criterion"
   },
   {
     "gap": "L-goldbach-ant-okpoly-pollack-equal-degree-two-irreducibles",
@@ -225,7 +279,10 @@
     "lines": 372,
     "difficulty": "极难",
     "title_zh": "Pollack 等次双不可约多项式和定理",
-    "title_en": "Pollack Equal-Degree Two-Irreducibles Sum Theorem in O_K[X]"
+    "title_en": "Pollack Equal-Degree Two-Irreducibles Sum Theorem in O_K[X]",
+    "difficulty_en": "Very Hard",
+    "status_bilingual": "官方 ACCEPTED (+13分) / Official ACCEPTED (+13 pts)",
+    "note_en": "Pollack-style equal-degree sum of two irreducible polynomials over O_K[X]"
   },
   {
     "gap": "L-goldbach-ant-ok-prime-power-unit-sum-iff",
@@ -237,7 +294,10 @@
     "lines": 141,
     "difficulty": "困难",
     "title_zh": "数域整数环素元幂和单位化等价定理",
-    "title_en": "Prime-Power Unit-Sum Equivalence in Algebraic Integer Rings O_K"
+    "title_en": "Prime-Power Unit-Sum Equivalence in Algebraic Integer Rings O_K",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Unit-normalized equivalence characterization for sums of prime powers in O_K"
   },
   {
     "gap": "L-goldbach-ant-waring-qneg7-k-prime-squares-obstruction",
@@ -249,7 +309,10 @@
     "lines": 112,
     "difficulty": "普通",
     "title_zh": "O_ℚ(√-7) 三素元平方和 Waring 模 8 障碍",
-    "title_en": "Waring Prime-Squares Mod-8 Obstruction in O_ℚ(√-7)"
+    "title_en": "Waring Prime-Squares Mod-8 Obstruction in O_ℚ(√-7)",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Mod-8 residue obstruction for sums of three odd prime squares in O_ℚ(√-7) (excludes 63/64 classes)"
   },
   {
     "gap": "L-goldbach-ant-zneg5-odd-class-infinite-irreducible-sums",
@@ -261,7 +324,10 @@
     "lines": 323,
     "difficulty": "极难",
     "title_zh": "ℤ[√-5] 奇范数无穷不可约元和反例族定理",
-    "title_en": "Infinite Odd-Norm Irreducible-Sum Non-Prime Family in ℤ[√-5]"
+    "title_en": "Infinite Odd-Norm Irreducible-Sum Non-Prime Family in ℤ[√-5]",
+    "difficulty_en": "Very Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Infinitely many odd-norm elements in ℤ[√-5] representable as two irreducibles but not two primes"
   },
   {
     "gap": "L-goldbach-ant-qneg11-ternary-boundary-lines-mod-three",
@@ -273,7 +339,10 @@
     "lines": 122,
     "difficulty": "困难",
     "title_zh": "O_ℚ(√-11) 三元哥德巴赫边界线模 3 障碍",
-    "title_en": "Ternary Goldbach Boundary-Line Mod-3 Obstruction in O_ℚ(√-11)"
+    "title_en": "Ternary Goldbach Boundary-Line Mod-3 Obstruction in O_ℚ(√-11)",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Ternary Goldbach mod-3 obstruction along horizontal lines b=3 and b=4 in O_ℚ(√-11)"
   },
   {
     "gap": "L-goldbach-ant-qneg7-mixed-parity-four-shift-reduction",
@@ -285,7 +354,10 @@
     "lines": 249,
     "difficulty": "困难",
     "title_zh": "O_ℚ(√-7) 混合奇偶二元哥德巴赫四移位归约",
-    "title_en": "Mixed-Parity Four-Shift Binary Goldbach Reduction in O_ℚ(√-7)"
+    "title_en": "Mixed-Parity Four-Shift Binary Goldbach Reduction in O_ℚ(√-7)",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Four-shift binary Goldbach reduction for even-norm mixed-parity elements in O_ℚ(√-7)"
   },
   {
     "gap": "L-goldbach-ant-qneg7-even-norm-infinite-nonrepresentable",
@@ -297,7 +369,10 @@
     "lines": 221,
     "difficulty": "困难",
     "title_zh": "O_ℚ(√-7) 偶范数无穷不可表素元和族定理",
-    "title_en": "Infinite Even-Norm Non-Representable Family in O_ℚ(√-7)"
+    "title_en": "Infinite Even-Norm Non-Representable Family in O_ℚ(√-7)",
+    "difficulty_en": "Hard",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Infinite even-norm family (66t+2)+ω non-representable as two primes in O_ℚ(√-7)"
   },
   {
     "gap": "L-goldbach-ant-okpoly-lemos-araujo-half-integer-monic",
@@ -309,7 +384,10 @@
     "lines": 822,
     "difficulty": "极难",
     "title_zh": "Lemos–de Araújo 半整数虚二次域首一多项式哥德巴赫主定理",
-    "title_en": "Lemos–de Araújo Half-Integer Imaginary Quadratic Monic Polynomial Goldbach Theorem"
+    "title_en": "Lemos–de Araújo Half-Integer Imaginary Quadratic Monic Polynomial Goldbach Theorem",
+    "difficulty_en": "Very Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "823-line elementary proof of Lemos–de Araújo (2017): every monic deg ≥ 2 polynomial over ℤ[(1+√(1-4m))/2][X] is a sum of two monic irreducibles"
   },
   {
     "gap": "L-goldbach-synth-nagura-to-ramanujan-prime-dyadic-shell-transfer",
@@ -321,7 +399,10 @@
     "lines": 35,
     "difficulty": "简易",
     "title_zh": "Nagura 短区间素数定理向 Ramanujan 二进壳层转移",
-    "title_en": "Nagura Short-Interval Prime Theorem to Ramanujan Dyadic Shell Transfer"
+    "title_en": "Nagura Short-Interval Prime Theorem to Ramanujan Dyadic Shell Transfer",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Transfer from Nagura's multiplicative short-interval prime theorem to Ramanujan dyadic shells"
   },
   {
     "gap": "L-goldbach-synth-kneser-stabilizer-exceptional-set-sandwich",
@@ -333,7 +414,10 @@
     "lines": 44,
     "difficulty": "简易",
     "title_zh": "Kneser 稳定子群例外余集三明治界",
-    "title_en": "Kneser Stabilizer Subgroup Exceptional-Set Sandwich Bound"
+    "title_en": "Kneser Stabilizer Subgroup Exceptional-Set Sandwich Bound",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Kneser stabilizer subgroup exceptional-complement sandwich bound in finite abelian groups"
   },
   {
     "gap": "L-goldbach-explore-erdos-fuchs-representation-variance-doubling",
@@ -345,7 +429,10 @@
     "lines": 52,
     "difficulty": "简易",
     "title_zh": "Erdős-Fuchs 表法数方差倍增恒等式与 Popoviciu 界",
-    "title_en": "Erdős-Fuchs Representation Variance Doubling & Popoviciu Bound"
+    "title_en": "Erdős-Fuchs Representation Variance Doubling & Popoviciu Bound",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+3分) / Official ACCEPTED (+3 pts)",
+    "note_en": "Exact variance doubling identity for finite sumset pairs and Popoviciu upper bound"
   },
   {
     "gap": "L-goldbach-synth-ramanujan-sum-euler-product-singular-series",
@@ -357,7 +444,10 @@
     "lines": 183,
     "difficulty": "困难",
     "title_zh": "Ramanujan 三角和与哥德巴赫奇异级数欧拉乘积分解",
-    "title_en": "Ramanujan Sum & Goldbach Singular Series Euler Product Decomposition"
+    "title_en": "Ramanujan Sum & Goldbach Singular Series Euler Product Decomposition",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED (+4分) / Official ACCEPTED (+4 pts)",
+    "note_en": "Euler product decomposition and odd-vanishing law for squarefree-truncated Ramanujan sums and Goldbach singular series"
   },
   {
     "gap": "L-goldbach-synth-freiman-3k4-vs-additive-energy-dichotomy",
@@ -369,7 +459,10 @@
     "lines": 67,
     "difficulty": "普通",
     "title_zh": "Freiman 3k-4 定理与加性能量二分律",
-    "title_en": "Freiman 3k-4 Threshold vs. Additive Energy Dichotomy"
+    "title_en": "Freiman 3k-4 Threshold vs. Additive Energy Dichotomy",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+4分) / Official ACCEPTED (+4 pts)",
+    "note_en": "Freiman 3k-4 small-doubling threshold and exact additive energy dichotomy"
   },
   {
     "gap": "L-goldbach-synth-divisor-square-to-shifted-convolution-cauchy-ceiling",
@@ -381,7 +474,10 @@
     "lines": 94,
     "difficulty": "普通",
     "title_zh": "Ramanujan-Wilson 除数平方和至移位卷积 Cauchy 上界",
-    "title_en": "Ramanujan-Wilson Divisor Square Sum to Shifted Convolution Cauchy Ceiling"
+    "title_en": "Ramanujan-Wilson Divisor Square Sum to Shifted Convolution Cauchy Ceiling",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Uniform shifted-convolution upper bound coupling Ramanujan-Wilson divisor square sum with Cauchy-Schwarz"
   },
   {
     "gap": "L-goldbach-synth-kim-sarnak-7over64-to-selberg-exceptional-gap",
@@ -393,7 +489,10 @@
     "lines": 14,
     "difficulty": "基础",
     "title_zh": "Kim-Sarnak 7/64 界与 Selberg 例外特征值间隙",
-    "title_en": "Kim-Sarnak 7/64 Bound to Selberg Exceptional Eigenvalue Gap"
+    "title_en": "Kim-Sarnak 7/64 Bound to Selberg Exceptional Eigenvalue Gap",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Kim-Sarnak 7/64 bound yielding Maass eigenvalue lower bound 975/4096 > 9/40 and bilinear saving threshold"
   },
   {
     "gap": "L-goldbach-synth-halasz-montgomery-large-values-duality-crossover",
@@ -405,7 +504,10 @@
     "lines": 17,
     "difficulty": "基础",
     "title_zh": "Halász-Montgomery 大值法对偶交叉界",
-    "title_en": "Halász-Montgomery Large-Values Duality Crossover"
+    "title_en": "Halász-Montgomery Large-Values Duality Crossover",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Self-absorbing diagonal bound in Halász-Montgomery large-values method for V² ≥ 2G√T and T > N advantage"
   },
   {
     "gap": "L-goldbach-synth-halasz-pretentious-distance-triangle-inequality",
@@ -417,7 +519,10 @@
     "lines": 129,
     "difficulty": "困难",
     "title_zh": "Halász–Granville–Soundararajan 伪装距离三角不等式",
-    "title_en": "Halász–Granville–Soundararajan Pretentious Distance Triangle Inequality"
+    "title_en": "Halász–Granville–Soundararajan Pretentious Distance Triangle Inequality",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED (+2分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Exact Euclidean L² representation and triangle inequality for Halász-Granville-Soundararajan pretentious distance"
   },
   {
     "gap": "L-goldbach-synth-lichtman-pascadi-gln-density-exceptional-budget",
@@ -429,7 +534,10 @@
     "lines": 29,
     "difficulty": "基础",
     "title_zh": "Lichtman-Pascadi GL(n) 谱密度与例外特征值预算",
-    "title_en": "Lichtman-Pascadi GL(n) Spectral Density & Exceptional Budget"
+    "title_en": "Lichtman-Pascadi GL(n) Spectral Density & Exceptional Budget",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "官方 ACCEPTED (+2分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Phase transition and endpoint bound at X = Q^A coupling Lichtman-Pascadi spectral density with Kuznetsov weights"
   },
   {
     "gap": "L-goldbach-synth-daboussi-cauchy-bilinear-cancellation-budget",
@@ -441,7 +549,10 @@
     "lines": 36,
     "difficulty": "简易",
     "title_zh": "Daboussi 双线性 Cauchy-Schwarz 相消预算",
-    "title_en": "Daboussi Bilinear Cauchy-Schwarz Cancellation Budget"
+    "title_en": "Daboussi Bilinear Cauchy-Schwarz Cancellation Budget",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+2分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Daboussi (1975) bilinear Cauchy-Schwarz √(2δ) cancellation budget for K ≥ 1/δ"
   },
   {
     "gap": "L-goldbach-synth-b47-ruzsa-distance-symmetry-and-triangle",
@@ -453,7 +564,10 @@
     "lines": 97,
     "difficulty": "普通",
     "title_zh": "Ruzsa 距离对称性与三角不等式",
-    "title_en": "Ruzsa Distance Symmetry & Triangle Inequality"
+    "title_en": "Ruzsa Distance Symmetry & Triangle Inequality",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+2分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Symmetry, non-negativity, and triangle inequality for Ruzsa distance on finite integer sets"
   },
   {
     "gap": "L-goldbach-synth-b47-farey-major-arc-disjointness-and-measure",
@@ -465,7 +579,10 @@
     "lines": 78,
     "difficulty": "普通",
     "title_zh": "Farey 主弧互斥性与 Euler 测度上界",
-    "title_en": "Farey Major-Arc Disjointness & Euler Measure Bound"
+    "title_en": "Farey Major-Arc Disjointness & Euler Measure Bound",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Farey spacing 1/Q², major-arc disjointness criterion, and Euler total measure bound 2δQ²"
   },
   {
     "gap": "L-goldbach-synth-b47-erdos-kac-window-chebyshev-concentration",
@@ -477,7 +594,10 @@
     "lines": 84,
     "difficulty": "普通",
     "title_zh": "Erdős-Kac 窗口 Chebyshev 集中性定理",
-    "title_en": "Erdős-Kac Window Chebyshev Concentration Bound"
+    "title_en": "Erdős-Kac Window Chebyshev Concentration Bound",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Explicit Chebyshev tail and center-band density lower bounds at Erdős-Kac window scale"
   },
   {
     "gap": "L-goldbach-synth-b47-baker-log-form-power-gap-transfer",
@@ -489,7 +609,10 @@
     "lines": 77,
     "difficulty": "普通",
     "title_zh": "Baker 对数线性型至幂间隙下界转移定理",
-    "title_en": "Baker Linear Forms in Logarithms to Power-Gap Transfer"
+    "title_en": "Baker Linear Forms in Logarithms to Power-Gap Transfer",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Transfer from Baker linear forms in logarithms to irrationality measure and |a^q - b^p| power-gap lower bound"
   },
   {
     "gap": "L-goldbach-synth-b47-sierpinski-gauss-circle-annulus-threshold",
@@ -501,7 +624,10 @@
     "lines": 46,
     "difficulty": "简易",
     "title_zh": "Sierpiński Gauss 圆格点短圆环阈值定理",
-    "title_en": "Sierpiński Gauss Circle Problem Annulus Threshold"
+    "title_en": "Sierpiński Gauss Circle Problem Annulus Threshold",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Sierpiński X^(1/3) circle-lattice remainder bound yielding two-sided annulus error and non-emptiness threshold"
   },
   {
     "gap": "L-goldbach-synth-b47-squarefree-erdos-kac-intersection-floor",
@@ -513,7 +639,10 @@
     "lines": 50,
     "difficulty": "简易",
     "title_zh": "Gegenbauer 无平方因子与 Erdős-Kac 交集密度下界",
-    "title_en": "Squarefree Density & Erdős-Kac Center-Band Intersection Floor"
+    "title_en": "Squarefree Density & Erdős-Kac Center-Band Intersection Floor",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Positive survival margin combining Gegenbauer squarefree density and Erdős-Kac center-band concentration"
   },
   {
     "gap": "L-goldbach-synth-b48-landau-repulsion-second-zero-gap",
@@ -525,7 +654,10 @@
     "lines": 46,
     "difficulty": "简易",
     "title_zh": "Landau 双特征 Siegel 零点排斥与第二零点间隙",
-    "title_en": "Landau Siegel-Zero Repulsion & Second-Zero Gap"
+    "title_en": "Landau Siegel-Zero Repulsion & Second-Zero Gap",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Landau two-character Siegel-zero repulsion yielding explicit zero gap and uniform conductor-Q lower bound"
   },
   {
     "gap": "L-goldbach-synth-b48-bombieri-large-sieve-large-values-ceiling",
@@ -537,7 +669,10 @@
     "lines": 42,
     "difficulty": "简易",
     "title_zh": "Bombieri 乘性大筛法与大值计数上界",
-    "title_en": "Bombieri Multiplicative Large Sieve & Large-Values Ceiling"
+    "title_en": "Bombieri Multiplicative Large Sieve & Large-Values Ceiling",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Bombieri weighted multiplicative large sieve giving unweighted L² bound, Markov large-values ceiling, and Q ≤ √N balance"
   },
   {
     "gap": "L-goldbach-synth-b48-bkt-finite-field-sum-product-dichotomy",
@@ -549,7 +684,10 @@
     "lines": 29,
     "difficulty": "基础",
     "title_zh": "Bourgain-Katz-Tao 有限域和积二分定理",
-    "title_en": "Bourgain-Katz-Tao Finite-Field Sum-Product Dichotomy"
+    "title_en": "Bourgain-Katz-Tao Finite-Field Sum-Product Dichotomy",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Bourgain-Katz-Tao finite-field sum-product lower bound yielding joint product floor and small-doubling expansion dichotomy"
   },
   {
     "gap": "L-goldbach-anf-hlpower-prime-plus-prime-sq-even-sq-lock",
@@ -561,7 +699,10 @@
     "lines": 48,
     "difficulty": "简易",
     "title_zh": "Hardy-Littlewood p + q² 模 6 偶平方无穷反例族",
-    "title_en": "Hardy-Littlewood p + q² Mod-6 Even-Square Obstruction"
+    "title_en": "Hardy-Littlewood p + q² Mod-6 Even-Square Obstruction",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+2 分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Infinite even-square counterexample family (30j+18)² for 2n = p + q² in 0 (mod 6)"
   },
   {
     "gap": "L-goldbach-anf-hlpower-cube-target-criterion",
@@ -573,7 +714,10 @@
     "lines": 56,
     "difficulty": "普通",
     "title_zh": "立方目标 k³ = p + m³ 素性等价判据",
-    "title_en": "Cubic Target k³ = p + m³ Primality Equivalence Criterion"
+    "title_en": "Cubic Target k³ = p + m³ Primality Equivalence Criterion",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+2 分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Cubic target k³ = p + m³ holds iff 3k² - 3k + 1 is prime"
   },
   {
     "gap": "L-goldbach-anf-minp-unbounded-factorial-theorem",
@@ -585,7 +729,10 @@
     "lines": 25,
     "difficulty": "基础",
     "title_zh": "最小哥德巴赫素加数阶乘无界定理",
-    "title_en": "Unboundedness of Least Goldbach Prime via Factorial Construction"
+    "title_en": "Unboundedness of Least Goldbach Prime via Factorial Construction",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "官方 ACCEPTED (+2 分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Factorial construction proving unboundedness of the least Goldbach prime summand"
   },
   {
     "gap": "L-goldbach-anf-minp-double-counting-coverage-bound",
@@ -597,7 +744,10 @@
     "lines": 34,
     "difficulty": "简易",
     "title_zh": "最小哥德巴赫素加数覆盖数双计数上界",
-    "title_en": "Double-Counting Coverage Bound for Least Goldbach Prime"
+    "title_en": "Double-Counting Coverage Bound for Least Goldbach Prime",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+3 分) / Official ACCEPTED (+3 pts)",
+    "note_en": "Combinatorial double-counting upper bound on coverage of least Goldbach prime summands"
   },
   {
     "gap": "L-goldbach-anf-sparse-tolev-integer-exponent-obstruction",
@@ -609,7 +759,10 @@
     "lines": 31,
     "difficulty": "简易",
     "title_zh": "Tolev 丢番图不等式整数指数格点障碍",
-    "title_en": "Tolev Diophantine Inequality Integer-Exponent Obstruction"
+    "title_en": "Tolev Diophantine Inequality Integer-Exponent Obstruction",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+3 分) / Official ACCEPTED (+3 pts)",
+    "note_en": "Half-integer lattice gap obstruction at integer exponents for Tolev's three-prime-power Diophantine inequality"
   },
   {
     "gap": "L-goldbach-anf-sparse-missing-digit1-carry-obstruction",
@@ -621,7 +774,10 @@
     "lines": 45,
     "difficulty": "简易",
     "title_zh": "缺数字 1 稀疏素数最高位进位锁死障碍",
-    "title_en": "Missing-Digit-1 Sparse Prime Carry Obstruction"
+    "title_en": "Missing-Digit-1 Sparse Prime Carry Obstruction",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Leading-digit carry lock counterexample family at 2·10^k for base-10 primes missing digit 1"
   },
   {
     "gap": "L-goldbach-anf-linear-p-plus-3q-mod6-lock",
@@ -633,7 +789,10 @@
     "lines": 17,
     "difficulty": "基础",
     "title_zh": "线性型 p + 3q 模 6 同余锁死判别定理",
-    "title_en": "Linear Form p + 3q Mod-6 Congruence Lock Criterion"
+    "title_en": "Linear Form p + 3q Mod-6 Congruence Lock Criterion",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Complete degeneracy criterion for binary linear form p + 3q on 6k residue classes"
   },
   {
     "gap": "L-goldbach-anf-lemoine-even-target-lock",
@@ -645,7 +804,10 @@
     "lines": 17,
     "difficulty": "基础",
     "title_zh": "Lemoine 猜想偶目标 2k = p + 2q 奇偶锁死定理",
-    "title_en": "Lemoine Even-Target 2k = p + 2q Parity Lock Criterion"
+    "title_en": "Lemoine Even-Target 2k = p + 2q Parity Lock Criterion",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Parity-lock degeneracy characterization for even targets 2k = p + 2q"
   },
   {
     "gap": "L-goldbach-anf-minp-first-jump-nineteen-benchmark",
@@ -657,7 +819,10 @@
     "lines": 16,
     "difficulty": "基础",
     "title_zh": "最小哥德巴赫素加数首次跃升 19 基准定理",
-    "title_en": "Least Goldbach Prime First-Jump-to-19 Benchmark"
+    "title_en": "Least Goldbach Prime First-Jump-to-19 Benchmark",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Finite verification benchmark showing the least Goldbach prime first jumps to 19 at 98"
   },
   {
     "gap": "L-goldbach-anf-cesaro-order1-abel-bridge",
@@ -669,7 +834,10 @@
     "lines": 41,
     "difficulty": "简易",
     "title_zh": "一阶 Cesàro 平滑均值离散 Abel 分部求和桥接",
-    "title_en": "First-Order Cesàro Mean Discrete Abel Summation Bridge"
+    "title_en": "First-Order Cesàro Mean Discrete Abel Summation Bridge",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Discrete Abel partial summation identity bridging first-order Cesàro smoothed and unsmoothed means"
   },
   {
     "gap": "L-goldbach-anf-hlpower-square-target-criterion",
@@ -681,7 +849,10 @@
     "lines": 41,
     "difficulty": "简易",
     "title_zh": "平方目标 k² = p + m² 素性等价判据",
-    "title_en": "Square Target k² = p + m² Primality Equivalence Criterion"
+    "title_en": "Square Target k² = p + m² Primality Equivalence Criterion",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Square target k² = p + m² holds iff 2k - 1 is prime"
   },
   {
     "gap": "L-goldbach-anf-sparse-ps-binary-subcritical-obstruction",
@@ -693,7 +864,10 @@
     "lines": 126,
     "difficulty": "困难",
     "title_zh": "二元 Piatetski-Shapiro 素数和次临界零密度障碍",
-    "title_en": "Binary Piatetski-Shapiro Subcritical Zero-Density Obstruction"
+    "title_en": "Binary Piatetski-Shapiro Subcritical Zero-Density Obstruction",
+    "difficulty_en": "Hard",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Zero natural density obstruction for binary Piatetski-Shapiro prime sums in subcritical regime c > 2"
   },
   {
     "gap": "L-goldbach-anf-hlpower-prime-plus-prime-sq-mod3-collapse",
@@ -705,7 +879,10 @@
     "lines": 51,
     "difficulty": "简易",
     "title_zh": "p + q² 在 6k+4 同余类的模 3 坍缩判别",
-    "title_en": "Mod-3 Collapse Criterion for p + q² on 6k+4"
+    "title_en": "Mod-3 Collapse Criterion for p + q² on 6k+4",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Mod-3 complete collapse criterion for 2n = p + q² on 6k+4 residue classes"
   },
   {
     "gap": "L-goldbach-anf-minp-goldbach-prime-mod6-gap-six",
@@ -717,7 +894,10 @@
     "lines": 51,
     "difficulty": "简易",
     "title_zh": "哥德巴赫素数模 6 间距 6 倍数定理",
-    "title_en": "Goldbach Prime Mod-6 Gap-Six Divisibility Theorem"
+    "title_en": "Goldbach Prime Mod-6 Gap-Six Divisibility Theorem",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "When 3 ∤ 2n, Goldbach prime gaps are multiples of 6 and at least 6"
   },
   {
     "gap": "L-goldbach-synth-b49-erdos-heilbronn-distinct-sumset-floor",
@@ -729,7 +909,10 @@
     "lines": 39,
     "difficulty": "简易",
     "title_zh": "Erdős-Heilbronn 互异和集下界定理",
-    "title_en": "Erdős-Heilbronn Distinct Sumset Floor Theorem"
+    "title_en": "Erdős-Heilbronn Distinct Sumset Floor Theorem",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+2 分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Erdős-Heilbronn distinct sumset diagonal-removal loss bound and full-coverage threshold"
   },
   {
     "gap": "L-goldbach-explore-b49-harmonic-series-integral-sandwich",
@@ -741,7 +924,10 @@
     "lines": 47,
     "difficulty": "简易",
     "title_zh": "调和级数部分和对数积分双边夹逼定理",
-    "title_en": "Harmonic Series Partial-Sum Logarithmic Integral Sandwich"
+    "title_en": "Harmonic Series Partial-Sum Logarithmic Integral Sandwich",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+2 分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Exact two-sided logarithmic integral sandwich for harmonic series partial sums"
   },
   {
     "gap": "L-goldbach-synth-b50-schmidt-1d-vs-roth-2d-discrepancy-crossover",
@@ -753,7 +939,10 @@
     "lines": 49,
     "difficulty": "简易",
     "title_zh": "Schmidt 一维与 Roth 二维偏差下界交叉定理",
-    "title_en": "Schmidt 1D vs. Roth 2D Discrepancy Lower-Bound Crossover"
+    "title_en": "Schmidt 1D vs. Roth 2D Discrepancy Lower-Bound Crossover",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+1 分) / Official ACCEPTED (+1 pts)",
+    "note_en": "√(log N) scaling ratio and explicit crossover threshold between Schmidt 1D and Roth 2D discrepancy bounds"
   },
   {
     "gap": "L-goldbach-explore-b50-weyl-indicator-bernoulli-variance-identity",
@@ -765,7 +954,10 @@
     "lines": 52,
     "difficulty": "简易",
     "title_zh": "Weyl 示性函数 Bernoulli 方差恒等式与 Popoviciu 界",
-    "title_en": "Weyl Indicator Bernoulli Variance Identity & Popoviciu Bound"
+    "title_en": "Weyl Indicator Bernoulli Variance Identity & Popoviciu Bound",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 ACCEPTED (+2 分) / Official ACCEPTED (+2 pts)",
+    "note_en": "Exact Bernoulli discrepancy-variance identity for Weyl interval indicators and 1/4 Popoviciu upper bound"
   },
   {
     "gap": "L-goldbach-synth-b50-roth-l2-to-star-discrepancy-quadrature-barrier",
@@ -777,7 +969,10 @@
     "lines": 22,
     "difficulty": "基础",
     "title_zh": "Roth L² 偏差至星偏差与 Koksma 求积壁垒",
-    "title_en": "Roth L²-to-Star Discrepancy & Koksma Quadrature Barrier"
+    "title_en": "Roth L²-to-Star Discrepancy & Koksma Quadrature Barrier",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（归档竞态 superseded） / Local Strict Build Passed (Superseded)",
+    "note_en": "Transfer from Roth L² discrepancy lower bound to L^∞ star discrepancy and 2D Koksma quadrature barrier"
   },
   {
     "gap": "L-goldbach-synth-b50-paley-vs-polya-vinogradov-log-gap",
@@ -789,7 +984,10 @@
     "lines": 44,
     "difficulty": "简易",
     "title_zh": "Paley 特征和下振荡与 Pólya-Vinogradov 对数间隔",
-    "title_en": "Paley Character-Sum Oscillation vs. Pólya-Vinogradov Log Gap"
+    "title_en": "Paley Character-Sum Oscillation vs. Pólya-Vinogradov Log Gap",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Quantitative logarithmic gap between Paley character-sum oscillation and Pólya-Vinogradov / GRH upper bounds"
   },
   {
     "gap": "L-goldbach-synth-b50-landau-schmidt-psi-oscillation-amplification",
@@ -801,7 +999,10 @@
     "lines": 37,
     "difficulty": "简易",
     "title_zh": "Landau-Schmidt 素数计数 ψ 振荡放大定理",
-    "title_en": "Landau-Schmidt Prime Counting ψ-Oscillation Amplification"
+    "title_en": "Landau-Schmidt Prime Counting ψ-Oscillation Amplification",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Off-critical-line zeros driving Landau-Schmidt prime counting oscillations past explicit M√x threshold"
   },
   {
     "gap": "L-goldbach-synth-b50-turan-degree-forcing-and-mantel-threshold",
@@ -813,7 +1014,10 @@
     "lines": 30,
     "difficulty": "基础",
     "title_zh": "Turán 极值度强迫与 Mantel 团阈值定理",
-    "title_en": "Turán Degree-Forcing & Mantel Clique Threshold Theorem"
+    "title_en": "Turán Degree-Forcing & Mantel Clique Threshold Theorem",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Turán extremal edge-density gap 1/(2r), min-degree clique forcing, and Mantel threshold"
   },
   {
     "gap": "L-goldbach-explore-b50-abel-partial-summation-character-ceiling",
@@ -825,7 +1029,10 @@
     "lines": 83,
     "difficulty": "普通",
     "title_zh": "单调权有限 Abel 分部求和特征和上界",
-    "title_en": "Finite Abel Partial Summation Character-Sum Ceiling"
+    "title_en": "Finite Abel Partial Summation Character-Sum Ceiling",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Finite Abel summation bound |∑ w(n)(S(n)-S(n-1))| ≤ B·w(1) for monotone non-negative weights"
   },
   {
     "gap": "L-goldbach-synth-b51-sato-tate-catalan-moment-recurrence-and-ratio",
@@ -837,7 +1044,10 @@
     "lines": 108,
     "difficulty": "普通",
     "title_zh": "Sato-Tate Catalan 偶阶矩递推与比值定理",
-    "title_en": "Sato-Tate Catalan Moment Recurrence & Uniform-Ratio Bound"
+    "title_en": "Sato-Tate Catalan Moment Recurrence & Uniform-Ratio Bound",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Exact even-moment Catalan recurrence under Sato-Tate law, strictly below uniform moments"
   },
   {
     "gap": "L-goldbach-synth-b51-weil-kloosterman-vs-deshouillers-iwaniec-bilinear-saving",
@@ -849,7 +1059,10 @@
     "lines": 45,
     "difficulty": "简易",
     "title_zh": "Weil Kloosterman 界与 Deshouillers-Iwaniec 双线性相消",
-    "title_en": "Weil Kloosterman Bound vs. Deshouillers-Iwaniec Bilinear Saving"
+    "title_en": "Weil Kloosterman Bound vs. Deshouillers-Iwaniec Bilinear Saving",
+    "difficulty_en": "Easy",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)",
+    "note_en": "Cancellation ratio between Weil pointwise Kloosterman bound and Deshouillers-Iwaniec bilinear spectral averaging"
   },
   {
     "gap": "L-goldbach-synth-b52-montgomery-gue-sinc-repulsion-gap",
@@ -861,7 +1074,10 @@
     "lines": 112,
     "difficulty": "普通",
     "title_zh": "Montgomery GUE 零点排斥核与短尺度二次消失界",
-    "title_en": "Montgomery GUE Pair-Correlation Repulsion & Quadratic Vanishing Gap"
+    "title_en": "Montgomery GUE Pair-Correlation Repulsion & Quadratic Vanishing Gap",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Global [0,1] bound and short-scale quadratic vanishing (πu)²/3 for Montgomery GUE pair-correlation kernel R₂(u)"
   },
   {
     "gap": "L-goldbach-synth-b53-hardy-littlewood-singular-series-factor-amplification",
@@ -873,7 +1089,10 @@
     "lines": 86,
     "difficulty": "普通",
     "title_zh": "Hardy-Littlewood 奇异级数素因子放大界",
-    "title_en": "Hardy-Littlewood Singular Series Prime-Factor Amplification"
+    "title_en": "Hardy-Littlewood Singular Series Prime-Factor Amplification",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Additive surplus lower bound and 2^|S| upper bound for Hardy-Littlewood singular series odd-prime factor A(S)"
   },
   {
     "gap": "L-goldbach-explore-b53-mobius-sieve-parity-signed-weight-split",
@@ -885,7 +1104,10 @@
     "lines": 25,
     "difficulty": "基础",
     "title_zh": "Möbius 筛法奇偶劈分与带符号权重反演",
-    "title_en": "Möbius Sieve Parity Signed-Weight Split Identity"
+    "title_en": "Möbius Sieve Parity Signed-Weight Split Identity",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Finite-set parity split and signed Möbius/Liouville bias inversion identity"
   },
   {
     "gap": "L-goldbach-synth-b53-brun-titchmarsh-factor-2-vs-prime-number-theorem",
@@ -897,7 +1119,10 @@
     "lines": 37,
     "difficulty": "简易",
     "title_zh": "Brun-Titchmarsh 因子 2 与算术级数素数定理比值",
-    "title_en": "Brun-Titchmarsh Factor-2 vs. Prime Number Theorem in AP"
+    "title_en": "Brun-Titchmarsh Factor-2 vs. Prime Number Theorem in AP",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Exact ratio 2/(1-α) of Brun-Titchmarsh to Prime Number Theorem in arithmetic progressions at q = x^α"
   },
   {
     "gap": "L-goldbach-synth-b53-bdg-vinogradov-k-kplus1-vs-hua-2-pow-k-crossover",
@@ -909,7 +1134,10 @@
     "lines": 23,
     "difficulty": "基础",
     "title_zh": "Bourgain-Demeter-Guth 临界指数与华罗庚 2^k 交叉",
-    "title_en": "Bourgain-Demeter-Guth k(k+1) vs. Hua 2^k Crossover"
+    "title_en": "Bourgain-Demeter-Guth k(k+1) vs. Hua 2^k Crossover",
+    "difficulty_en": "Foundational",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Exact crossover at k=5 between Bourgain-Demeter-Guth critical exponent k(k+1) and Hua's 2^k threshold"
   },
   {
     "gap": "L-goldbach-synth-b53-brun-titchmarsh-bv-eh-rich-class-gate",
@@ -921,7 +1149,10 @@
     "lines": 81,
     "difficulty": "普通",
     "title_zh": "Bombieri-Vinogradov 与 Elliott-Halberstam 富集剩余类门槛",
-    "title_en": "Brun-Titchmarsh BV/EH Rich-Residue-Class Gate"
+    "title_en": "Brun-Titchmarsh BV/EH Rich-Residue-Class Gate",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "BV boundary ratio 4 at α=1/2, log-compressed BT < x/q, and 1/7 rich-residue-class proportion lower bound"
   },
   {
     "gap": "L-goldbach-explore-b53-coprime-residue-average-pigeonhole-max-min",
@@ -933,7 +1164,10 @@
     "lines": 56,
     "difficulty": "普通",
     "title_zh": "互素剩余类均值鸽巢极值与逆 Markov 定理",
-    "title_en": "Coprime Residue Average Pigeonhole & Converse Markov Bound"
+    "title_en": "Coprime Residue Average Pigeonhole & Converse Markov Bound",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Finset converse Markov theorem: uniform upper bound U forces (1-γ)/(U/π̄ - γ) rich-class proportion"
   },
   {
     "gap": "L-goldbach-synth-b53-selberg-sieve-2-over-log-vs-trivial-totient-saving",
@@ -945,7 +1179,10 @@
     "lines": 37,
     "difficulty": "简易",
     "title_zh": "Selberg 筛法 2/log 节省与平凡欧拉函数界阈值",
-    "title_en": "Selberg Sieve 2/log vs. Trivial Totient-Saving Threshold"
+    "title_en": "Selberg Sieve 2/log vs. Trivial Totient-Saving Threshold",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Exact logarithmic threshold where Brun-Titchmarsh strictly beats trivial residue counting x/q"
   },
   {
     "gap": "L-goldbach-synth-b53-waring-wooley-log-vs-classical-2-pow-k-gap",
@@ -957,7 +1194,10 @@
     "lines": 37,
     "difficulty": "简易",
     "title_zh": "Waring 问题 Wooley、BDG 与华罗庚三层变量界",
-    "title_en": "Waring Problem Wooley < BDG < Classical 2^k Hierarchy"
+    "title_en": "Waring Problem Wooley < BDG < Classical 2^k Hierarchy",
+    "difficulty_en": "Easy",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)",
+    "note_en": "Strict three-tier Waring circle-method variable hierarchy Wooley < BDG < Classical 2^k for k ≥ 5"
   },
   {
     "gap": "L-goldbach-alpoge-odd-center-real-tail",
@@ -969,6 +1209,9 @@
     "lines": 366,
     "difficulty": "极难",
     "title_zh": "Alpoge 奇数中心配对平方根级数与积分实尾界",
-    "title_en": "Alpoge Odd-Center Square-Root Series & Integral Real-Tail Bound"
+    "title_en": "Alpoge Odd-Center Square-Root Series & Integral Real-Tail Bound",
+    "difficulty_en": "Very Hard",
+    "status_bilingual": "官方 ACCEPTED (+3 分) / Official ACCEPTED (+3 pts)",
+    "note_en": "Convergence of odd-center paired square-root series and explicit integral real-tail bound"
   }
 ]
