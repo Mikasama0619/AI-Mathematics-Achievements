@@ -150,5 +150,13 @@
     "status": "官方 ACCEPTED (+13分)",
     "date": "2026-12-11",
     "note": "证明有限域/数域多项式环上等次双不可约多项式和定理（Pollack 风格），官方权威核验通过入账 +13 分"
+  },
+  {
+    "gap": "L-goldbach-ant-ok-prime-power-unit-sum-iff",
+    "module": "Conjectures.Goldbach.AntOkPrimePowerUnitSumIff",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntOkPrimePowerUnitSumIff.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明数域整数环中素元幂之和单位化等价刻画，官方 CI 与 LECK 核验通过，因归档竞态关闭"
   }
 ]

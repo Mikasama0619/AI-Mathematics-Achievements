@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**19**
+当前已归档成果总数：**20**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -29,3 +29,4 @@
 | 17 | 2026-12-11 | `L-goldbach-ant-zneg2-odd-re-binary-reduction` | [`Conjectures.Goldbach.AntZneg2OddReBinaryReduction`](goldbach/lean/Conjectures/Goldbach/AntZneg2OddReBinaryReduction.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 ℤ[√-2] 中实部为奇数的二元哥德巴赫归约定理，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
 | 18 | 2026-12-11 | `L-goldbach-ant-okpoly-eisenstein-monic-degree-n-split` | [`Conjectures.Goldbach.AntOkpolyEisensteinMonicDegreeNSplit`](goldbach/lean/Conjectures/Goldbach/AntOkpolyEisensteinMonicDegreeNSplit.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明由 Eisenstein 判别法构造多项式环首一 n 次不可约双素元拆分，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
 | 19 | 2026-12-11 | `L-goldbach-ant-okpoly-pollack-equal-degree-two-irreducibles` | [`Conjectures.Goldbach.AntOkpolyPollackEqualDegreeTwoIrreducibles`](goldbach/lean/Conjectures/Goldbach/AntOkpolyPollackEqualDegreeTwoIrreducibles.lean) | 官方 ACCEPTED (+13分) | 证明有限域/数域多项式环上等次双不可约多项式和定理（Pollack 风格），官方权威核验通过入账 +13 分 |
+| 20 | 2026-12-11 | `L-goldbach-ant-ok-prime-power-unit-sum-iff` | [`Conjectures.Goldbach.AntOkPrimePowerUnitSumIff`](goldbach/lean/Conjectures/Goldbach/AntOkPrimePowerUnitSumIff.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明数域整数环中素元幂之和单位化等价刻画，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
