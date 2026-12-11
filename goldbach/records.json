@@ -110,5 +110,13 @@
     "status": "官方 ACCEPTED (+7分)",
     "date": "2026-12-11",
     "note": "证明 O_Q(√-11) 中边界线模 3 障碍定理，官方权威核验通过入账 +7 分"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg11-quadrant-binary-counterexample-19-42",
+    "module": "Conjectures.Goldbach.AntQneg11QuadrantBinaryCounterexample1942",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg11QuadrantBinaryCounterexample1942.lean",
+    "status": "官方 ACCEPTED (+9分)",
+    "date": "2026-12-11",
+    "note": "证明 O_Q(√-11) 第一象限中 (19, 42) 无法表为两第一象限素元之和，官方权威核验通过入账 +9 分"
   }
 ]
