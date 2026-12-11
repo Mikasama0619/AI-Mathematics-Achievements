@@ -366,5 +366,117 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 Bourgain-Katz-Tao 有限域和积下界导出联合乘积底线与小倍增强制乘性扩张二分律，5.7 秒一次严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-anf-hlpower-prime-plus-prime-sq-even-sq-lock",
+    "module": "Conjectures.Goldbach.AnfHlpowerPrimePlusPrimeSqEvenSqLock",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfHlpowerPrimePlusPrimeSqEvenSqLock.lean",
+    "status": "官方 ACCEPTED (+2 分)",
+    "date": "2026-12-11",
+    "note": "2n = p + q^2 在模 6 余 0 类内的偶平方 (30j+18)^2 无穷反例族"
+  },
+  {
+    "gap": "L-goldbach-anf-hlpower-cube-target-criterion",
+    "module": "Conjectures.Goldbach.AnfHlpowerCubeTargetCriterion",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfHlpowerCubeTargetCriterion.lean",
+    "status": "官方 ACCEPTED (+2 分)",
+    "date": "2026-12-11",
+    "note": "立方目标 k^3 = p + m^3 等价于 3k^2 - 3k + 1 为素数"
+  },
+  {
+    "gap": "L-goldbach-anf-minp-unbounded-factorial-theorem",
+    "module": "Conjectures.Goldbach.AnfMinpUnboundedFactorialTheorem",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfMinpUnboundedFactorialTheorem.lean",
+    "status": "官方 ACCEPTED (+2 分)",
+    "date": "2026-12-11",
+    "note": "阶乘构造证明最小哥德巴赫素加数无界"
+  },
+  {
+    "gap": "L-goldbach-anf-minp-double-counting-coverage-bound",
+    "module": "Conjectures.Goldbach.AnfMinpDoubleCountingCoverageBound",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfMinpDoubleCountingCoverageBound.lean",
+    "status": "官方 ACCEPTED (+3 分)",
+    "date": "2026-12-11",
+    "note": "最小哥德巴赫素加数覆盖数的组合双计数上界"
+  },
+  {
+    "gap": "L-goldbach-anf-sparse-tolev-integer-exponent-obstruction",
+    "module": "Conjectures.Goldbach.AnfSparseTolevIntegerExponentObstruction",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfSparseTolevIntegerExponentObstruction.lean",
+    "status": "官方 ACCEPTED (+3 分)",
+    "date": "2026-12-11",
+    "note": "Tolev 三素数幂丢番图不等式在整数指数处的半整数格点间隙障碍"
+  },
+  {
+    "gap": "L-goldbach-anf-sparse-missing-digit1-carry-obstruction",
+    "module": "Conjectures.Goldbach.AnfSparseMissingDigit1CarryObstruction",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfSparseMissingDigit1CarryObstruction.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "十进制缺数字 1 素数在 2*10^k 处的最高位进位锁死反例族"
+  },
+  {
+    "gap": "L-goldbach-anf-linear-p-plus-3q-mod6-lock",
+    "module": "Conjectures.Goldbach.AnfLinearPPlus3qMod6Lock",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfLinearPPlus3qMod6Lock.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "二元线性型 p + 3q 在 6k 同余类上的完全退化判别"
+  },
+  {
+    "gap": "L-goldbach-anf-lemoine-even-target-lock",
+    "module": "Conjectures.Goldbach.AnfLemoineEvenTargetLock",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfLemoineEvenTargetLock.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "偶目标 2k = p + 2q 的奇偶锁死退化刻画"
+  },
+  {
+    "gap": "L-goldbach-anf-minp-first-jump-nineteen-benchmark",
+    "module": "Conjectures.Goldbach.AnfMinpFirstJumpNineteenBenchmark",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfMinpFirstJumpNineteenBenchmark.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "最小哥德巴赫素加数在 98 处首次跃升至 19 的有限验证基准"
+  },
+  {
+    "gap": "L-goldbach-anf-cesaro-order1-abel-bridge",
+    "module": "Conjectures.Goldbach.AnfCesaroOrder1AbelBridge",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfCesaroOrder1AbelBridge.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "一阶 Cesaro 平滑均值与未平滑均值的离散 Abel 分部求和恒等式"
+  },
+  {
+    "gap": "L-goldbach-anf-hlpower-square-target-criterion",
+    "module": "Conjectures.Goldbach.AnfHlpowerSquareTargetCriterion",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfHlpowerSquareTargetCriterion.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "平方目标 k^2 = p + m^2 等价于 2k - 1 为素数"
+  },
+  {
+    "gap": "L-goldbach-anf-sparse-ps-binary-subcritical-obstruction",
+    "module": "Conjectures.Goldbach.AnfSparsePsBinarySubcriticalObstruction",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfSparsePsBinarySubcriticalObstruction.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "二元 Piatetski-Shapiro 素数和在 c > 2 次临界区的零自然密度障碍"
+  },
+  {
+    "gap": "L-goldbach-anf-hlpower-prime-plus-prime-sq-mod3-collapse",
+    "module": "Conjectures.Goldbach.AnfHlpowerPrimePlusPrimeSqMod3Collapse",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfHlpowerPrimePlusPrimeSqMod3Collapse.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "2n = p + q^2 在 6k+4 同余类上的模 3 完全坍缩判别"
+  },
+  {
+    "gap": "L-goldbach-anf-minp-goldbach-prime-mod6-gap-six",
+    "module": "Conjectures.Goldbach.AnfMinpGoldbachPrimeMod6GapSix",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AnfMinpGoldbachPrimeMod6GapSix.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "3 不整除 2n 时哥德巴赫素数间距必为 6 的倍数且至少为 6"
   }
 ]
