@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**34**
+当前已归档成果总数：**37**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -44,3 +44,6 @@
 | 32 | 2026-12-11 | `L-goldbach-synth-divisor-square-to-shifted-convolution-cauchy-ceiling` | [`Conjectures.Goldbach.SynthDivisorSquareToShiftedConvolutionCauchyCeiling`](goldbach/lean/Conjectures/Goldbach/SynthDivisorSquareToShiftedConvolutionCauchyCeiling.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 Ramanujan-Wilson 除数平方和界耦合 Cauchy-Schwarz 的一致移位卷积上界，官方 CI 与 LECK 核验通过 |
 | 33 | 2026-12-11 | `L-goldbach-synth-kim-sarnak-7over64-to-selberg-exceptional-gap` | [`Conjectures.Goldbach.SynthKimSarnak7over64ToSelbergExceptionalGap`](goldbach/lean/Conjectures/Goldbach/SynthKimSarnak7over64ToSelbergExceptionalGap.lean) | 本地严格编译通过（研究台已关闭） | 证明 Kim-Sarnak 7/64 界导出 Maass 特征值精确下界 975/4096 > 9/40 与双线性节省门槛，4.5 秒一次编译通过 |
 | 34 | 2026-12-11 | `L-goldbach-synth-halasz-montgomery-large-values-duality-crossover` | [`Conjectures.Goldbach.SynthHalaszMontgomeryLargeValuesDualityCrossover`](goldbach/lean/Conjectures/Goldbach/SynthHalaszMontgomeryLargeValuesDualityCrossover.lean) | 本地严格编译通过（研究台已关闭） | 证明 Halász-Montgomery 大值法在 V^2 >= 2 G sqrt(T) 下的自吸收纯对角界与 T > N 优势，4.0 秒一次编译通过 |
+| 35 | 2026-12-11 | `L-goldbach-synth-halasz-pretentious-distance-triangle-inequality` | [`Conjectures.Goldbach.SynthHalaszPretentiousDistanceTriangleInequality`](goldbach/lean/Conjectures/Goldbach/SynthHalaszPretentiousDistanceTriangleInequality.lean) | 官方 ACCEPTED (+2分) | 证明有限素数集上 Halász-Granville-Soundararajan 伪装距离的精确欧氏 L^2 表达与三角不等式，官方核验通过入账 +2 分 |
+| 36 | 2026-12-11 | `L-goldbach-synth-lichtman-pascadi-gln-density-exceptional-budget` | [`Conjectures.Goldbach.SynthLichtmanPascadiGlnDensityExceptionalBudget`](goldbach/lean/Conjectures/Goldbach/SynthLichtmanPascadiGlnDensityExceptionalBudget.lean) | 官方 ACCEPTED (+2分) | 证明 Lichtman-Pascadi 谱密度与 Kuznetsov 权重耦合在 X = Q^A 处的精确相变与端点界，官方权威终审入账 +2 分 |
+| 37 | 2026-12-11 | `L-goldbach-synth-daboussi-cauchy-bilinear-cancellation-budget` | [`Conjectures.Goldbach.SynthDaboussiCauchyBilinearCancellationBudget`](goldbach/lean/Conjectures/Goldbach/SynthDaboussiCauchyBilinearCancellationBudget.lean) | 官方 ACCEPTED (+2分) | 证明 Daboussi (1975) 双线性 Cauchy-Schwarz 预算在 K >= 1/delta 下的 sqrt(2*delta) 节省界，官方核验通过入账 +2 分 |
