@@ -62,5 +62,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "Elekes / Solymosi / Rudnev-Stevens 和积指数阶梯"
+  },
+  {
+    "gap": "L-goldbach-ant-ok-unit-scaling-binary-prime-sum",
+    "module": "Conjectures.Goldbach.AntOkUnitScalingBinaryPrimeSum",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntOkUnitScalingBinaryPrimeSum.lean",
+    "status": "官方 ACCEPTED (+2分)",
+    "date": "2026-12-11",
+    "note": "代数整数环 O_K 单位放缩保持二元素元和"
   }
 ]
