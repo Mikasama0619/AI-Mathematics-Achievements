@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**62**
+当前已归档成果总数：**69**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -72,3 +72,10 @@
 | 60 | 2026-12-11 | `L-goldbach-anf-minp-goldbach-prime-mod6-gap-six` | [`Conjectures.Goldbach.AnfMinpGoldbachPrimeMod6GapSix`](goldbach/lean/Conjectures/Goldbach/AnfMinpGoldbachPrimeMod6GapSix.lean) | 本地严格编译通过（题目已关闭） | 3 不整除 2n 时哥德巴赫素数间距必为 6 的倍数且至少为 6 |
 | 61 | 2026-12-11 | `L-goldbach-synth-b49-erdos-heilbronn-distinct-sumset-floor` | [`Conjectures.Goldbach.SynthB49ErdosHeilbronnDistinctSumsetFloor`](goldbach/lean/Conjectures/Goldbach/SynthB49ErdosHeilbronnDistinctSumsetFloor.lean) | 官方 ACCEPTED (+2 分) | Erdos-Heilbronn 互异和集对角剔除亏损界与完全覆盖门槛 |
 | 62 | 2026-12-11 | `L-goldbach-explore-b49-harmonic-series-integral-sandwich` | [`Conjectures.Goldbach.ExploreB49HarmonicSeriesIntegralSandwich`](goldbach/lean/Conjectures/Goldbach/ExploreB49HarmonicSeriesIntegralSandwich.lean) | 官方 ACCEPTED (+2 分) | 调和级数部分和精确双边对数积分夹逼界 |
+| 63 | 2026-12-11 | `L-goldbach-synth-b50-schmidt-1d-vs-roth-2d-discrepancy-crossover` | [`Conjectures.Goldbach.SynthB50Schmidt1dVsRoth2dDiscrepancyCrossover`](goldbach/lean/Conjectures/Goldbach/SynthB50Schmidt1dVsRoth2dDiscrepancyCrossover.lean) | 官方 ACCEPTED (+1 分) | Schmidt 一维与 Roth 二维偏差下界的 sqrt(log N) 尺度比与显式交叉门槛 |
+| 64 | 2026-12-11 | `L-goldbach-explore-b50-weyl-indicator-bernoulli-variance-identity` | [`Conjectures.Goldbach.ExploreB50WeylIndicatorBernoulliVarianceIdentity`](goldbach/lean/Conjectures/Goldbach/ExploreB50WeylIndicatorBernoulliVarianceIdentity.lean) | 官方 ACCEPTED (+2 分) | Weyl 区间示性函数精确 Bernoulli 偏差-方差恒等式与 1/4 Popoviciu 上界 |
+| 65 | 2026-12-11 | `L-goldbach-synth-b50-roth-l2-to-star-discrepancy-quadrature-barrier` | [`Conjectures.Goldbach.SynthB50RothL2ToStarDiscrepancyQuadratureBarrier`](goldbach/lean/Conjectures/Goldbach/SynthB50RothL2ToStarDiscrepancyQuadratureBarrier.lean) | 本地严格编译通过（归档竞态 superseded） | Roth L2 偏差下界传递至 L-inf 星偏差与二维 Koksma 求积壁垒 |
+| 66 | 2026-12-11 | `L-goldbach-synth-b50-paley-vs-polya-vinogradov-log-gap` | [`Conjectures.Goldbach.SynthB50PaleyVsPolyaVinogradovLogGap`](goldbach/lean/Conjectures/Goldbach/SynthB50PaleyVsPolyaVinogradovLogGap.lean) | 本地严格编译通过（题目已关闭） | Paley 特征和下振荡与 Polya-Vinogradov 及 GRH 上界的对数间隔定量刻画 |
+| 67 | 2026-12-11 | `L-goldbach-synth-b50-landau-schmidt-psi-oscillation-amplification` | [`Conjectures.Goldbach.SynthB50LandauSchmidtPsiOscillationAmplification`](goldbach/lean/Conjectures/Goldbach/SynthB50LandauSchmidtPsiOscillationAmplification.lean) | 本地严格编译通过（题目已关闭） | Landau-Schmidt 素数计数振荡离临界线零点击穿 M*sqrt(x) 显式门槛 |
+| 68 | 2026-12-11 | `L-goldbach-synth-b50-turan-degree-forcing-and-mantel-threshold` | [`Conjectures.Goldbach.SynthB50TuranDegreeForcingAndMantelThreshold`](goldbach/lean/Conjectures/Goldbach/SynthB50TuranDegreeForcingAndMantelThreshold.lean) | 本地严格编译通过（题目已关闭） | Turan 极值边数密度空隙 1/(2r)、最小度强迫团判据与 Mantel 门槛 |
+| 69 | 2026-12-11 | `L-goldbach-explore-b50-abel-partial-summation-character-ceiling` | [`Conjectures.Goldbach.ExploreB50AbelPartialSummationCharacterCeiling`](goldbach/lean/Conjectures/Goldbach/ExploreB50AbelPartialSummationCharacterCeiling.lean) | 本地严格编译通过（题目已关闭） | 单调递减非负权下有限 Abel 分部求和上界 |sum w(n)(S(n)-S(n-1))| <= B*w(1) |

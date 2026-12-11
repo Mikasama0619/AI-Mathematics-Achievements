@@ -494,5 +494,61 @@
     "status": "官方 ACCEPTED (+2 分)",
     "date": "2026-12-11",
     "note": "调和级数部分和精确双边对数积分夹逼界"
+  },
+  {
+    "gap": "L-goldbach-synth-b50-schmidt-1d-vs-roth-2d-discrepancy-crossover",
+    "module": "Conjectures.Goldbach.SynthB50Schmidt1dVsRoth2dDiscrepancyCrossover",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB50Schmidt1dVsRoth2dDiscrepancyCrossover.lean",
+    "status": "官方 ACCEPTED (+1 分)",
+    "date": "2026-12-11",
+    "note": "Schmidt 一维与 Roth 二维偏差下界的 sqrt(log N) 尺度比与显式交叉门槛"
+  },
+  {
+    "gap": "L-goldbach-explore-b50-weyl-indicator-bernoulli-variance-identity",
+    "module": "Conjectures.Goldbach.ExploreB50WeylIndicatorBernoulliVarianceIdentity",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreB50WeylIndicatorBernoulliVarianceIdentity.lean",
+    "status": "官方 ACCEPTED (+2 分)",
+    "date": "2026-12-11",
+    "note": "Weyl 区间示性函数精确 Bernoulli 偏差-方差恒等式与 1/4 Popoviciu 上界"
+  },
+  {
+    "gap": "L-goldbach-synth-b50-roth-l2-to-star-discrepancy-quadrature-barrier",
+    "module": "Conjectures.Goldbach.SynthB50RothL2ToStarDiscrepancyQuadratureBarrier",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB50RothL2ToStarDiscrepancyQuadratureBarrier.lean",
+    "status": "本地严格编译通过（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Roth L2 偏差下界传递至 L-inf 星偏差与二维 Koksma 求积壁垒"
+  },
+  {
+    "gap": "L-goldbach-synth-b50-paley-vs-polya-vinogradov-log-gap",
+    "module": "Conjectures.Goldbach.SynthB50PaleyVsPolyaVinogradovLogGap",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB50PaleyVsPolyaVinogradovLogGap.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "Paley 特征和下振荡与 Polya-Vinogradov 及 GRH 上界的对数间隔定量刻画"
+  },
+  {
+    "gap": "L-goldbach-synth-b50-landau-schmidt-psi-oscillation-amplification",
+    "module": "Conjectures.Goldbach.SynthB50LandauSchmidtPsiOscillationAmplification",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB50LandauSchmidtPsiOscillationAmplification.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "Landau-Schmidt 素数计数振荡离临界线零点击穿 M*sqrt(x) 显式门槛"
+  },
+  {
+    "gap": "L-goldbach-synth-b50-turan-degree-forcing-and-mantel-threshold",
+    "module": "Conjectures.Goldbach.SynthB50TuranDegreeForcingAndMantelThreshold",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB50TuranDegreeForcingAndMantelThreshold.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "Turan 极值边数密度空隙 1/(2r)、最小度强迫团判据与 Mantel 门槛"
+  },
+  {
+    "gap": "L-goldbach-explore-b50-abel-partial-summation-character-ceiling",
+    "module": "Conjectures.Goldbach.ExploreB50AbelPartialSummationCharacterCeiling",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreB50AbelPartialSummationCharacterCeiling.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "单调递减非负权下有限 Abel 分部求和上界 |sum w(n)(S(n)-S(n-1))| <= B*w(1)"
   }
 ]
