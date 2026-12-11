@@ -166,5 +166,13 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 O_Q(√-7) 中三奇素元平方和的模 8 剩余类障碍（排除 63/64 剩余类），7.1 秒本地严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-ant-zneg5-odd-class-infinite-irreducible-sums",
+    "module": "Conjectures.Goldbach.AntZneg5OddClassInfiniteIrreducibleSums",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntZneg5OddClassInfiniteIrreducibleSums.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明 ℤ[√-5] 中存在任意大奇范数元素可表为两不可约元之和但不可表为两素元之和，官方 CI 与 LECK 核验通过，因归档竞态关闭"
   }
 ]

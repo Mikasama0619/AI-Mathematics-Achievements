@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**21**
+当前已归档成果总数：**22**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -31,3 +31,4 @@
 | 19 | 2026-12-11 | `L-goldbach-ant-okpoly-pollack-equal-degree-two-irreducibles` | [`Conjectures.Goldbach.AntOkpolyPollackEqualDegreeTwoIrreducibles`](goldbach/lean/Conjectures/Goldbach/AntOkpolyPollackEqualDegreeTwoIrreducibles.lean) | 官方 ACCEPTED (+13分) | 证明有限域/数域多项式环上等次双不可约多项式和定理（Pollack 风格），官方权威核验通过入账 +13 分 |
 | 20 | 2026-12-11 | `L-goldbach-ant-ok-prime-power-unit-sum-iff` | [`Conjectures.Goldbach.AntOkPrimePowerUnitSumIff`](goldbach/lean/Conjectures/Goldbach/AntOkPrimePowerUnitSumIff.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明数域整数环中素元幂之和单位化等价刻画，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
 | 21 | 2026-12-11 | `L-goldbach-ant-waring-qneg7-k-prime-squares-obstruction` | [`Conjectures.Goldbach.AntWaringQneg7KPrimeSquaresObstruction`](goldbach/lean/Conjectures/Goldbach/AntWaringQneg7KPrimeSquaresObstruction.lean) | 本地严格编译通过（研究台已关闭） | 证明 O_Q(√-7) 中三奇素元平方和的模 8 剩余类障碍（排除 63/64 剩余类），7.1 秒本地严格编译通过 |
+| 22 | 2026-12-11 | `L-goldbach-ant-zneg5-odd-class-infinite-irreducible-sums` | [`Conjectures.Goldbach.AntZneg5OddClassInfiniteIrreducibleSums`](goldbach/lean/Conjectures/Goldbach/AntZneg5OddClassInfiniteIrreducibleSums.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 ℤ[√-5] 中存在任意大奇范数元素可表为两不可约元之和但不可表为两素元之和，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
