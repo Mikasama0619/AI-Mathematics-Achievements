@@ -582,5 +582,29 @@
     "status": "本地严格编译通过（题目已关闭）",
     "date": "2026-12-11",
     "note": "Hardy-Littlewood 奇异级数奇素因子放大因子 A(S) 的加性盈余下界与 2^|S| 上界"
+  },
+  {
+    "gap": "L-goldbach-explore-b53-mobius-sieve-parity-signed-weight-split",
+    "module": "Conjectures.Goldbach.ExploreB53MobiusSieveParitySignedWeightSplit",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreB53MobiusSieveParitySignedWeightSplit.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "有限集奇偶劈分与带符号 Mobius/Liouville 偏差反演恒等式"
+  },
+  {
+    "gap": "L-goldbach-synth-b53-brun-titchmarsh-factor-2-vs-prime-number-theorem",
+    "module": "Conjectures.Goldbach.SynthB53BrunTitchmarshFactor2VsPrimeNumberTheorem",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB53BrunTitchmarshFactor2VsPrimeNumberTheorem.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "q = x^alpha 处 Brun-Titchmarsh 相对算术级数素数定理主项精确比 2/(1-alpha)"
+  },
+  {
+    "gap": "L-goldbach-synth-b53-bdg-vinogradov-k-kplus1-vs-hua-2-pow-k-crossover",
+    "module": "Conjectures.Goldbach.SynthB53BdgVinogradovKKplus1VsHua2PowKCrossover",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB53BdgVinogradovKKplus1VsHua2PowKCrossover.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "Bourgain-Demeter-Guth 临界指数 k(k+1) 与华罗庚 2^k 阈值在 k=5 的精确交叉"
   }
 ]

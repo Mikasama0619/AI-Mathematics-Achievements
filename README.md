@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**73**
+当前已归档成果总数：**76**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -83,3 +83,6 @@
 | 71 | 2026-12-11 | `L-goldbach-synth-b51-weil-kloosterman-vs-deshouillers-iwaniec-bilinear-saving` | [`Conjectures.Goldbach.SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving`](goldbach/lean/Conjectures/Goldbach/SynthB51WeilKloostermanVsDeshouillersIwaniecBilinearSaving.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Weil Kloosterman 逐点界与 Deshouillers-Iwaniec 双线性谱平均相消倍数比较 |
 | 72 | 2026-12-11 | `L-goldbach-synth-b52-montgomery-gue-sinc-repulsion-gap` | [`Conjectures.Goldbach.SynthB52MontgomeryGueSincRepulsionGap`](goldbach/lean/Conjectures/Goldbach/SynthB52MontgomeryGueSincRepulsionGap.lean) | 本地严格编译通过（题目已关闭） | Montgomery GUE 零点排斥核 R2(u) 全局 [0,1] 界与短尺度 (pi*u)^2/3 二次消失界 |
 | 73 | 2026-12-11 | `L-goldbach-synth-b53-hardy-littlewood-singular-series-factor-amplification` | [`Conjectures.Goldbach.SynthB53HardyLittlewoodSingularSeriesFactorAmplification`](goldbach/lean/Conjectures/Goldbach/SynthB53HardyLittlewoodSingularSeriesFactorAmplification.lean) | 本地严格编译通过（题目已关闭） | Hardy-Littlewood 奇异级数奇素因子放大因子 A(S) 的加性盈余下界与 2^|S| 上界 |
+| 74 | 2026-12-11 | `L-goldbach-explore-b53-mobius-sieve-parity-signed-weight-split` | [`Conjectures.Goldbach.ExploreB53MobiusSieveParitySignedWeightSplit`](goldbach/lean/Conjectures/Goldbach/ExploreB53MobiusSieveParitySignedWeightSplit.lean) | 本地严格编译通过（题目已关闭） | 有限集奇偶劈分与带符号 Mobius/Liouville 偏差反演恒等式 |
+| 75 | 2026-12-11 | `L-goldbach-synth-b53-brun-titchmarsh-factor-2-vs-prime-number-theorem` | [`Conjectures.Goldbach.SynthB53BrunTitchmarshFactor2VsPrimeNumberTheorem`](goldbach/lean/Conjectures/Goldbach/SynthB53BrunTitchmarshFactor2VsPrimeNumberTheorem.lean) | 本地严格编译通过（题目已关闭） | q = x^alpha 处 Brun-Titchmarsh 相对算术级数素数定理主项精确比 2/(1-alpha) |
+| 76 | 2026-12-11 | `L-goldbach-synth-b53-bdg-vinogradov-k-kplus1-vs-hua-2-pow-k-crossover` | [`Conjectures.Goldbach.SynthB53BdgVinogradovKKplus1VsHua2PowKCrossover`](goldbach/lean/Conjectures/Goldbach/SynthB53BdgVinogradovKKplus1VsHua2PowKCrossover.lean) | 本地严格编译通过（题目已关闭） | Bourgain-Demeter-Guth 临界指数 k(k+1) 与华罗庚 2^k 阈值在 k=5 的精确交叉 |
