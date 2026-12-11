@@ -1258,5 +1258,20 @@
     "difficulty": "普通",
     "difficulty_en": "Medium",
     "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)"
+  },
+  {
+    "gap": "L-goldbach-red2-rough-mobius-least-factor-strict",
+    "module": "Conjectures.Goldbach.Red2RoughMobiusLeastFactorStrict",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/Red2RoughMobiusLeastFactorStrict.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "按最小素因子将 N-p=qm 分解，结合无平方因子条件与双射给出粗糙数 Möbius 求和递归式",
+    "title_zh": "粗糙数莫比乌斯和的严格最小素因子递归恒等式",
+    "title_en": "Strict Least-Prime-Factor Decomposition of Rough-Number Möbius Sums",
+    "note_en": "Decomposes shifted rough numbers N-p=qm via least prime factor q and squarefree bijection for Möbius sums",
+    "lines": 242,
+    "difficulty": "困难",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 CI + LECK ACCEPTED（归档竞态 superseded） / Official CI + LECK ACCEPTED (Superseded in race)"
   }
 ]
