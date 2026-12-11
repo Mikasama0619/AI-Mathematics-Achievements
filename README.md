@@ -1,7 +1,7 @@
 # AI Mathematics Achievements / AI 数学形式化证明成果库
 
-本项目归档在 Goldbach 研究台（Lean 4 / Mathlib）中通过严格形式化类型检查与核验的数学定理证明成果。  
-This repository archives formalized mathematical theorem proofs verified with strict type-checking in Lean 4 / Mathlib on the Goldbach Research Platform.
+本项目由 `@lifesize` 发起并由**知乎科学**联合推动，系统归档在知乎 AI4S 讨论社群「**知乎 研 Club**」系列研究活动中，依托 **Goldbach 形式化研究台**（Lean 4 / Mathlib4）自动求证并通过严格类型检查与独立内核复核的数学定理形式化证明成果。研究内容涵盖解析数论、筛法理论、加性组合、代数数论与特征和估计等方向。  
+*Initiated by `@lifesize` and co-promoted by **Zhihu Science**, this repository systematically archives formalized mathematical theorem proofs produced in the **Zhihu Research Club** (AI4S) initiative. All proofs are constructed in **Lean 4 / Mathlib4** on the **Goldbach Formal Research Platform** and have passed strict type-checking and independent kernel verification, spanning analytic number theory, sieve methods, additive combinatorics, algebraic number theory, and character sum estimates.*
 
 > **保密合规声明 / Confidentiality Notice**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。  
 > This repository only publishes proofs that have received official `ACCEPTED` verdicts or belong to formally closed tasks; all open/pending problems remain strictly confidential.
