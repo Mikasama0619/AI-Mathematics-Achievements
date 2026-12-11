@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**26**
+当前已归档成果总数：**27**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -36,3 +36,4 @@
 | 24 | 2026-12-11 | `L-goldbach-ant-qneg7-mixed-parity-four-shift-reduction` | [`Conjectures.Goldbach.AntQneg7MixedParityFourShiftReduction`](goldbach/lean/Conjectures/Goldbach/AntQneg7MixedParityFourShiftReduction.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 O_Q(√-7) 中偶范数混合奇偶元素的二元哥德巴赫四移位素元归约定理，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
 | 25 | 2026-12-11 | `L-goldbach-ant-qneg7-even-norm-infinite-nonrepresentable` | [`Conjectures.Goldbach.AntQneg7EvenNormInfiniteNonrepresentable`](goldbach/lean/Conjectures/Goldbach/AntQneg7EvenNormInfiniteNonrepresentable.lean) | 本地严格编译通过（研究台已关闭） | 证明 O_Q(√-7) 中偶范数无穷族 (66t+2)+ω 不可表为两素元之和（显式 4 移位因子分解），20 秒本地严格编译通过 |
 | 26 | 2026-12-11 | `L-goldbach-ant-okpoly-lemos-araujo-half-integer-monic` | [`Conjectures.Goldbach.AntOkpolyLemosAraujoHalfIntegerMonic`](goldbach/lean/Conjectures/Goldbach/AntOkpolyLemosAraujoHalfIntegerMonic.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 823 行纯初等形式化证明 Lemos–de Araújo (2017) 主定理：所有半整数虚二次域整数环 ℤ[(1+√(1-4m))/2][X] 上任意次数 ≥ 2 首一多项式皆可表为两首一不可约多项式之和（Jacobi 互反 + CRT + 双素理想 Eisenstein 判别法），官方 CI 与 LECK 核验通过 |
+| 27 | 2026-12-11 | `L-goldbach-synth-nagura-to-ramanujan-prime-dyadic-shell-transfer` | [`Conjectures.Goldbach.SynthNaguraToRamanujanPrimeDyadicShellTransfer`](goldbach/lean/Conjectures/Goldbach/SynthNaguraToRamanujanPrimeDyadicShellTransfer.lean) | 本地严格编译通过（研究台已关闭） | 证明 Nagura 乘法短区间素数定理向拉马努金二进壳层转移不等式，5.7 秒本地严格编译通过 |
