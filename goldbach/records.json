@@ -174,5 +174,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "证明 ℤ[√-5] 中存在任意大奇范数元素可表为两不可约元之和但不可表为两素元之和，官方 CI 与 LECK 核验通过，因归档竞态关闭"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg11-ternary-boundary-lines-mod-three",
+    "module": "Conjectures.Goldbach.AntQneg11TernaryBoundaryLinesModThree",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg11TernaryBoundaryLinesModThree.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明 O_Q(√-11) 第一象限沿水平线 b=3 与 b=4 的三元哥德巴赫模 3 障碍，官方 CI 与 LECK 核验通过，因归档竞态关闭"
   }
 ]
