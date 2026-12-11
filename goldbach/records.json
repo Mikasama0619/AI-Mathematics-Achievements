@@ -198,5 +198,13 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 O_Q(√-7) 中偶范数无穷族 (66t+2)+ω 不可表为两素元之和（显式 4 移位因子分解），20 秒本地严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-ant-okpoly-lemos-araujo-half-integer-monic",
+    "module": "Conjectures.Goldbach.AntOkpolyLemosAraujoHalfIntegerMonic",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntOkpolyLemosAraujoHalfIntegerMonic.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "823 行纯初等形式化证明 Lemos–de Araújo (2017) 主定理：所有半整数虚二次域整数环 ℤ[(1+√(1-4m))/2][X] 上任意次数 ≥ 2 首一多项式皆可表为两首一不可约多项式之和（Jacobi 互反 + CRT + 双素理想 Eisenstein 判别法），官方 CI 与 LECK 核验通过"
   }
 ]
