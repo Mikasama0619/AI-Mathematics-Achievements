@@ -126,5 +126,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "证明 O_Q(√-11) 中三个非零奇偶类中均存在素元，官方 CI 与 LECK 核验通过，因归档竞态关闭"
+  },
+  {
+    "gap": "L-goldbach-ant-zneg2-odd-re-binary-reduction",
+    "module": "Conjectures.Goldbach.AntZneg2OddReBinaryReduction",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntZneg2OddReBinaryReduction.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明 ℤ[√-2] 中实部为奇数的二元哥德巴赫归约定理，官方 CI 与 LECK 核验通过，因归档竞态关闭"
   }
 ]

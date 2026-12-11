@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**16**
+当前已归档成果总数：**17**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -26,3 +26,4 @@
 | 14 | 2026-12-11 | `L-goldbach-ant-qneg11-boundary-line-mod-three-obstruction` | [`Conjectures.Goldbach.AntQneg11BoundaryLineModThreeObstruction`](goldbach/lean/Conjectures/Goldbach/AntQneg11BoundaryLineModThreeObstruction.lean) | 官方 ACCEPTED (+7分) | 证明 O_Q(√-11) 中边界线模 3 障碍定理，官方权威核验通过入账 +7 分 |
 | 15 | 2026-12-11 | `L-goldbach-ant-qneg11-quadrant-binary-counterexample-19-42` | [`Conjectures.Goldbach.AntQneg11QuadrantBinaryCounterexample1942`](goldbach/lean/Conjectures/Goldbach/AntQneg11QuadrantBinaryCounterexample1942.lean) | 官方 ACCEPTED (+9分) | 证明 O_Q(√-11) 第一象限中 (19, 42) 无法表为两第一象限素元之和，官方权威核验通过入账 +9 分 |
 | 16 | 2026-12-11 | `L-goldbach-ant-qneg11-primes-in-all-nonzero-parities` | [`Conjectures.Goldbach.AntQneg11PrimesInAllNonzeroParities`](goldbach/lean/Conjectures/Goldbach/AntQneg11PrimesInAllNonzeroParities.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 O_Q(√-11) 中三个非零奇偶类中均存在素元，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
+| 17 | 2026-12-11 | `L-goldbach-ant-zneg2-odd-re-binary-reduction` | [`Conjectures.Goldbach.AntZneg2OddReBinaryReduction`](goldbach/lean/Conjectures/Goldbach/AntZneg2OddReBinaryReduction.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 ℤ[√-2] 中实部为奇数的二元哥德巴赫归约定理，官方 CI 与 LECK 核验通过，因归档竞态关闭 |
