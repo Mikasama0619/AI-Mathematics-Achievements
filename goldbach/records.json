@@ -214,5 +214,13 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 Nagura 乘法短区间素数定理向拉马努金二进壳层转移不等式，5.7 秒本地严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-synth-kneser-stabilizer-exceptional-set-sandwich",
+    "module": "Conjectures.Goldbach.SynthKneserStabilizerExceptionalSetSandwich",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthKneserStabilizerExceptionalSetSandwich.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明有限阿贝尔群 Kneser 稳定子群例外余集三明治界，3.8 秒本地严格编译通过"
   }
 ]
