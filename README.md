@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**61**
+当前已归档成果总数：**62**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -71,3 +71,4 @@
 | 59 | 2026-12-11 | `L-goldbach-anf-hlpower-prime-plus-prime-sq-mod3-collapse` | [`Conjectures.Goldbach.AnfHlpowerPrimePlusPrimeSqMod3Collapse`](goldbach/lean/Conjectures/Goldbach/AnfHlpowerPrimePlusPrimeSqMod3Collapse.lean) | 本地严格编译通过（题目已关闭） | 2n = p + q^2 在 6k+4 同余类上的模 3 完全坍缩判别 |
 | 60 | 2026-12-11 | `L-goldbach-anf-minp-goldbach-prime-mod6-gap-six` | [`Conjectures.Goldbach.AnfMinpGoldbachPrimeMod6GapSix`](goldbach/lean/Conjectures/Goldbach/AnfMinpGoldbachPrimeMod6GapSix.lean) | 本地严格编译通过（题目已关闭） | 3 不整除 2n 时哥德巴赫素数间距必为 6 的倍数且至少为 6 |
 | 61 | 2026-12-11 | `L-goldbach-synth-b49-erdos-heilbronn-distinct-sumset-floor` | [`Conjectures.Goldbach.SynthB49ErdosHeilbronnDistinctSumsetFloor`](goldbach/lean/Conjectures/Goldbach/SynthB49ErdosHeilbronnDistinctSumsetFloor.lean) | 官方 ACCEPTED (+2 分) | Erdos-Heilbronn 互异和集对角剔除亏损界与完全覆盖门槛 |
+| 62 | 2026-12-11 | `L-goldbach-explore-b49-harmonic-series-integral-sandwich` | [`Conjectures.Goldbach.ExploreB49HarmonicSeriesIntegralSandwich`](goldbach/lean/Conjectures/Goldbach/ExploreB49HarmonicSeriesIntegralSandwich.lean) | 官方 ACCEPTED (+2 分) | 调和级数部分和精确双边对数积分夹逼界 |

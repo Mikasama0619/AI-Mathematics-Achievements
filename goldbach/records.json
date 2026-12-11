@@ -486,5 +486,13 @@
     "status": "官方 ACCEPTED (+2 分)",
     "date": "2026-12-11",
     "note": "Erdos-Heilbronn 互异和集对角剔除亏损界与完全覆盖门槛"
+  },
+  {
+    "gap": "L-goldbach-explore-b49-harmonic-series-integral-sandwich",
+    "module": "Conjectures.Goldbach.ExploreB49HarmonicSeriesIntegralSandwich",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreB49HarmonicSeriesIntegralSandwich.lean",
+    "status": "官方 ACCEPTED (+2 分)",
+    "date": "2026-12-11",
+    "note": "调和级数部分和精确双边对数积分夹逼界"
   }
 ]
