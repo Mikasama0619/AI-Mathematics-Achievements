@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**12**
+当前已归档成果总数：**13**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -22,3 +22,4 @@
 | 10 | 2026-12-11 | `L-goldbach-ant-zsqrt3-no-norm-neg-one-and-fund-unit` | [`Conjectures.Goldbach.AntZsqrt3NoNormNegOneAndFundUnit`](goldbach/lean/Conjectures/Goldbach/AntZsqrt3NoNormNegOneAndFundUnit.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 实二次整环 Z[sqrt(3)] 无范数 -1 元与基本单位 2+sqrt(3) |
 | 11 | 2026-12-11 | `L-goldbach-ant-qneg11-norm-posdef-and-units` | [`Conjectures.Goldbach.AntQneg11NormPosdefAndUnits`](goldbach/lean/Conjectures/Goldbach/AntQneg11NormPosdefAndUnits.lean) | 官方 ACCEPTED (+3分) | 虚二次整环 Z[(1+sqrt(-11))/2] 范数正定配方与单位群 |
 | 12 | 2026-12-11 | `L-goldbach-ant-qneg7-norm-posdef-and-units` | [`Conjectures.Goldbach.AntQneg7NormPosdefAndUnits`](goldbach/lean/Conjectures/Goldbach/AntQneg7NormPosdefAndUnits.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 虚二次整环 Z[(1+sqrt(-7))/2] 范数正定配方与单位群 |
+| 13 | 2026-12-11 | `L-goldbach-ant-zneg5-two-three-irreducible-not-prime` | [`Conjectures.Goldbach.AntZneg5TwoThreeIrreducibleNotPrime`](goldbach/lean/Conjectures/Goldbach/AntZneg5TwoThreeIrreducibleNotPrime.lean) | 官方 ACCEPTED (+5分) | 虚二次整环 Z[sqrt(-5)] 中 2 与 3 不可约但非素元 |

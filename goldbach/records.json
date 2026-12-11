@@ -94,5 +94,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "虚二次整环 Z[(1+sqrt(-7))/2] 范数正定配方与单位群"
+  },
+  {
+    "gap": "L-goldbach-ant-zneg5-two-three-irreducible-not-prime",
+    "module": "Conjectures.Goldbach.AntZneg5TwoThreeIrreducibleNotPrime",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntZneg5TwoThreeIrreducibleNotPrime.lean",
+    "status": "官方 ACCEPTED (+5分)",
+    "date": "2026-12-11",
+    "note": "虚二次整环 Z[sqrt(-5)] 中 2 与 3 不可约但非素元"
   }
 ]
