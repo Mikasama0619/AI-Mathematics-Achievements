@@ -350,5 +350,13 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 Landau 双特征 Siegel 零点排斥律导出显式零点间隔与导子 Q 一致下界，9.0 秒一次严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-synth-b48-bombieri-large-sieve-large-values-ceiling",
+    "module": "Conjectures.Goldbach.SynthB48BombieriLargeSieveLargeValuesCeiling",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB48BombieriLargeSieveLargeValuesCeiling.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明 Bombieri 加权乘性大筛导出无权 L^2 上界与 Markov 大值计数上界及 Q <= sqrt(N) 平衡尺度界，5.5 秒一次严格编译通过"
   }
 ]
