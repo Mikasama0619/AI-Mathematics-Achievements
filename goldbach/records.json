@@ -1,0 +1,66 @@
+[
+  {
+    "gap": "L-goldbach-explore-additive-energy-representation-l2-cauchy-lower",
+    "module": "Conjectures.Goldbach.ExploreAdditiveEnergyRepresentationL2CauchyLower",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreAdditiveEnergyRepresentationL2CauchyLower.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "和集表法数质量守恒与 Cauchy-Schwarz 加性能量下界"
+  },
+  {
+    "gap": "L-goldbach-explore-brun-titchmarsh-sum-over-moduli-reciprocal-totient",
+    "module": "Conjectures.Goldbach.ExploreBrunTitchmarshSumOverModuliReciprocalTotient",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreBrunTitchmarshSumOverModuliReciprocalTotient.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Brun-Titchmarsh 模族求和与欧拉函数倒数转换"
+  },
+  {
+    "gap": "L-goldbach-explore-page-siegel-zero-repulsion-exclusion-interval",
+    "module": "Conjectures.Goldbach.ExplorePageSiegelZeroRepulsionExclusionInterval",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExplorePageSiegelZeroRepulsionExclusionInterval.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Page 零点禁区转显式 Siegel-Walfisz 对数幂节省"
+  },
+  {
+    "gap": "L-goldbach-explore-smooth-rough-dickman-complement-conservation",
+    "module": "Conjectures.Goldbach.ExploreSmoothRoughDickmanComplementConservation",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreSmoothRoughDickmanComplementConservation.lean",
+    "status": "本地严格编译通过（题目已关闭）",
+    "date": "2026-12-11",
+    "note": "y-光滑与 y-粗糙子集不相交及混合壳层基数守恒"
+  },
+  {
+    "gap": "L-goldbach-explore-tatuzawa-effective-siegel-dichotomy-exception",
+    "module": "Conjectures.Goldbach.ExploreTatuzawaEffectiveSiegelDichotomyException",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreTatuzawaEffectiveSiegelDichotomyException.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Tatuzawa 有限模集至多一例外模数剥离与有效下界"
+  },
+  {
+    "gap": "L-goldbach-synth-burgess-vs-polya-vinogradov-short-sum-crossover",
+    "module": "Conjectures.Goldbach.SynthBurgessVsPolyaVinogradovShortSumCrossover",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthBurgessVsPolyaVinogradovShortSumCrossover.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Burgess 与 Polya-Vinogradov 短特征和交叉窗口"
+  },
+  {
+    "gap": "L-goldbach-synth-motohashi-vs-mv-brun-titchmarsh-strict-improvement",
+    "module": "Conjectures.Goldbach.SynthMotohashiVsMvBrunTitchmarshStrictImprovement",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthMotohashiVsMvBrunTitchmarshStrictImprovement.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Motohashi 与 Montgomery-Vaughan 常数精确差值与比值"
+  },
+  {
+    "gap": "L-goldbach-synth-sum-product-exponent-hierarchy-elekes-solymosi-rudnev",
+    "module": "Conjectures.Goldbach.SynthSumProductExponentHierarchyElekesSolymosiRudnev",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthSumProductExponentHierarchyElekesSolymosiRudnev.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "Elekes / Solymosi / Rudnev-Stevens 和积指数阶梯"
+  }
+]

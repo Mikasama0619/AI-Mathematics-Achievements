@@ -1,0 +1,20 @@
+# AI Mathematics Achievements
+
+本项目归档在 Goldbach 研究台（Lean 4 / Mathlib）中通过严格形式化类型检查与核验的数学定理证明成果。
+
+> **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
+
+当前已归档成果总数：**8**
+
+## Goldbach Lean 4 证明归档列表
+
+| # | 日期 (UTC) | 题号 (Gap ID) | 模块 / 源码 | 验证状态 | 备注 / 摘要 |
+|---|---|---|---|---|---|
+| 1 | 2026-12-11 | `L-goldbach-explore-additive-energy-representation-l2-cauchy-lower` | [`Conjectures.Goldbach.ExploreAdditiveEnergyRepresentationL2CauchyLower`](goldbach/lean/Conjectures/Goldbach/ExploreAdditiveEnergyRepresentationL2CauchyLower.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 和集表法数质量守恒与 Cauchy-Schwarz 加性能量下界 |
+| 2 | 2026-12-11 | `L-goldbach-explore-brun-titchmarsh-sum-over-moduli-reciprocal-totient` | [`Conjectures.Goldbach.ExploreBrunTitchmarshSumOverModuliReciprocalTotient`](goldbach/lean/Conjectures/Goldbach/ExploreBrunTitchmarshSumOverModuliReciprocalTotient.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Brun-Titchmarsh 模族求和与欧拉函数倒数转换 |
+| 3 | 2026-12-11 | `L-goldbach-explore-page-siegel-zero-repulsion-exclusion-interval` | [`Conjectures.Goldbach.ExplorePageSiegelZeroRepulsionExclusionInterval`](goldbach/lean/Conjectures/Goldbach/ExplorePageSiegelZeroRepulsionExclusionInterval.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Page 零点禁区转显式 Siegel-Walfisz 对数幂节省 |
+| 4 | 2026-12-11 | `L-goldbach-explore-smooth-rough-dickman-complement-conservation` | [`Conjectures.Goldbach.ExploreSmoothRoughDickmanComplementConservation`](goldbach/lean/Conjectures/Goldbach/ExploreSmoothRoughDickmanComplementConservation.lean) | 本地严格编译通过（题目已关闭） | y-光滑与 y-粗糙子集不相交及混合壳层基数守恒 |
+| 5 | 2026-12-11 | `L-goldbach-explore-tatuzawa-effective-siegel-dichotomy-exception` | [`Conjectures.Goldbach.ExploreTatuzawaEffectiveSiegelDichotomyException`](goldbach/lean/Conjectures/Goldbach/ExploreTatuzawaEffectiveSiegelDichotomyException.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Tatuzawa 有限模集至多一例外模数剥离与有效下界 |
+| 6 | 2026-12-11 | `L-goldbach-synth-burgess-vs-polya-vinogradov-short-sum-crossover` | [`Conjectures.Goldbach.SynthBurgessVsPolyaVinogradovShortSumCrossover`](goldbach/lean/Conjectures/Goldbach/SynthBurgessVsPolyaVinogradovShortSumCrossover.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Burgess 与 Polya-Vinogradov 短特征和交叉窗口 |
+| 7 | 2026-12-11 | `L-goldbach-synth-motohashi-vs-mv-brun-titchmarsh-strict-improvement` | [`Conjectures.Goldbach.SynthMotohashiVsMvBrunTitchmarshStrictImprovement`](goldbach/lean/Conjectures/Goldbach/SynthMotohashiVsMvBrunTitchmarshStrictImprovement.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Motohashi 与 Montgomery-Vaughan 常数精确差值与比值 |
+| 8 | 2026-12-11 | `L-goldbach-synth-sum-product-exponent-hierarchy-elekes-solymosi-rudnev` | [`Conjectures.Goldbach.SynthSumProductExponentHierarchyElekesSolymosiRudnev`](goldbach/lean/Conjectures/Goldbach/SynthSumProductExponentHierarchyElekesSolymosiRudnev.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Elekes / Solymosi / Rudnev-Stevens 和积指数阶梯 |
