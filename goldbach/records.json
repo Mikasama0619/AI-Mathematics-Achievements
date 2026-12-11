@@ -222,5 +222,53 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明有限阿贝尔群 Kneser 稳定子群例外余集三明治界，3.8 秒本地严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-explore-erdos-fuchs-representation-variance-doubling",
+    "module": "Conjectures.Goldbach.ExploreErdosFuchsRepresentationVarianceDoubling",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/ExploreErdosFuchsRepresentationVarianceDoubling.lean",
+    "status": "官方 ACCEPTED (+3分)",
+    "date": "2026-12-11",
+    "note": "证明有限集和集配对的精确方差倍增恒等式与 Popoviciu 上界，官方核验通过入账 +3 分"
+  },
+  {
+    "gap": "L-goldbach-synth-ramanujan-sum-euler-product-singular-series",
+    "module": "Conjectures.Goldbach.SynthRamanujanSumEulerProductSingularSeries",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthRamanujanSumEulerProductSingularSeries.lean",
+    "status": "官方 ACCEPTED (+4分)",
+    "date": "2026-12-11",
+    "note": "证明无平方因子截断拉马努金三角和哥德巴赫奇异级数的精确欧拉乘积分解与奇数消零律，官方核验通过入账 +4 分"
+  },
+  {
+    "gap": "L-goldbach-synth-freiman-3k4-vs-additive-energy-dichotomy",
+    "module": "Conjectures.Goldbach.SynthFreiman3k4VsAdditiveEnergyDichotomy",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthFreiman3k4VsAdditiveEnergyDichotomy.lean",
+    "status": "官方 ACCEPTED (+4分)",
+    "date": "2026-12-11",
+    "note": "证明有限整数集 Freiman 3k-4 小倍增阈值与加性能量精确二分律，官方核验通过入账 +4 分"
+  },
+  {
+    "gap": "L-goldbach-synth-divisor-square-to-shifted-convolution-cauchy-ceiling",
+    "module": "Conjectures.Goldbach.SynthDivisorSquareToShiftedConvolutionCauchyCeiling",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthDivisorSquareToShiftedConvolutionCauchyCeiling.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明 Ramanujan-Wilson 除数平方和界耦合 Cauchy-Schwarz 的一致移位卷积上界，官方 CI 与 LECK 核验通过"
+  },
+  {
+    "gap": "L-goldbach-synth-kim-sarnak-7over64-to-selberg-exceptional-gap",
+    "module": "Conjectures.Goldbach.SynthKimSarnak7over64ToSelbergExceptionalGap",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthKimSarnak7over64ToSelbergExceptionalGap.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明 Kim-Sarnak 7/64 界导出 Maass 特征值精确下界 975/4096 > 9/40 与双线性节省门槛，4.5 秒一次编译通过"
+  },
+  {
+    "gap": "L-goldbach-synth-halasz-montgomery-large-values-duality-crossover",
+    "module": "Conjectures.Goldbach.SynthHalaszMontgomeryLargeValuesDualityCrossover",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthHalaszMontgomeryLargeValuesDualityCrossover.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明 Halász-Montgomery 大值法在 V^2 >= 2 G sqrt(T) 下的自吸收纯对角界与 T > N 优势，4.0 秒一次编译通过"
   }
 ]

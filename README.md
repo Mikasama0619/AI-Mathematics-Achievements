@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**28**
+当前已归档成果总数：**34**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -38,3 +38,9 @@
 | 26 | 2026-12-11 | `L-goldbach-ant-okpoly-lemos-araujo-half-integer-monic` | [`Conjectures.Goldbach.AntOkpolyLemosAraujoHalfIntegerMonic`](goldbach/lean/Conjectures/Goldbach/AntOkpolyLemosAraujoHalfIntegerMonic.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 823 行纯初等形式化证明 Lemos–de Araújo (2017) 主定理：所有半整数虚二次域整数环 ℤ[(1+√(1-4m))/2][X] 上任意次数 ≥ 2 首一多项式皆可表为两首一不可约多项式之和（Jacobi 互反 + CRT + 双素理想 Eisenstein 判别法），官方 CI 与 LECK 核验通过 |
 | 27 | 2026-12-11 | `L-goldbach-synth-nagura-to-ramanujan-prime-dyadic-shell-transfer` | [`Conjectures.Goldbach.SynthNaguraToRamanujanPrimeDyadicShellTransfer`](goldbach/lean/Conjectures/Goldbach/SynthNaguraToRamanujanPrimeDyadicShellTransfer.lean) | 本地严格编译通过（研究台已关闭） | 证明 Nagura 乘法短区间素数定理向拉马努金二进壳层转移不等式，5.7 秒本地严格编译通过 |
 | 28 | 2026-12-11 | `L-goldbach-synth-kneser-stabilizer-exceptional-set-sandwich` | [`Conjectures.Goldbach.SynthKneserStabilizerExceptionalSetSandwich`](goldbach/lean/Conjectures/Goldbach/SynthKneserStabilizerExceptionalSetSandwich.lean) | 本地严格编译通过（研究台已关闭） | 证明有限阿贝尔群 Kneser 稳定子群例外余集三明治界，3.8 秒本地严格编译通过 |
+| 29 | 2026-12-11 | `L-goldbach-explore-erdos-fuchs-representation-variance-doubling` | [`Conjectures.Goldbach.ExploreErdosFuchsRepresentationVarianceDoubling`](goldbach/lean/Conjectures/Goldbach/ExploreErdosFuchsRepresentationVarianceDoubling.lean) | 官方 ACCEPTED (+3分) | 证明有限集和集配对的精确方差倍增恒等式与 Popoviciu 上界，官方核验通过入账 +3 分 |
+| 30 | 2026-12-11 | `L-goldbach-synth-ramanujan-sum-euler-product-singular-series` | [`Conjectures.Goldbach.SynthRamanujanSumEulerProductSingularSeries`](goldbach/lean/Conjectures/Goldbach/SynthRamanujanSumEulerProductSingularSeries.lean) | 官方 ACCEPTED (+4分) | 证明无平方因子截断拉马努金三角和哥德巴赫奇异级数的精确欧拉乘积分解与奇数消零律，官方核验通过入账 +4 分 |
+| 31 | 2026-12-11 | `L-goldbach-synth-freiman-3k4-vs-additive-energy-dichotomy` | [`Conjectures.Goldbach.SynthFreiman3k4VsAdditiveEnergyDichotomy`](goldbach/lean/Conjectures/Goldbach/SynthFreiman3k4VsAdditiveEnergyDichotomy.lean) | 官方 ACCEPTED (+4分) | 证明有限整数集 Freiman 3k-4 小倍增阈值与加性能量精确二分律，官方核验通过入账 +4 分 |
+| 32 | 2026-12-11 | `L-goldbach-synth-divisor-square-to-shifted-convolution-cauchy-ceiling` | [`Conjectures.Goldbach.SynthDivisorSquareToShiftedConvolutionCauchyCeiling`](goldbach/lean/Conjectures/Goldbach/SynthDivisorSquareToShiftedConvolutionCauchyCeiling.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 证明 Ramanujan-Wilson 除数平方和界耦合 Cauchy-Schwarz 的一致移位卷积上界，官方 CI 与 LECK 核验通过 |
+| 33 | 2026-12-11 | `L-goldbach-synth-kim-sarnak-7over64-to-selberg-exceptional-gap` | [`Conjectures.Goldbach.SynthKimSarnak7over64ToSelbergExceptionalGap`](goldbach/lean/Conjectures/Goldbach/SynthKimSarnak7over64ToSelbergExceptionalGap.lean) | 本地严格编译通过（研究台已关闭） | 证明 Kim-Sarnak 7/64 界导出 Maass 特征值精确下界 975/4096 > 9/40 与双线性节省门槛，4.5 秒一次编译通过 |
+| 34 | 2026-12-11 | `L-goldbach-synth-halasz-montgomery-large-values-duality-crossover` | [`Conjectures.Goldbach.SynthHalaszMontgomeryLargeValuesDualityCrossover`](goldbach/lean/Conjectures/Goldbach/SynthHalaszMontgomeryLargeValuesDualityCrossover.lean) | 本地严格编译通过（研究台已关闭） | 证明 Halász-Montgomery 大值法在 V^2 >= 2 G sqrt(T) 下的自吸收纯对角界与 T > N 优势，4.0 秒一次编译通过 |
