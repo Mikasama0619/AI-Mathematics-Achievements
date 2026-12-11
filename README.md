@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**45**
+当前已归档成果总数：**46**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -55,3 +55,4 @@
 | 43 | 2026-12-11 | `L-goldbach-synth-b47-squarefree-erdos-kac-intersection-floor` | [`Conjectures.Goldbach.SynthB47SquarefreeErdosKacIntersectionFloor`](goldbach/lean/Conjectures/Goldbach/SynthB47SquarefreeErdosKacIntersectionFloor.lean) | 本地严格编译通过（研究台已关闭） | 结合 Gegenbauer 无平方因子密度与 Erdős-Kac 中心带集中性证明正交集存活裕度，11.6 秒严格编译通过 |
 | 44 | 2026-12-11 | `L-goldbach-synth-b48-landau-repulsion-second-zero-gap` | [`Conjectures.Goldbach.SynthB48LandauRepulsionSecondZeroGap`](goldbach/lean/Conjectures/Goldbach/SynthB48LandauRepulsionSecondZeroGap.lean) | 本地严格编译通过（研究台已关闭） | 证明 Landau 双特征 Siegel 零点排斥律导出显式零点间隔与导子 Q 一致下界，9.0 秒一次严格编译通过 |
 | 45 | 2026-12-11 | `L-goldbach-synth-b48-bombieri-large-sieve-large-values-ceiling` | [`Conjectures.Goldbach.SynthB48BombieriLargeSieveLargeValuesCeiling`](goldbach/lean/Conjectures/Goldbach/SynthB48BombieriLargeSieveLargeValuesCeiling.lean) | 本地严格编译通过（研究台已关闭） | 证明 Bombieri 加权乘性大筛导出无权 L^2 上界与 Markov 大值计数上界及 Q <= sqrt(N) 平衡尺度界，5.5 秒一次严格编译通过 |
+| 46 | 2026-12-11 | `L-goldbach-synth-b48-bkt-finite-field-sum-product-dichotomy` | [`Conjectures.Goldbach.SynthB48BktFiniteFieldSumProductDichotomy`](goldbach/lean/Conjectures/Goldbach/SynthB48BktFiniteFieldSumProductDichotomy.lean) | 本地严格编译通过（研究台已关闭） | 证明 Bourgain-Katz-Tao 有限域和积下界导出联合乘积底线与小倍增强制乘性扩张二分律，5.7 秒一次严格编译通过 |

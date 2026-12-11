@@ -358,5 +358,13 @@
     "status": "本地严格编译通过（研究台已关闭）",
     "date": "2026-12-11",
     "note": "证明 Bombieri 加权乘性大筛导出无权 L^2 上界与 Markov 大值计数上界及 Q <= sqrt(N) 平衡尺度界，5.5 秒一次严格编译通过"
+  },
+  {
+    "gap": "L-goldbach-synth-b48-bkt-finite-field-sum-product-dichotomy",
+    "module": "Conjectures.Goldbach.SynthB48BktFiniteFieldSumProductDichotomy",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/SynthB48BktFiniteFieldSumProductDichotomy.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "证明 Bourgain-Katz-Tao 有限域和积下界导出联合乘积底线与小倍增强制乘性扩张二分律，5.7 秒一次严格编译通过"
   }
 ]
