@@ -78,5 +78,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "实二次整环 Z[sqrt(3)] 无范数 -1 元与基本单位 2+sqrt(3)"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg11-norm-posdef-and-units",
+    "module": "Conjectures.Goldbach.AntQneg11NormPosdefAndUnits",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg11NormPosdefAndUnits.lean",
+    "status": "官方 ACCEPTED (+3分)",
+    "date": "2026-12-11",
+    "note": "虚二次整环 Z[(1+sqrt(-11))/2] 范数正定配方与单位群"
   }
 ]
