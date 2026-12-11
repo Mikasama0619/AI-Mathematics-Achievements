@@ -1213,5 +1213,50 @@
     "difficulty_en": "Very Hard",
     "status_bilingual": "官方 ACCEPTED (+3 分) / Official ACCEPTED (+3 pts)",
     "note_en": "Convergence of odd-center paired square-root series and explicit integral real-tail bound"
+  },
+  {
+    "gap": "L-goldbach-qneg-eleven-positive-height-local-classes",
+    "module": "Conjectures.Goldbach.QnegElevenPositiveHeightLocalClasses",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/QnegElevenPositiveHeightLocalClasses.lean",
+    "status": "官方 ACCEPTED (+1 分)",
+    "date": "2026-12-11",
+    "note": "判别式 -11 范数在正高度分拆下的模 6 局部可容许性完整充要分类",
+    "title_zh": "O_ℚ(√-11) 正高度分拆模 6 局部可容许性完整分类定理",
+    "title_en": "Mod-6 Local Admissibility Classification for Positive-Height Splits in O_ℚ(√-11)",
+    "note_en": "Complete mod-6 local admissibility classification for positive-height norm splits in O_ℚ(√-11)",
+    "lines": 70,
+    "difficulty": "普通",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+1 分) / Official ACCEPTED (+1 pts)"
+  },
+  {
+    "gap": "L-goldbach-red2-rough-selector-pigeonhole",
+    "module": "Conjectures.Goldbach.Red2RoughSelectorPigeonhole",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/Red2RoughSelectorPigeonhole.lean",
+    "status": "官方 ACCEPTED (+1 分)",
+    "date": "2026-12-11",
+    "note": "无平方因子数 P 的因子计数 2^omega(P) 与 Mobius 加权选择子抽屉超界引理",
+    "title_zh": "无平方因子数粗糙选择子计数与 Möbius 抽屉引理",
+    "title_en": "Squarefree Rough Selector Divisor Count & Möbius Pigeonhole Lemma",
+    "note_en": "Divisor count 2^ω(P) for squarefree P and pigeonhole bound for Möbius-weighted selector sums",
+    "lines": 89,
+    "difficulty": "普通",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED (+1 分) / Official ACCEPTED (+1 pts)"
+  },
+  {
+    "gap": "L-goldbach-red2-rough-selector-mobius-inversion",
+    "module": "Conjectures.Goldbach.Red2RoughSelectorMobiusInversion",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/Red2RoughSelectorMobiusInversion.lean",
+    "status": "本地严格编译通过（研究台已关闭）",
+    "date": "2026-12-11",
+    "note": "有限素数集上的粗糙 Mobius 选择子反演恒等式",
+    "title_zh": "粗糙素数和有限 Möbius 选择子反演恒等式",
+    "title_en": "Finite Rough-Prime Möbius Selector Inversion Identity",
+    "note_en": "Finite rough-prime Möbius selector inversion identity via divisor sum exchange",
+    "lines": 85,
+    "difficulty": "普通",
+    "difficulty_en": "Medium",
+    "status_bilingual": "本地严格编译通过（研究台已关闭） / Local Strict Build Passed (Task Closed)"
   }
 ]
