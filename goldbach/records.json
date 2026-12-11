@@ -134,5 +134,13 @@
     "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
     "date": "2026-12-11",
     "note": "证明 ℤ[√-2] 中实部为奇数的二元哥德巴赫归约定理，官方 CI 与 LECK 核验通过，因归档竞态关闭"
+  },
+  {
+    "gap": "L-goldbach-ant-okpoly-eisenstein-monic-degree-n-split",
+    "module": "Conjectures.Goldbach.AntOkpolyEisensteinMonicDegreeNSplit",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntOkpolyEisensteinMonicDegreeNSplit.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明由 Eisenstein 判别法构造多项式环首一 n 次不可约双素元拆分，官方 CI 与 LECK 核验通过，因归档竞态关闭"
   }
 ]
