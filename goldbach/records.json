@@ -118,5 +118,13 @@
     "status": "官方 ACCEPTED (+9分)",
     "date": "2026-12-11",
     "note": "证明 O_Q(√-11) 第一象限中 (19, 42) 无法表为两第一象限素元之和，官方权威核验通过入账 +9 分"
+  },
+  {
+    "gap": "L-goldbach-ant-qneg11-primes-in-all-nonzero-parities",
+    "module": "Conjectures.Goldbach.AntQneg11PrimesInAllNonzeroParities",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntQneg11PrimesInAllNonzeroParities.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "证明 O_Q(√-11) 中三个非零奇偶类中均存在素元，官方 CI 与 LECK 核验通过，因归档竞态关闭"
   }
 ]
