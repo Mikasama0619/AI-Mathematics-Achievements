@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**80**
+当前已归档成果总数：**81**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -90,3 +90,4 @@
 | 78 | 2026-12-11 | `L-goldbach-explore-b53-coprime-residue-average-pigeonhole-max-min` | [`Conjectures.Goldbach.ExploreB53CoprimeResidueAveragePigeonholeMaxMin`](goldbach/lean/Conjectures/Goldbach/ExploreB53CoprimeResidueAveragePigeonholeMaxMin.lean) | 本地严格编译通过（题目已关闭） | Finset 逆 Markov 定理：一致上界 U 强迫 (1-gamma)/(U/pi_bar - gamma) 富集类比例 |
 | 79 | 2026-12-11 | `L-goldbach-synth-b53-selberg-sieve-2-over-log-vs-trivial-totient-saving` | [`Conjectures.Goldbach.SynthB53SelbergSieve2OverLogVsTrivialTotientSaving`](goldbach/lean/Conjectures/Goldbach/SynthB53SelbergSieve2OverLogVsTrivialTotientSaving.lean) | 本地严格编译通过（题目已关闭） | Brun-Titchmarsh 严格优于平凡同余类计数 x/q 的精确对数阈值 |
 | 80 | 2026-12-11 | `L-goldbach-synth-b53-waring-wooley-log-vs-classical-2-pow-k-gap` | [`Conjectures.Goldbach.SynthB53WaringWooleyLogVsClassical2PowKGap`](goldbach/lean/Conjectures/Goldbach/SynthB53WaringWooleyLogVsClassical2PowKGap.lean) | 本地严格编译通过（题目已关闭） | k >= 5 时 Waring 圆法变量数 Wooley < BDG < 华罗庚严格三层不等式链 |
+| 81 | 2026-12-11 | `L-goldbach-alpoge-odd-center-real-tail` | [`Conjectures.Goldbach.AlpogeOddCenterRealTail`](goldbach/lean/Conjectures/Goldbach/AlpogeOddCenterRealTail.lean) | 官方 ACCEPTED (+3 分) | 中心值配对平方根级数收敛性与精确积分实尾界 |

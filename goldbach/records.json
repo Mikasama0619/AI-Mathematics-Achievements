@@ -638,5 +638,13 @@
     "status": "本地严格编译通过（题目已关闭）",
     "date": "2026-12-11",
     "note": "k >= 5 时 Waring 圆法变量数 Wooley < BDG < 华罗庚严格三层不等式链"
+  },
+  {
+    "gap": "L-goldbach-alpoge-odd-center-real-tail",
+    "module": "Conjectures.Goldbach.AlpogeOddCenterRealTail",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AlpogeOddCenterRealTail.lean",
+    "status": "官方 ACCEPTED (+3 分)",
+    "date": "2026-12-11",
+    "note": "中心值配对平方根级数收敛性与精确积分实尾界"
   }
 ]
