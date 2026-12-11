@@ -70,5 +70,13 @@
     "status": "官方 ACCEPTED (+2分)",
     "date": "2026-12-11",
     "note": "代数整数环 O_K 单位放缩保持二元素元和"
+  },
+  {
+    "gap": "L-goldbach-ant-zsqrt3-no-norm-neg-one-and-fund-unit",
+    "module": "Conjectures.Goldbach.AntZsqrt3NoNormNegOneAndFundUnit",
+    "repo_file": "goldbach/lean/Conjectures/Goldbach/AntZsqrt3NoNormNegOneAndFundUnit.lean",
+    "status": "官方 CI + LECK ACCEPTED（归档竞态 superseded）",
+    "date": "2026-12-11",
+    "note": "实二次整环 Z[sqrt(3)] 无范数 -1 元与基本单位 2+sqrt(3)"
   }
 ]

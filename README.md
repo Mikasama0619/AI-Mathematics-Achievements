@@ -4,7 +4,7 @@
 
 > **保密合规声明**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。
 
-当前已归档成果总数：**9**
+当前已归档成果总数：**10**
 
 ## Goldbach Lean 4 证明归档列表
 
@@ -19,3 +19,4 @@
 | 7 | 2026-12-11 | `L-goldbach-synth-motohashi-vs-mv-brun-titchmarsh-strict-improvement` | [`Conjectures.Goldbach.SynthMotohashiVsMvBrunTitchmarshStrictImprovement`](goldbach/lean/Conjectures/Goldbach/SynthMotohashiVsMvBrunTitchmarshStrictImprovement.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Motohashi 与 Montgomery-Vaughan 常数精确差值与比值 |
 | 8 | 2026-12-11 | `L-goldbach-synth-sum-product-exponent-hierarchy-elekes-solymosi-rudnev` | [`Conjectures.Goldbach.SynthSumProductExponentHierarchyElekesSolymosiRudnev`](goldbach/lean/Conjectures/Goldbach/SynthSumProductExponentHierarchyElekesSolymosiRudnev.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | Elekes / Solymosi / Rudnev-Stevens 和积指数阶梯 |
 | 9 | 2026-12-11 | `L-goldbach-ant-ok-unit-scaling-binary-prime-sum` | [`Conjectures.Goldbach.AntOkUnitScalingBinaryPrimeSum`](goldbach/lean/Conjectures/Goldbach/AntOkUnitScalingBinaryPrimeSum.lean) | 官方 ACCEPTED (+2分) | 代数整数环 O_K 单位放缩保持二元素元和 |
+| 10 | 2026-12-11 | `L-goldbach-ant-zsqrt3-no-norm-neg-one-and-fund-unit` | [`Conjectures.Goldbach.AntZsqrt3NoNormNegOneAndFundUnit`](goldbach/lean/Conjectures/Goldbach/AntZsqrt3NoNormNegOneAndFundUnit.lean) | 官方 CI + LECK ACCEPTED（归档竞态 superseded） | 实二次整环 Z[sqrt(3)] 无范数 -1 元与基本单位 2+sqrt(3) |
