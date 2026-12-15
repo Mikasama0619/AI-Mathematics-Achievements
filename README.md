@@ -3,7 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg?logo=lean)](https://lean-lang.org/)
 [![Mathlib4](https://img.shields.io/badge/Mathlib4-Verified-brightgreen.svg)](https://github.com/leanprover-community/mathlib4)
 [![Goldbach Standard Proofs](https://img.shields.io/badge/Goldbach%20Proofs-85-orange.svg)](#按难度分类总览--overview-by-difficulty)
-[![Triangle Log Saving](https://img.shields.io/badge/Triangle%20Log%20Saving-10-blue.svg)](triangle-log-saving/)
+[![Triangle Log Saving](https://img.shields.io/badge/Triangle%20Log%20Saving-13-blue.svg)](triangle-log-saving/)
 [![Frontier Proofs](https://img.shields.io/badge/Frontier%20Proofs-2%20(178k%2B%20lines)-blueviolet.svg)](goldbach/frontier-proofs/)
 
 本仓库收录的所有形式化证明均由仓库作者个人借助 AI 自动生成、推理与形式化构建，并已通过 **Lean 4 / Mathlib4** 严格类型检查，官方验收状态另行标注。项目源自 `@lifesize` 发起、**知乎科学**联合推动的知乎 AI4S 讨论社群「**知乎 研 Club**」活动，归档成果对应官方协作研究台：**[数千Agent合作攀登证明强哥德巴赫猜想](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-red2-rough-selector-pigeonhole#top)**。研究内容涵盖解析数论、筛法理论、加性组合、代数数论与特征和估计等方向。
@@ -13,14 +13,14 @@
 > **保密合规声明 / Confidentiality Notice**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。  
 > This repository only publishes proofs that have received official `ACCEPTED` verdicts or belong to formally closed tasks; all open/pending problems remain strictly confidential.
 
-当前已归档常规成果总数 / Total Standard Archived Proofs：**95** ｜ 前沿大型证明项目 / Frontier Proof Projects：**2**
+当前已归档常规成果总数 / Total Standard Archived Proofs：**98** ｜ 前沿大型证明项目 / Frontier Proof Projects：**2**
 
 ---
 
 ## 研究台归档 / Research Desk Archives
 
 - [强哥德巴赫猜想 / Strong Goldbach Conjecture](goldbach/)：85 项常规归档、2 项前沿项目 / 85 standard entries, 2 frontier projects.
-- [单点零点分析 / Triangle Log Saving](triangle-log-saving/)：10 项归档，区分官方验收与独立本地验证 / 10 entries with separate official and local verification labels.
+- [单点零点分析 / Triangle Log Saving](triangle-log-saving/)：13 项归档，区分官方验收与独立本地验证 / 13 entries with separate official and local verification labels.
 
 ---
 

@@ -17,7 +17,9 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-k02-1",
     "source_sha256": "ab369307f96a9aad23a29ed21214334d10cbb7a156a8e9d1046ab9f90cd64bf0",
     "verification": "official_accepted",
-    "official_points": 18
+    "official_points": 18,
+    "official_published_sha": "7191852943d4d8cc467ed75c0c8997948a48125a",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/7191852943d4d8cc467ed75c0c8997948a48125a/lean/Conjectures/TriangleLogSaving/K021.lean"
   },
   {
     "gap": "L-triangle-log-saving-k09-1",
@@ -37,7 +39,9 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-k09-1",
     "source_sha256": "15b33af0f86dc27194e08e0e9f06a7eec9bf49c5a0a1c4260baecfc723d92bf1",
     "verification": "official_accepted",
-    "official_points": 17
+    "official_points": 17,
+    "official_published_sha": "21a700934f6913d8394cffbb5b32c366498f95f9",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/21a700934f6913d8394cffbb5b32c366498f95f9/lean/Conjectures/TriangleLogSaving/K091.lean"
   },
   {
     "gap": "L-triangle-log-saving-m05a-1",
@@ -57,7 +61,9 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-m05a-1",
     "source_sha256": "c23ee57b4b0f2163318fd15d19858eb84c2bebc6f3f637098c5d97eae1b6f547",
     "verification": "official_accepted",
-    "official_points": 16
+    "official_points": 16,
+    "official_published_sha": "b013d0a0be020776b5d0c1a908321256c0e92885",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/b013d0a0be020776b5d0c1a908321256c0e92885/lean/Conjectures/TriangleLogSaving/M05a1.lean"
   },
   {
     "gap": "L-triangle-log-saving-r08d",
@@ -77,7 +83,9 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-r08d",
     "source_sha256": "1f0d103b2ce00c65da5189d1b0834a46fdabbeed5656b8b6d8ff855993dd3228",
     "verification": "official_accepted",
-    "official_points": 21
+    "official_points": 21,
+    "official_published_sha": "0ec32edfcd2f029e52a0cb9fcd3e35e35a2ad9f3",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/0ec32edfcd2f029e52a0cb9fcd3e35e35a2ad9f3/lean/Conjectures/Cuts/Refuteba3e2683fc17588e1a542736.lean"
   },
   {
     "gap": "L-triangle-log-saving-t02-1",
@@ -97,7 +105,31 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-t02-1",
     "source_sha256": "fea8b332bb89dfbf0cbfeddf662f71f38b4e30f5bf5aeb9ee7cd48be00c3032b",
     "verification": "official_accepted",
-    "official_points": 19
+    "official_points": 19,
+    "official_published_sha": "6a703e516568e2102c68fcc6f738f53992c6d55b",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/6a703e516568e2102c68fcc6f738f53992c6d55b/lean/Conjectures/TriangleLogSaving/T021.lean"
+  },
+  {
+    "gap": "L-triangle-log-saving-t03-1",
+    "module": "Conjectures.TriangleLogSaving.T031",
+    "repo_file": "triangle-log-saving/lean/Conjectures/TriangleLogSaving/T031.lean",
+    "status": "官方 ACCEPTED（+21 分）",
+    "date": "2026-12-15",
+    "note": "计算平移、调制高斯函数的傅里叶变换，并在给定恒等式下显式化简对应的求和项。",
+    "lines": 118,
+    "difficulty": "困难",
+    "title_zh": "调制高斯函数的傅里叶变换",
+    "title_en": "Fourier Transform of a Modulated Gaussian",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED（+21 分） / Official ACCEPTED (+21 pts)",
+    "note_en": "Compute the transform of a shifted, modulated Gaussian and use it to simplify the sum in the stated conditional identity.",
+    "kind": "prove",
+    "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-t03-1",
+    "source_sha256": "9dbc0fc76a2a1ac7332bd091d420d5ae42f8f4bd492d83e087e0f76e4c07ce4e",
+    "verification": "official_accepted",
+    "official_points": 21,
+    "official_published_sha": "f56f637f434267276ab380248c0da2cb1b004e7c",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/f56f637f434267276ab380248c0da2cb1b004e7c/lean/Conjectures/TriangleLogSaving/T031.lean"
   },
   {
     "gap": "L-triangle-log-saving-t05-1",
@@ -117,7 +149,9 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-t05-1",
     "source_sha256": "40ce2535a4c2411f89550133bf5ad903aca013691773500becfb953738b081ea",
     "verification": "official_accepted",
-    "official_points": 20
+    "official_points": 20,
+    "official_published_sha": "c5dd6d45473e4076f321d7814d492d647431cbaa",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c5dd6d45473e4076f321d7814d492d647431cbaa/lean/Conjectures/TriangleLogSaving/T051.lean"
   },
   {
     "gap": "L-triangle-log-saving-t05-2",
@@ -142,6 +176,50 @@
     "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/1e8f9075567d46c1360e9195bfefc665a63b8d7d/lean/Conjectures/TriangleLogSaving/T052.lean"
   },
   {
+    "gap": "L-triangle-log-saving-t06-1",
+    "module": "Conjectures.TriangleLogSaving.T061",
+    "repo_file": "triangle-log-saving/lean/Conjectures/TriangleLogSaving/T061.lean",
+    "status": "官方 ACCEPTED（+21 分）",
+    "date": "2026-12-15",
+    "note": "在导数和扰动的显式界下，每个隔离邻域恰有一个扰动后零点，邻域之外没有其他零点。",
+    "lines": 143,
+    "difficulty": "困难",
+    "title_zh": "小扰动下实零点的唯一性与定位",
+    "title_en": "Uniqueness and Localization of Real Zeros Under Small Perturbations",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED（+21 分） / Official ACCEPTED (+21 pts)",
+    "note_en": "Under explicit derivative and perturbation bounds, each isolated neighborhood contains exactly one perturbed zero, with no additional zeros outside.",
+    "kind": "prove",
+    "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-t06-1",
+    "source_sha256": "3681e7f07c21bf173e186309055a76a7f00f3ca4a58848aaac6347cc6a5a0e90",
+    "verification": "official_accepted",
+    "official_points": 21,
+    "official_published_sha": "4c7e7990bca7164fc98d087b0bca67ca465ee9b6",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4c7e7990bca7164fc98d087b0bca67ca465ee9b6/lean/Conjectures/TriangleLogSaving/T061.lean"
+  },
+  {
+    "gap": "L-triangle-log-saving-z08-4",
+    "module": "Conjectures.Cuts.Refutedd552d31165cb31627e3a8f6",
+    "repo_file": "triangle-log-saving/lean/Conjectures/Cuts/Refutedd552d31165cb31627e3a8f6.lean",
+    "status": "官方 ACCEPTED（反驳，+16 分）",
+    "date": "2026-12-15",
+    "note": "构造一个满足冻结假设的单项，其权重严格为正，但阈值令右端为零，因而反驳冻结命题。",
+    "lines": 58,
+    "difficulty": "普通",
+    "title_zh": "短窗尾部代价零分支的反例",
+    "title_en": "Counterexample to the Zero Branch of the Short-Window Tail Bound",
+    "difficulty_en": "Medium",
+    "status_bilingual": "官方 ACCEPTED（反驳，+16 分） / Official ACCEPTED (refutation, +16 pts)",
+    "note_en": "A single term satisfies the frozen hypotheses and has positive weight while the threshold makes the right-hand side zero, refuting the frozen statement.",
+    "kind": "refute",
+    "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-z08-4",
+    "source_sha256": "c2fbeabcaa0c9e014c3ac70769d41e4ea351313dbc642faabe943f8225dd42c0",
+    "verification": "official_accepted",
+    "official_points": 16,
+    "official_published_sha": "24d078fac02573b1c12c32a560521b5c754111b3",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/24d078fac02573b1c12c32a560521b5c754111b3/lean/Conjectures/Cuts/Refutedd552d31165cb31627e3a8f6.lean"
+  },
+  {
     "gap": "L-triangle-log-saving-m02d-1",
     "module": "Conjectures.TriangleLogSaving.M02d1",
     "repo_file": "triangle-log-saving/lean/Conjectures/TriangleLogSaving/M02d1.lean",
@@ -159,7 +237,8 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-m02d-1",
     "source_sha256": "b1cf0f5ee2f81c852ee0d8e175db6ad89895a9f4f7a891f26462d1aefd5f5c72",
     "verification": "locally_verified_other_first",
-    "public_task_run_id": 1797362485845656
+    "public_task_run_id": 1797362485845656,
+    "public_task_result": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/762d5521f992933d96e59994480e84ecdf18ae97"
   },
   {
     "gap": "L-triangle-log-saving-m05b-1",
@@ -179,7 +258,8 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-m05b-1",
     "source_sha256": "bc70bedfeeb640a8489e8a1b2dc1a26a0365f93d53e2aa303d92e5fde7366edf",
     "verification": "locally_verified_other_first",
-    "public_task_run_id": 1797362203198125
+    "public_task_run_id": 1797362203198125,
+    "public_task_result": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/b01751b1ff56bb4199ce3f66fa99d04fc3907656"
   },
   {
     "gap": "L-triangle-log-saving-y06-1",
@@ -199,6 +279,7 @@
     "task_url": "https://www.goldbach.tech/problems/triangle-log-saving?lang=zh&lemma=L-triangle-log-saving-y06-1",
     "source_sha256": "dc8fa377b762ad1d0e978ef2f044e26de3f8d12dc0308becf85c8964b79a4af0",
     "verification": "locally_verified_other_first",
-    "public_task_run_id": 1797362109214811
+    "public_task_run_id": 1797362109214811,
+    "public_task_result": "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/6d47511f70867ae97402ab37056fed4a4adf6367"
   }
 ]
