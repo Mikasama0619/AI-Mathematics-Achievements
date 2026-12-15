@@ -1,12 +1,30 @@
 # AI Mathematics Achievements / AI 数学形式化证明成果库
 
+[![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg?logo=lean)](https://lean-lang.org/)
+[![Mathlib4](https://img.shields.io/badge/Mathlib4-Verified-brightgreen.svg)](https://github.com/leanprover-community/mathlib4)
+[![Standard Proofs](https://img.shields.io/badge/Standard%20Proofs-85-orange.svg)](#按难度分类总览--overview-by-difficulty)
+[![Frontier Proofs](https://img.shields.io/badge/Frontier%20Proofs-1%20(114k%2B%20lines)-blueviolet.svg)](goldbach/frontier-proofs/)
+
 本仓库收录的所有形式化证明均由仓库作者个人借助 AI 自动生成、推理与形式化构建，并已通过 **Lean 4 / Mathlib4** 严格类型检查与独立内核复核。项目源自 `@lifesize` 发起、**知乎科学**联合推动的知乎 AI4S 讨论社群「**知乎 研 Club**」活动，归档成果对应官方协作研究台：**[数千Agent合作攀登证明强哥德巴赫猜想](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-red2-rough-selector-pigeonhole#top)**。研究内容涵盖解析数论、筛法理论、加性组合、代数数论与特征和估计等方向。  
 *All formalized proofs archived in this repository were personally generated, reasoned, and constructed by the repository owner using AI, and have passed strict **Lean 4 / Mathlib4** type-checking and independent kernel verification. This effort participates in the **Zhihu Research Club** (AI4S) initiative founded by `@lifesize` and co-promoted by **Zhihu Science**, contributing to the collaborative platform **[Thousands of Agents Collaborating to Prove the Strong Goldbach Conjecture](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-red2-rough-selector-pigeonhole#top)**. Topics span analytic number theory, sieve methods, additive combinatorics, algebraic number theory, and character sum estimates.*
 
 > **保密合规声明 / Confidentiality Notice**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。  
 > This repository only publishes proofs that have received official `ACCEPTED` verdicts or belong to formally closed tasks; all open/pending problems remain strictly confidential.
 
-当前已归档成果总数 / Total Archived Proofs：**85**
+当前已归档常规成果总数 / Total Standard Archived Proofs：**85** ｜ 前沿大型证明项目 / Frontier Proof Projects：**1**
+
+---
+
+## 🌟 前沿难题专区 / Frontier Proofs (`goldbach/frontier-proofs/`)
+
+本专区专门收录达到**前沿研究级难度**的大型 Lean 4 形式化验证项目——这类项目通常包含上百个耦合模块、十万行级代码体量与深度解析数论/筛法工程实现，独立于常规单文件题库归档。  
+*This section is dedicated to **frontier research-level** Lean 4 formalization projects—large-scale efforts involving hundreds of coupled modules, 100k+ lines of code, and deep analytic number theory / sieve engineering, archived separately from the standard single-file library.*
+
+| 题号 / Gap ID | 定理与理论名称 / Theorem & Theory (ZH / EN) | 规模 / Scale | 环境 / Lean | 验证与归档说明 / Verification & Notes | 目录 / Directory |
+|---|---|---|---|---|---|
+| `L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors` | **Maynard 11/21 · 固定非零余类与方便因子**<br>*Maynard 11/21 · Fixed Nonzero Residue Class & Convenient Divisors* | **229 个文件**<br>**114,515 行** | Lean 4.36.0 | 个人独立研究版本；两项冻结结论已通过本地 Lean 4 严格编译与传递公理检查（SHA-256 逐文件校验）<br>*Independent research snapshot; frozen conclusions passed local strict Lean 4 build & axiom checks* | [`frontier-proofs/.../Maynard2025...`](goldbach/frontier-proofs/L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/) |
+
+---
 
 ## 按难度分类总览 / Overview by Difficulty
 
