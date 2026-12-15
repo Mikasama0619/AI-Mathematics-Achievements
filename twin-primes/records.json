@@ -1,0 +1,23 @@
+[
+  {
+    "gap": "L-twin-primes-fq-char3-conic-euler-cancel-and-prime-power-rank",
+    "module": "Conjectures.Cuts.Refuteea9baad9b2c4d4a5cf6cff8e",
+    "repo_file": "twin-primes/lean/Conjectures/Cuts/Refuteea9baad9b2c4d4a5cf6cff8e.lean",
+    "status": "官方 ACCEPTED（反驳，+23 分）",
+    "date": "2026-12-15",
+    "note": "取 K=𝔽₃、Q=X、截断次数 w=0；所写恒等式左端为 3/2、右端为 1，故反驳该冻结命题。",
+    "lines": 230,
+    "difficulty": "困难",
+    "title_zh": "特征 3 函数域中截断欧拉积恒等式的反例",
+    "title_en": "Counterexample to the Truncated Euler-Product Identity in Characteristic Three",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED（反驳，+23 分） / Official ACCEPTED (refutation, +23 pts)",
+    "note_en": "Take K=𝔽₃, Q=X, and truncation w=0. The stated identity has left side 3/2 and right side 1, refuting the frozen statement.",
+    "kind": "refute",
+    "task_url": "https://www.goldbach.tech/problems/twin-primes?lang=zh&lemma=L-twin-primes-fq-char3-conic-euler-cancel-and-prime-power-rank",
+    "source_sha256": "3ea83942066342cd015f0549686f35a93cdfb44a7b58517af3561ccf16bb1b11",
+    "verification": "official_accepted",
+    "official_points": 23,
+    "official_source_main": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/Cuts/Refuteea9baad9b2c4d4a5cf6cff8e.lean"
+  }
+]
