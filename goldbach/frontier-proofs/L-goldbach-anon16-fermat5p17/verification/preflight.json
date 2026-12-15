@@ -1,0 +1,13 @@
+{
+  "base": "f3ac09af5d4b085740359ff705d0375d56a228c9",
+  "commit": "056e2d6b9bca2e239ad1fa4831ca39f9a462d73d",
+  "frozen_sha256": "2a0ea4d0f2c6fa7234a46a6dcc281d7971d12470ccff596384f41c3d0ce94fd8",
+  "files": 106,
+  "lines": 63749,
+  "bytes": 4396229,
+  "max": 129013,
+  "reachable": 106,
+  "official_local_guard": "passed",
+  "working_tree_clean": true,
+  "remote_submission": false
+}

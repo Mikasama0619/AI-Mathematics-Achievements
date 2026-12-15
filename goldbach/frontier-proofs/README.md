@@ -5,3 +5,4 @@
 ## 收录列表
 
 - [`L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors`](./L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors)
+- [`L-goldbach-anon16-fermat5p17`](./L-goldbach-anon16-fermat5p17)

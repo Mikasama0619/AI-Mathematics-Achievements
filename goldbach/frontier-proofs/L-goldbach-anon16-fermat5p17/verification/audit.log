@@ -1,0 +1,9 @@
+Complete transitive 5p17 axiom audit: 106 modules, 6923 declarations and 5053 theorem constants. Counts by axiom set: [(#[`propext,
+    `Quot.sound],
+  163),
+ (#[`propext], 345),
+ (#[`propext, `Classical.choice, `Quot.sound], 4869),
+ (#[], 1546)]
+'F517Real.noRamified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F517Half.COverlap.c17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.Anon16Fermat5p17' depends on axioms: [propext, Classical.choice, Quot.sound]
