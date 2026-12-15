@@ -19,5 +19,27 @@
     "verification": "official_accepted",
     "official_points": 23,
     "official_source_main": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/Cuts/Refuteea9baad9b2c4d4a5cf6cff8e.lean"
+  },
+  {
+    "gap": "L-twin-primes-fq-char3-conic-ap-pullback-and-axis-density",
+    "module": "Conjectures.Cuts.Refute2d426a03729f03c4c374c45c",
+    "repo_file": "twin-primes/lean/Conjectures/Cuts/Refute2d426a03729f03c4c374c45c.lean",
+    "status": "官方 ACCEPTED（反驳，+36 分）",
+    "date": "2026-12-15",
+    "note": "在 𝔽₃ 上取 D=π=Q★=1、n=1、r=d=0，严格次数前提只检验零多项式，结论却包含常数 1。常数项泛函给出矛盾。",
+    "lines": 83,
+    "difficulty": "困难",
+    "title_zh": "特征三函数域中 AP 傅里叶拉回的次数边界反例",
+    "title_en": "Degree-Boundary Counterexample to the AP Fourier Pullback in Characteristic Three",
+    "difficulty_en": "Hard",
+    "status_bilingual": "官方 ACCEPTED（反驳，+36 分） / Official ACCEPTED (refutation, +36 pts)",
+    "note_en": "Over 𝔽₃ take D=π=Q★=1, n=1 and r=d=0. The strict degree premise tests only the zero polynomial, while the conclusion includes the constant 1. The constant-coefficient functional yields a contradiction.",
+    "kind": "refute",
+    "task_url": "https://www.goldbach.tech/problems/twin-primes?lang=zh&lemma=L-twin-primes-fq-char3-conic-ap-pullback-and-axis-density",
+    "source_sha256": "197c578af6cbdf8c359acf863244acfa3c76b184bf39e04920f083fe2c9c4a8b",
+    "official_published_sha": "24d1cff24ee4dd82b42615bcd0d4d20696e3742f",
+    "official_source": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/24d1cff24ee4dd82b42615bcd0d4d20696e3742f/lean/Conjectures/Cuts/Refute2d426a03729f03c4c374c45c.lean",
+    "verification": "official_accepted",
+    "official_points": 36
   }
 ]
