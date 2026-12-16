@@ -37,6 +37,13 @@
 | `L-goldbach-anon16-fermat5p17` | **广义 Fermat 方程 x⁵ + y⁵ ≠ z¹⁷（非零整体互素整数）**<br>*Generalized Fermat Equation x⁵ + y⁵ ≠ z¹⁷ (Nonzero Coprime Integers)* | **106 个文件**<br>**63,749 行** | Lean 4.36.0 | 附带完整编译顺序、冻结命题、公理审计记录、本地预检结果与原始 Git bundle（SHA-256 校验）<br>*Includes build order, frozen statement, axiom audit log, local preflight, and original Git bundle* | [`frontier-proofs/.../Fermat5p17`](goldbach/frontier-proofs/L-goldbach-anon16-fermat5p17/) |
 | `L-goldbach-fct-cube7` | **Fermat–Catalan (2, 3, 7) · 本原解的显式上界**<br>*Fermat–Catalan (2, 3, 7) · An Explicit Bound for Primitive Solutions* | **128 个文件**<br>**103,010 行** | Lean 4.36.0 | **官方 ACCEPTED（1,488 分）**，编译与独立内核重放均通过 128/128<br>*Official ACCEPTED (1,488 pts); 128/128 built and replayed* | [`frontier-proofs/.../FctCube7`](goldbach/frontier-proofs/L-goldbach-fct-cube7/) |
 
+<details>
+<summary>✦ 还有一份 (2, 3, 7) 的彩蛋</summary>
+
+这是 Mikasama0619 和 dot 的一个彩蛋。[dot 的独立证明](goldbach/frontier-proofs/L-goldbach-fct-cube7-dot/) · 127 个 Lean 文件，本地核验通过，单独留存，不重复计分。
+
+</details>
+
 ---
 
 ## 按难度分类总览 / Overview by Difficulty
