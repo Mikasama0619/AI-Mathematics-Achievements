@@ -32,10 +32,12 @@ $$
 
 ## 二、 归档文件说明 / Archive Contents
 
-| 文件名 | 大小 | 说明 | 
-| ----- | ----- | ----- | 
-| `Chen-Frozen-Final-Audit.zip` | 0.18 MiB | **终验小包**：含三份终验源码（`ThirdClosed.lean`、`AlpogeLiuChenExplicitLargeRange.lean`、`AuditFrozen.lean`）、对应 `.olean` 编译产物、`AuditFrozen.out` / `ThirdClosed.out`、`replay-final.log` 与 `SHA256SUMS`。 | 
-| `Chen-Frozen-1446-Sources.zip` | 14.57 MiB | **全量可重放源码包**：包含全部 **1,446** 份 Lean 源码、`REPLAY.sh` 一键重放脚本、`CHECKED.tsv`、`INVENTORY.tsv`、`lake-manifest.json` 与 `lean-toolchain`。 | 
+[← 前沿项目](../README.md) · [压缩包校验值](packages/SHA256SUMS) · 在 `packages/` 下运行 `sha256sum -c SHA256SUMS`。
+
+| 文件名 | 大小 | 说明 |
+| ----- | ----- | ----- |
+| [`Chen-Frozen-Final-Audit.zip`](packages/Chen-Frozen-Final-Audit.zip) | 0.18 MiB | **终验小包**：含三份终验源码（`ThirdClosed.lean`、`AlpogeLiuChenExplicitLargeRange.lean`、`AuditFrozen.lean`）、对应 `.olean` 编译产物、`AuditFrozen.out` / `ThirdClosed.out`、`replay-final.log` 与 `SHA256SUMS`。 |
+| [`Chen-Frozen-1446-Sources.zip`](packages/Chen-Frozen-1446-Sources.zip) | 14.57 MiB | **全量可重放源码包**：包含全部 **1,446** 份 Lean 源码、`REPLAY.sh` 一键重放脚本、`CHECKED.tsv`、`INVENTORY.tsv`、`lake-manifest.json` 与 `lean-toolchain`。 |
 
 ## 三、 我们的协作历程（聊天记录总结）/ Collaboration Journey
 

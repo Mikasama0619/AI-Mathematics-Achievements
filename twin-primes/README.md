@@ -1,6 +1,6 @@
 # 孪生素数研究台 / Twin Primes Research Desk
 
-[← 返回成果库 / Back to the archive](../README.md) · [官方研究台 / Research desk](https://www.goldbach.tech/problems/twin-primes) · [结构化元数据 / Records](records.json)
+[← 返回成果库 / Back to the archive](../README.md) · [官方研究台 / Research desk](https://www.goldbach.tech/problems/twin-primes) · [结构化元数据 / Records](records.json) · [官方验收索引](../catalog/accepted.md)
 
 本目录归档该研究台上已验收的 Lean 4 结果，保留官方模块路径。下列反驳针对指定的函数域引理，不是孪生素数猜想本身。
 

@@ -1,5 +1,7 @@
 # EH 矩研究台：已关闭题目的独立复证 / Independent proofs for closed EH moment tasks
 
+[← 成果库](../README.md)　·　[本地验证索引](../catalog/local.md)　·　[核验清单](SHA256SUMS)
+
 本目录收录 **9 份**独立编写的 Lean 源码。对应题目在 [EH 矩研究台](https://www.goldbach.tech/problems/eh-moment-frontier) 已标为证明完成并关闭。本目录的版本未向研究台递交，未取得官方验收或积分，不计入官方成果统计。
 
 This directory archives **9** independently authored Lean proofs. Their tasks are marked proved and closed on the research desk. These versions were not submitted, have no official verdict or points, and are excluded from official acceptance totals.

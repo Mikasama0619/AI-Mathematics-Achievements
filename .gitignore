@@ -1,0 +1,8 @@
+# Local Lean builds and editor caches
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+__pycache__/
+.DS_Store

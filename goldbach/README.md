@@ -1,33 +1,30 @@
-# 📚 Goldbach 形式化证明归档 / Goldbach Formal Proofs Archive
+# 强哥德巴赫猜想 · Goldbach
 
-[![Standard Proofs](https://img.shields.io/badge/Standard%20Proofs-85%20(7%2C258%20lines)-orange.svg)](./difficulty/README.md)
-[![Frontier Proofs](https://img.shields.io/badge/Frontier%20Proofs-3%20(281%2C274%20lines)-blueviolet.svg)](./frontier-proofs/README.md)
-[![Total Lean Files](https://img.shields.io/badge/Total%20Lean%20Files-548-blue.svg)](./lean/README.md)
+[← 成果库](../README.md)　/　[全库分类](../catalog/)　/　[研究台](https://www.goldbach.tech/?lang=zh)
 
-> [← 返回主仓库 README](../README.md)
+这里按两种规模归档。常规题保留独立的 Lean 文件，前沿项目保留模块树、编译记录或可重放的源码包。
 
-本目录集中存放参与 **知乎 研 Club（AI4S）**「强哥德巴赫猜想协作研究台」期间所完成的所有 Lean 4 / Mathlib4 形式化证明源码、分级索引、元数据与前沿难题归档。  
-*This directory houses all Lean 4 / Mathlib4 formalized proof sources, difficulty-tiered indexes, structured metadata, and frontier research-level proof archives.*
+*Browse standalone proofs by difficulty, or open a research project for its module tree, provenance and verification files.*
 
----
+## 常规证明 · Standalone proofs
 
-## 🗂️ 目录结构 / Directory Layout
+[源码目录](lean/Conjectures/Goldbach/)　·　[双语摘要与难度说明](difficulty/)　·　[结构化记录](records.json)
 
-```text
-goldbach/
-├── frontier-proofs/   # 🌟 前沿研究级大型多模块证明项目（3 项 · 463 文件 · 281,274 行）
-├── difficulty/        # 📊 按难度分级的双语专题索引（01-基础 ~ 05-极难，共 85 题）
-├── lean/              # 📜 常规单文件 Lean 4 / Mathlib4 证明源码（85 文件 · 7,258 行）
-└── records.json       # 🧾 85 题常规证明的结构化双语元数据
-```
+| 难度 / Tier | 题数 | 行数范围 | 示例 |
+|:--|--:|--:|:--|
+| [01　基础 · Foundational](difficulty/01-基础.md) | 16 | 1–30 | Turán 极值度、模运算 |
+| [02　简易 · Easy](difficulty/02-简易.md) | 34 | 31–55 | Cauchy–Schwarz、不等式与二次整环 |
+| [03　普通 · Medium](difficulty/03-普通.md) | 21 | 56–115 | 加性组合、主弧估计 |
+| [04　困难 · Hard](difficulty/04-困难.md) | 10 | 116–250 | Halász 伪装距离、显式反例 |
+| [05　极难 · Very hard](difficulty/05-极难.md) | 4 | 251+ | 多项式哥德巴赫定理、实尾界 |
 
----
+## 前沿项目 · Frontier projects
 
-## 🧭 快速导航 / Quick Navigation
+[项目索引与核验材料](frontier-proofs/)收录四道题的五份归档。Fermat–Catalan 的官方版与 dot 版并列保留，陈氏定理的源码和终验材料以 ZIP 保存。
 
-| 模块 / Section | 说明 / Description | 规模 / Scale | 入口 / Link |
-|---|---|---|---|
-| **🌟 前沿难题专区** | 多模块、十万行级前沿研究难度 Lean 4 项目（Maynard 11/21、广义 Fermat `x⁵ + y⁵ ≠ z¹⁷`、Fermat–Catalan (2, 3, 7)） | 3 项 · 463 文件 · 281,274 行 | [`frontier-proofs/`](./frontier-proofs/README.md) |
-| **📊 难度分级索引** | 按代码体量与数学深度划分为 5 个梯度的双语索引文档 | 5 份索引 · 85 题 | [`difficulty/`](./difficulty/README.md) |
-| **📜 常规 Lean 源码** | 独立单文件 Lean 4 / Mathlib4 形式化证明源码目录 | 85 文件 · 7,258 行 | [`lean/`](./lean/README.md) |
-| **🧾 元数据清单** | 机器可读的 JSON 索引（含题号、模块路径、行数、难度与双语摘要） | 85 条记录 | [`records.json`](./records.json) |
+| 题目 / Problem | 版本 / Versions |
+|:--|:--|
+| Fermat–Catalan (2, 3, 7) | [官方验收](frontier-proofs/L-goldbach-fct-cube7/) · [dot 独立版本](frontier-proofs/L-goldbach-fct-cube7-dot/) |
+| 陈氏定理大范围显式下界 | [条件性结论与重放包](frontier-proofs/L-goldbach-alpoge-liu-chen-explicit-large-range/) |
+| Maynard 11/21 | [个人研究快照](frontier-proofs/L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/) |
+| 广义 Fermat 方程 x⁵ + y⁵ ≠ z¹⁷ | [源码与审计记录](frontier-proofs/L-goldbach-anon16-fermat5p17/) |

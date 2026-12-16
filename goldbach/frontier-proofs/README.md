@@ -1,28 +1,22 @@
-# 🌟 Frontier Proofs / 前沿难题 Lean 4 证明存档
+# 前沿项目 · Frontier projects
 
-[![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg?logo=lean)](https://lean-lang.org/)
-[![Projects](https://img.shields.io/badge/Projects-3-blueviolet.svg)](#收录总览--archived-projects)
-[![Lean Files](https://img.shields.io/badge/Lean%20Files-463-informational.svg)](#收录总览--archived-projects)
-[![Total Lines](https://img.shields.io/badge/Total%20Lines-281%2C274-success.svg)](#收录总览--archived-projects)
-[![Integrity](https://img.shields.io/badge/Integrity-SHA--256%20Verified-brightgreen.svg)](#完整性校验--integrity-verification)
+[← 成果库](../../README.md)　/　[Goldbach](../README.md)　/　[资料与下载](../../catalog/#downloads)
 
-> [← 返回主仓库 README](../../README.md) ｜ [📂 Goldbach 目录总览](../README.md) ｜ [📊 常规难度索引](../difficulty/README.md) ｜ [📜 常规 Lean 源码](../lean/README.md)
+这里有 **4 道题、5 份归档**。Fermat–Catalan 的两个版本共享题号，各自保存源码和校验记录。陈氏定理的源码包与终验包属于同一版本。
 
-本目录专门用于归档达到**前沿研究级难度**的大型 Lean 4 形式化验证项目。与常规单文件题库（`goldbach/lean/`）不同，本专区收录的项目通常包含上百个深度耦合的子模块、数万至十余万行形式化代码，并附带完整的 `SHA256SUMS` 校验清单及构建/审计记录。  
-*This directory archives **frontier research-level** Lean 4 formalization projects. Unlike the standalone single-file proofs in `goldbach/lean/`, projects here span hundreds of coupled modules and tens to hundreds of thousands of lines of formalized code, accompanied by `SHA256SUMS` manifests and verification records.*
+*Four problems, five archives. The two Fermat–Catalan versions are listed separately. The Chen archive includes a full source package and a smaller audit package.*
 
----
+## 项目目录 · Projects
 
-## 收录总览 / Archived Projects
+| 项目与版本 / Project | 状态 / Status | Lean 源码 / Sources | 校验 / SHA-256 |
+|:--|:--|--:|:--|
+| [Fermat–Catalan (2, 3, 7)](L-goldbach-fct-cube7/) | 官方验收 · Accepted | 128 | [清单](L-goldbach-fct-cube7/SHA256SUMS) |
+| [Fermat–Catalan · dot](L-goldbach-fct-cube7-dot/) | 本地独立版本 · Local | 127 | [清单](L-goldbach-fct-cube7-dot/SHA256SUMS) |
+| [陈氏定理 · Chen](L-goldbach-alpoge-liu-chen-explicit-large-range/) | 本地条件性结论 · Conditional | 1,446 (ZIP) | [两份压缩包](L-goldbach-alpoge-liu-chen-explicit-large-range/packages/SHA256SUMS) |
+| [Maynard 11/21](L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/) | 研究快照 · Snapshot | 229 | [清单](L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/SHA256SUMS) |
+| [广义 Fermat · x⁵ + y⁵ ≠ z¹⁷](L-goldbach-anon16-fermat5p17/) | 预检与审计 · Preflight | 106 | [清单](L-goldbach-anon16-fermat5p17/SHA256SUMS) |
 
-| # | 题号 / Gap ID | 定理与核心内容 / Theorem & Topic | 文件数 / Files | 代码行数 / Lines | 环境 / Lean | 归档入口 / Entry |
-|---:|---|---|---:|---:|---|---|
-| 1 | `L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors` | **Maynard 11/21 · 固定非零余类与方便因子**<br>*Maynard 11/21 · Fixed Nonzero Residue Class & Convenient Divisors* | **229** | **114,515** | Lean 4.36.0 | [📂 查看目录](./L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/) |
-| 2 | `L-goldbach-anon16-fermat5p17` | **广义 Fermat 方程 `x⁵ + y⁵ ≠ z¹⁷`（非零整体互素整数）**<br>*Generalized Fermat Equation `x⁵ + y⁵ ≠ z¹⁷` (Nonzero Coprime Integers)* | **106** | **63,749** | Lean 4.36.0 | [📂 查看目录](./L-goldbach-anon16-fermat5p17/) |
-| 3 | `L-goldbach-fct-cube7` | **Fermat–Catalan (2, 3, 7) · 本原解的显式上界**<br>*Fermat–Catalan (2, 3, 7) · An Explicit Bound for Primitive Solutions* | **128** | **103,010** | Lean 4.36.0 | [📂 查看目录](./L-goldbach-fct-cube7/) |
-| | **合计 / Total** | **3 项前沿研究级大型形式化项目** | **463** | **281,274** | Lean 4.36.0 | — |
-
----
+源码数按各版本的证明模块统计。审计脚本单列，压缩包中重复收录的源码只计一次。
 
 ## 项目亮点 / Project Highlights
 
@@ -47,14 +41,21 @@
 
 ---
 
-## 完整性校验 / Integrity Verification
+### 4. Fermat–Catalan · dot 独立版本
 
-在对应项目子目录内运行以下命令即可校验归档文件完整性：
+[两条证明的故事](L-goldbach-fct-cube7-dot/)记录了同一份早期存档如何形成两个版本。[独立入口](L-goldbach-fct-cube7-dot/lean/Conjectures/Goldbach/FctCube7.lean)汇合 127 个模块，共 102,536 行。本地验证通过，未递交研究台，不重复计分。
+
+### 5. 陈氏定理大范围显式下界 · Chen’s theorem
+
+[陈氏定理的协作记录](L-goldbach-alpoge-liu-chen-explicit-large-range/)保留了广义黎曼猜想前提 `PrimitiveZeroLine`。在此前提下，结论覆盖所有不小于 4 × 10¹⁸ 的偶数。
+
+- [全量源码](L-goldbach-alpoge-liu-chen-explicit-large-range/packages/Chen-Frozen-1446-Sources.zip)含 1,446 份 Lean 源码、环境清单与重放脚本。
+- [终验小包](L-goldbach-alpoge-liu-chen-explicit-large-range/packages/Chen-Frozen-Final-Audit.zip)保留 3 份终验源码、编译产物与日志。
+
+## 完整性校验 · Integrity
+
+下载对应版本，在其 `SHA256SUMS` 所在目录运行下列命令。陈氏定理的清单位于 `packages/`。此步骤只比对文件字节，重放证明请参阅相应项目的说明。
 
 ```bash
 sha256sum -c SHA256SUMS
 ```
-
----
-
-> [← 返回主仓库 README](../../README.md) ｜ [📂 Goldbach 目录总览](../README.md) ｜ [📊 常规难度索引](../difficulty/README.md)

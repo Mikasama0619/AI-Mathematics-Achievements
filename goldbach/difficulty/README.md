@@ -20,4 +20,4 @@
 | 🟡 **03 · 普通 / Medium** | 21 | 24.7% | `█████░░░░░` | 56–115 行 | 多步引理组合、Freiman/Ruzsa 加性组合、Baker/Erdős-Kac/Farey 主弧、Sato-Tate 递推与模障碍 | [03-普通.md](./03-普通.md) |
 | 🟠 **04 · 困难 / Hard** | 10 | 11.8% | `██░░░░░░░░` | 116–250 行 | 长篇构造与精细估计（GUE 排斥核、Halász 伪装距离、Ramanujan 欧拉乘积、显式反例族与四移位归约） | [04-困难.md](./04-困难.md) |
 | 🔴 **05 · 极难 / Very Hard** | 4 | 4.7% | `█░░░░░░░░░` | 251+ 行 | 重型主定理与深度分析/代数数论形式化（Lemos–de Araújo、Pollack、Alpoge 实尾界、ℤ[√-5] 无穷反例） | [05-极难.md](./05-极难.md) |
-| 🌟 **前沿难题 / Frontier** | **2** | — | *独立专区* | **60k–114k+ 行** | 百模块级大型前沿研究证明（Maynard 11/21、广义 Fermat `x⁵ + y⁵ ≠ z¹⁷`） | [frontier-proofs/](../frontier-proofs/README.md) |
+| 🌟 **前沿难题 / Frontier** | **4** | — | *独立专区* | 多模块 | 5 份归档，含同题的两种证明与陈氏定理源码包 | [frontier-proofs/](../frontier-proofs/README.md) |
