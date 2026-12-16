@@ -22,6 +22,7 @@
 - [强哥德巴赫猜想 / Strong Goldbach Conjecture](goldbach/)：85 项常规归档、3 项前沿项目 / 85 standard entries, 3 frontier projects.
 - [单点零点分析 / Triangle Log Saving](triangle-log-saving/)：24 项归档，区分官方验收与独立本地验证 / 24 entries with separate official and local verification labels.
 - [孪生素数研究台 / Twin Primes Research Desk](twin-primes/)：2 项正式验收的引理反驳 / 2 officially accepted lemma refutations.
+- [EH 矩研究台 / EH Moment Frontier](eh-moment-frontier/)：9 项官方已关闭题目的本地独立复证，非官方验收且不计积分 / 9 independently verified local proofs for closed tasks, with no official acceptance or points.
 
 ---
 
