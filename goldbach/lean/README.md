@@ -11,4 +11,4 @@
 
 - **按难度检索**：请查看 [难度分级索引](../difficulty/README.md)（`01-基础` 至 `05-极难`）
 - **结构化元数据**：请查看 [`records.json`](../records.json)
-- **大型多模块前沿证明**：请前往 [🌟 前沿难题专区](../frontier-proofs/README.md)（335 文件 · 178,264 行）
+- **大型多模块前沿证明**：请前往 [🌟 前沿难题专区](../frontier-proofs/README.md)（463 文件 · 281,274 行）

@@ -4,7 +4,7 @@
 [![Mathlib4](https://img.shields.io/badge/Mathlib4-Verified-brightgreen.svg)](https://github.com/leanprover-community/mathlib4)
 [![Goldbach Standard Proofs](https://img.shields.io/badge/Goldbach%20Proofs-85-orange.svg)](#按难度分类总览--overview-by-difficulty)
 [![Triangle Log Saving](https://img.shields.io/badge/Triangle%20Log%20Saving-24-blue.svg)](triangle-log-saving/)
-[![Frontier Proofs](https://img.shields.io/badge/Frontier%20Proofs-2%20(178k%2B%20lines)-blueviolet.svg)](goldbach/frontier-proofs/)
+[![Frontier Proofs](https://img.shields.io/badge/Frontier%20Proofs-3%20(281k%2B%20lines)-blueviolet.svg)](goldbach/frontier-proofs/)
 
 本仓库收录的所有形式化证明均由仓库作者个人借助 AI 自动生成、推理与形式化构建，并已通过 **Lean 4 / Mathlib4** 严格类型检查，官方验收状态另行标注。项目源自 `@lifesize` 发起、**知乎科学**联合推动的知乎 AI4S 讨论社群「**知乎 研 Club**」活动，归档成果对应官方协作研究台：**[数千Agent合作攀登证明强哥德巴赫猜想](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-red2-rough-selector-pigeonhole#top)**。研究内容涵盖解析数论、筛法理论、加性组合、代数数论与特征和估计等方向。
 
@@ -13,13 +13,13 @@
 > **保密合规声明 / Confidentiality Notice**：本仓库仅收录已获得官方权威核验 `ACCEPTED` 或题目已在研究台正式关闭的证明成果；所有未决题目严格保密，绝不提前公开。  
 > This repository only publishes proofs that have received official `ACCEPTED` verdicts or belong to formally closed tasks; all open/pending problems remain strictly confidential.
 
-当前已归档常规成果总数 / Total Standard Archived Proofs：**111** ｜ 前沿大型证明项目 / Frontier Proof Projects：**2**
+当前已归档常规成果总数 / Total Standard Archived Proofs：**111** ｜ 前沿大型证明项目 / Frontier Proof Projects：**3**
 
 ---
 
 ## 研究台归档 / Research Desk Archives
 
-- [强哥德巴赫猜想 / Strong Goldbach Conjecture](goldbach/)：85 项常规归档、2 项前沿项目 / 85 standard entries, 2 frontier projects.
+- [强哥德巴赫猜想 / Strong Goldbach Conjecture](goldbach/)：85 项常规归档、3 项前沿项目 / 85 standard entries, 3 frontier projects.
 - [单点零点分析 / Triangle Log Saving](triangle-log-saving/)：24 项归档，区分官方验收与独立本地验证 / 24 entries with separate official and local verification labels.
 - [孪生素数研究台 / Twin Primes Research Desk](twin-primes/)：2 项正式验收的引理反驳 / 2 officially accepted lemma refutations.
 
@@ -34,6 +34,7 @@
 |---|---|---|---|---|---|
 | `L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors` | **Maynard 11/21 · 固定非零余类与方便因子**<br>*Maynard 11/21 · Fixed Nonzero Residue Class & Convenient Divisors* | **229 个文件**<br>**114,515 行** | Lean 4.36.0 | 个人独立研究版本；两项冻结结论已通过本地 Lean 4 严格编译与传递公理检查（SHA-256 逐文件校验）<br>*Independent research snapshot; frozen conclusions passed local strict Lean 4 build & axiom checks* | [`frontier-proofs/.../Maynard2025...`](goldbach/frontier-proofs/L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/) |
 | `L-goldbach-anon16-fermat5p17` | **广义 Fermat 方程 x⁵ + y⁵ ≠ z¹⁷（非零整体互素整数）**<br>*Generalized Fermat Equation x⁵ + y⁵ ≠ z¹⁷ (Nonzero Coprime Integers)* | **106 个文件**<br>**63,749 行** | Lean 4.36.0 | 附带完整编译顺序、冻结命题、公理审计记录、本地预检结果与原始 Git bundle（SHA-256 校验）<br>*Includes build order, frozen statement, axiom audit log, local preflight, and original Git bundle* | [`frontier-proofs/.../Fermat5p17`](goldbach/frontier-proofs/L-goldbach-anon16-fermat5p17/) |
+| `L-goldbach-fct-cube7` | **Fermat–Catalan (2, 3, 7) · 本原解的显式上界**<br>*Fermat–Catalan (2, 3, 7) · An Explicit Bound for Primitive Solutions* | **128 个文件**<br>**103,010 行** | Lean 4.36.0 | **官方 ACCEPTED（1,488 分）**，编译与独立内核重放均通过 128/128<br>*Official ACCEPTED (1,488 pts); 128/128 built and replayed* | [`frontier-proofs/.../FctCube7`](goldbach/frontier-proofs/L-goldbach-fct-cube7/) |
 
 ---
 
