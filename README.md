@@ -2,7 +2,7 @@
 
 # AI 数学形式化证明库
 
-[分类目录](catalog/) · [题号检索](catalog/records.csv) · [前沿项目](goldbach/frontier-proofs/) · [下载校验](catalog/README.md#downloads)
+[原创定理](original-theorems/) · [分类目录](catalog/) · [题号检索](catalog/records.csv) · [前沿项目](goldbach/frontier-proofs/) · [下载校验](catalog/README.md#downloads)
 
 我用 AI 辅助构造证明和反例，用 Lean 4 与 Mathlib 核对命题。这里收录四个研究台的源码、双语摘要和验证记录，另设独立研究专栏。
 
@@ -23,7 +23,9 @@
 | [EH 矩 · EH Moment Frontier](eh-moment-frontier/) | **9** | [复证](eh-moment-frontier/README.md) · [校验](eh-moment-frontier/SHA256SUMS) |
 <!-- overview:end -->
 
-## [独立研究 · Independent research](independent/)
+## [原创定理 · Original theorems](original-theorems/)
+
+[全球首创候选与核验依据](original-theorems/) · [独立研究分类](independent/) · [五项定理公开复验通过](https://github.com/Mikasama0619/AI-Mathematics-Achievements/actions/runs/51985148416)
 
 **代数数论**　[虚二次整环中的加法表示](independent/algebraic-number-theory/quadratic-gap/) · 1 个项目，5 项定理。对固定的 $d\ge3$，证明范数不超过 $X$ 的分离元素至少有 $C_d X/\log X$ 个（充分大的 $X$）。[Lean 源码](independent/algebraic-number-theory/quadratic-gap/QuadraticGap.lean) · [核验记录](independent/algebraic-number-theory/quadratic-gap/audit.txt)
 

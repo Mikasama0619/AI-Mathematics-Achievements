@@ -1,6 +1,6 @@
 # 独立研究 · Independent research
 
-[首页](../README.md) · [分类目录](../catalog/)
+[原创定理专栏](../original-theorems/) · [首页](../README.md) · [分类目录](../catalog/)
 
 ## 代数数论 · Algebraic number theory
 

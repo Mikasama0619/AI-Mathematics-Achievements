@@ -16,7 +16,9 @@
 
 同一常规记录只进入一张表。若原始记录同时写有 `ACCEPTED` 和 `superseded`，按竞态结束归档。各研究台的 `records.json` 保留原始描述，前沿项目另按版本整理。
 
-## 独立研究 · Independent research
+## [原创定理 · Original theorems](../original-theorems/)
+
+[全球首创候选及优先权记录](../original-theorems/) · [独立研究分类](../independent/)
 
 [代数数论 / 虚二次整环中的加法表示](../independent/algebraic-number-theory/quadratic-gap/) · 1 个项目，5 项 Lean 定理。独立核验记录与平台验收分列，不计入常规题总数。[源码](../independent/algebraic-number-theory/quadratic-gap/QuadraticGap.lean) · [核验摘录](../independent/algebraic-number-theory/quadratic-gap/audit.txt)
 
