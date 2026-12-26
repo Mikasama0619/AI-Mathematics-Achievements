@@ -1,0 +1,8 @@
+Original Lean verification excerpt · 2026-12-27 (UTC+8)
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'QuadraticGap.realBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.linearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]

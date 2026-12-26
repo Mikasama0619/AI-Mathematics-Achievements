@@ -1,0 +1,39 @@
+name: Quadratic Gap · Lean 4.36.0
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'independent/algebraic-number-theory/quadratic-gap/**'
+      - '.github/workflows/quadratic-gap.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: independent/algebraic-number-theory/quadratic-gap
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lean" --version
+      - name: Resolve pinned Mathlib
+        run: |
+          lake update
+          lake exe cache get
+      - name: Check five theorems and audit dependencies
+        shell: bash
+        run: |
+          set -eo pipefail
+          lake env lean -o QuadraticGap.olean QuadraticGap.lean | tee audit.log
+          for t in classification finiteBound quantitative realBound linearBound; do
+            grep -Fx "'QuadraticGap.$t' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log
+          done
+          if grep -E 'sorryAx|declaration uses .sorry.' audit.log; then exit 1; fi

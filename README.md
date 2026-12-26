@@ -4,7 +4,7 @@
 
 [分类目录](catalog/) · [题号检索](catalog/records.csv) · [前沿项目](goldbach/frontier-proofs/) · [下载校验](catalog/README.md#downloads)
 
-我用 AI 辅助构造证明和反例，用 Lean 4 与 Mathlib 核对命题。这里收录四个研究台的源码、双语摘要和验证记录。
+我用 AI 辅助构造证明和反例，用 Lean 4 与 Mathlib 核对命题。这里收录四个研究台的源码、双语摘要和验证记录，另设独立研究专栏。
 
 *An archive of AI-assisted proofs and counterexamples in Lean 4 and Mathlib. Each entry links to its source and records how that version was checked.*
 
@@ -23,6 +23,10 @@
 | [EH 矩 · EH Moment Frontier](eh-moment-frontier/) | **9** | [复证](eh-moment-frontier/README.md) · [校验](eh-moment-frontier/SHA256SUMS) |
 <!-- overview:end -->
 
+## [独立研究 · Independent research](independent/)
+
+**代数数论**　[虚二次整环中的加法表示](independent/algebraic-number-theory/quadratic-gap/) · 1 个项目，5 项定理。对固定的 $d\ge3$，证明范数不超过 $X$ 的分离元素至少有 $C_d X/\log X$ 个（充分大的 $X$）。[Lean 源码](independent/algebraic-number-theory/quadratic-gap/QuadraticGap.lean) · [核验记录](independent/algebraic-number-theory/quadratic-gap/audit.txt)
+
 ## 从哪里读起 · Reading paths
 
 - **第一次读 Lean**　从 [Turán 极值度与 Mantel 阈值](goldbach/lean/Conjectures/Goldbach/SynthB50TuranDegreeForcingAndMantelThreshold.lean) 的 30 行证明开始，再按 [五档难度](goldbach/difficulty/) 选题。
@@ -40,8 +44,8 @@
 
 ## 关于归档 · About
 
-本项目源于 `@lifesize` 发起、知乎科学联合推动的「知乎 研 Club」AI4S 活动，参与[强哥德巴赫猜想协作研究台](https://www.goldbach.tech/?lang=zh)等项目。仅公开官方已验收或题目已关闭的成果，未决证明保密。每个版本的归属与核验记录见相应目录。
+本项目源于 `@lifesize` 发起、知乎科学联合推动的「知乎 研 Club」AI4S 活动，参与[强哥德巴赫猜想协作研究台](https://www.goldbach.tech/?lang=zh)等项目。研究台项目仅公开官方已验收或题目已关闭的成果，未决证明保密。每个版本的归属与核验记录见相应目录。
 
-*Part of the Zhihu Research Club AI4S initiative. Only accepted work or work on closed tasks is public. Independent versions and superseded submissions are listed separately from official acceptances.*
+*Part of the Zhihu Research Club AI4S initiative. For platform tasks, only accepted work or work on closed tasks is public. Independent versions and superseded submissions are listed separately from official acceptances.*
 
 封面将圆周等分为 97 份，把每个点 `k` 连到 `2k mod 97`。　[查看矢量图](assets/cover.svg)
