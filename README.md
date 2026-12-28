@@ -1,12 +1,18 @@
 ![AI Mathematics · Mikasama0619 的 Lean 4 形式化证明档案，右侧为模 97 的倍增连线图](assets/cover.svg)
 
-# AI 数学形式化证明库
+# AI 数学形式化证明库 · Lean 4 Mathematics
 
-[原创定理](original-theorems/) · [分类目录](catalog/) · [题号检索](catalog/records.csv) · [前沿项目](goldbach/frontier-proofs/) · [下载校验](catalog/README.md#downloads)
+[数学主题 · Subjects](catalog/topics.md)　/　[论文与证明 · Papers](catalog/papers.md)　/　[原创定理 · Original work](original-theorems/)　/　[分类目录 · Catalogue](catalog/)
 
 我用 AI 辅助构造证明和反例，用 Lean 4 与 Mathlib 核对命题。这里收录四个研究台的源码、双语摘要和验证记录，另设独立研究专栏。
 
 *An archive of AI-assisted proofs and counterexamples in Lean 4 and Mathlib. Each entry links to its source and records how that version was checked.*
+
+| 查找方式 / Browse by | 入口 / Start here |
+|:--|:--|
+| 数学主题 · Subject | [双语主题索引](catalog/topics.md) · [题号与 SHA-256](catalog/records.csv) |
+| 作者 · Author | [Maynard](catalog/papers.md#maynard) · [Pollack](catalog/papers.md#pollack) · [Poonen, Schaefer & Stoll](catalog/papers.md#pss) · [Stoll](catalog/papers.md#stoll) |
+| 多模块证明 · Projects | [前沿项目与版本](goldbach/frontier-proofs/) · [下载与校验](catalog/README.md#downloads) |
 
 ## 研究台 · Research desks
 
@@ -25,7 +31,7 @@
 
 ## [原创定理 · Original theorems](original-theorems/)
 
-[全球首创候选与核验依据](original-theorems/) · [独立研究分类](independent/) · [五项定理公开复验通过](https://github.com/Mikasama0619/AI-Mathematics-Achievements/actions/runs/51985148416)
+[原创性评估与核验依据](original-theorems/) · [独立研究分类](independent/) · [五项定理公开复验通过](https://github.com/Mikasama0619/AI-Mathematics-Achievements/actions/runs/51985148416)
 
 **代数数论**　[虚二次整环中的加法表示](independent/algebraic-number-theory/quadratic-gap/) · 1 个项目，5 项定理。对固定的 $d\ge3$，证明范数不超过 $X$ 的分离元素至少有 $C_d X/\log X$ 个（充分大的 $X$）。[Lean 源码](independent/algebraic-number-theory/quadratic-gap/QuadraticGap.lean) · [核验记录](independent/algebraic-number-theory/quadratic-gap/audit.txt)
 
