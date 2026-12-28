@@ -1,0 +1,121 @@
+key,topic_zh,topic_en,gap
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-hlpower-cube-target-criterion
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-hlpower-prime-plus-prime-sq-even-sq-lock
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-hlpower-prime-plus-prime-sq-mod3-collapse
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-hlpower-square-target-criterion
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-lemoine-even-target-lock
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-linear-p-plus-3q-mod6-lock
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-minp-double-counting-coverage-bound
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-minp-first-jump-nineteen-benchmark
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-minp-goldbach-prime-mod6-gap-six
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-minp-unbounded-factorial-theorem
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-sparse-missing-digit1-carry-obstruction
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-sparse-ps-binary-subcritical-obstruction
+representations,素数表示与稀疏集合,Prime representations and sparse sets,L-goldbach-anf-sparse-tolev-integer-exponent-obstruction
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-ok-prime-power-unit-sum-iff
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-ok-unit-scaling-binary-prime-sum
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-okpoly-eisenstein-monic-degree-n-split
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-okpoly-lemos-araujo-half-integer-monic
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-okpoly-pollack-equal-degree-two-irreducibles
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg11-boundary-line-mod-three-obstruction
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg11-norm-posdef-and-units
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg11-primes-in-all-nonzero-parities
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg11-quadrant-binary-counterexample-19-42
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg11-ternary-boundary-lines-mod-three
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg7-even-norm-infinite-nonrepresentable
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg7-mixed-parity-four-shift-reduction
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-qneg7-norm-posdef-and-units
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-waring-qneg7-k-prime-squares-obstruction
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-zneg2-odd-re-binary-reduction
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-zneg5-odd-class-infinite-irreducible-sums
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-zneg5-two-three-irreducible-not-prime
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-ant-zsqrt3-no-norm-neg-one-and-fund-unit
+rings,代数整数环与多项式,Rings of integers and polynomials,L-goldbach-qneg-eleven-positive-height-local-classes
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-explore-b53-coprime-residue-average-pigeonhole-max-min
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-explore-b53-mobius-sieve-parity-signed-weight-split
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-explore-brun-titchmarsh-sum-over-moduli-reciprocal-totient
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-explore-smooth-rough-dickman-complement-conservation
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-red2-rough-mobius-least-factor-strict
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-red2-rough-selector-mobius-inversion
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-red2-rough-selector-pigeonhole
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b47-erdos-kac-window-chebyshev-concentration
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b47-squarefree-erdos-kac-intersection-floor
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b48-bombieri-large-sieve-large-values-ceiling
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b50-landau-schmidt-psi-oscillation-amplification
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b53-brun-titchmarsh-bv-eh-rich-class-gate
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b53-brun-titchmarsh-factor-2-vs-prime-number-theorem
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b53-hardy-littlewood-singular-series-factor-amplification
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-b53-selberg-sieve-2-over-log-vs-trivial-totient-saving
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-motohashi-vs-mv-brun-titchmarsh-strict-improvement
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-nagura-to-ramanujan-prime-dyadic-shell-transfer
+sieve,筛法与素数分布,Sieves and prime distribution,L-goldbach-synth-ramanujan-sum-euler-product-singular-series
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-explore-b50-abel-partial-summation-character-ceiling
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-explore-page-siegel-zero-repulsion-exclusion-interval
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-explore-tatuzawa-effective-siegel-dichotomy-exception
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-b48-landau-repulsion-second-zero-gap
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-b50-paley-vs-polya-vinogradov-log-gap
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-b51-weil-kloosterman-vs-deshouillers-iwaniec-bilinear-saving
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-b52-montgomery-gue-sinc-repulsion-gap
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-burgess-vs-polya-vinogradov-short-sum-crossover
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-halasz-montgomery-large-values-duality-crossover
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-halasz-pretentious-distance-triangle-inequality
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-kim-sarnak-7over64-to-selberg-exceptional-gap
+zeros,零点、特征和与谱估计,"Zeros, character sums and spectral estimates",L-goldbach-synth-lichtman-pascadi-gln-density-exceptional-budget
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-explore-additive-energy-representation-l2-cauchy-lower
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-explore-erdos-fuchs-representation-variance-doubling
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-b47-ruzsa-distance-symmetry-and-triangle
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-b48-bkt-finite-field-sum-product-dichotomy
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-b49-erdos-heilbronn-distinct-sumset-floor
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-b50-turan-degree-forcing-and-mantel-threshold
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-freiman-3k4-vs-additive-energy-dichotomy
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-kneser-stabilizer-exceptional-set-sandwich
+additive,加性组合与极值问题,Additive combinatorics and extremal problems,L-goldbach-synth-sum-product-exponent-hierarchy-elekes-solymosi-rudnev
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-alpoge-odd-center-real-tail
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-anf-cesaro-order1-abel-bridge
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-explore-b49-harmonic-series-integral-sandwich
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-explore-b50-weyl-indicator-bernoulli-variance-identity
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b47-baker-log-form-power-gap-transfer
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b47-farey-major-arc-disjointness-and-measure
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b47-sierpinski-gauss-circle-annulus-threshold
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b50-roth-l2-to-star-discrepancy-quadrature-barrier
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b50-schmidt-1d-vs-roth-2d-discrepancy-crossover
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b51-sato-tate-catalan-moment-recurrence-and-ratio
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b53-bdg-vinogradov-k-kplus1-vs-hua-2-pow-k-crossover
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-b53-waring-wooley-log-vs-classical-2-pow-k-gap
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-daboussi-cauchy-bilinear-cancellation-budget
+bounds,分析估计、矩与丢番图逼近,"Estimates, moments and Diophantine approximation",L-goldbach-synth-divisor-square-to-shifted-convolution-cauchy-ceiling
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-b06-7
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-d06-4
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-f06-3
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-f06-4
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-k02-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-k07-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-k08-3
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-k09-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-m02d-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-m05a-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-m05b-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-r08d
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-s-b2
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-s-i4
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-s-m1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-t02-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-t03-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-t05-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-t05-2
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-t06-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-t07-2
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-y06-1
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-z08-2
+windows,短窗、核与零点分析,"Short windows, kernels and zeros",L-triangle-log-saving-z08-4
+function-fields,函数域反例,Function field counterexamples,L-twin-primes-fq-char3-conic-ap-pullback-and-axis-density
+function-fields,函数域反例,Function field counterexamples,L-twin-primes-fq-char3-conic-euler-cancel-and-prime-power-rank
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-close-energy
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-finite-max-power
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-finite-moment-power
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-fourth-pair-formula
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-pair-spread-identity
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-shell-cauchy
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-shell-max-moment
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-window-mass
+moments,EH 矩与窗口不等式,EH moments and window inequalities,L-eh-moment-frontier-eh-window-partition
