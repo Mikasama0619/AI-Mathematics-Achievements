@@ -66,7 +66,7 @@ def overview(rows):
     totals = Counter(r["group"] for r in rows)
     counts = Counter(r["desk"] for r in rows)
     browse = {
-        "goldbach": "[难度](goldbach/difficulty/) · [源码](goldbach/lean/)",
+        "goldbach": "[行数 / Lines](goldbach/difficulty/) · [源码](goldbach/lean/)",
         "triangle-log-saving": "[证明](triangle-log-saving/proofs.md) · [反驳](triangle-log-saving/refutations.md)",
         "twin-primes": "[函数域反例](twin-primes/README.md)",
         "eh-moment-frontier": "[复证](eh-moment-frontier/README.md) · [校验](eh-moment-frontier/SHA256SUMS)",
