@@ -1,6 +1,6 @@
 # 前沿项目 · Frontier projects
 
-[← 成果库](../../README.md)　/　[Goldbach](../README.md)　/　[资料与下载](../../catalog/#downloads)
+[← 成果库](../../README.md)　/　[Goldbach](../README.md)　/　[按论文作者查找 / Authors](../../catalog/papers.md)　/　[资料与下载](../../catalog/#downloads)
 
 这里有 **4 道题、5 份归档**。Fermat–Catalan 的两个版本共享题号，各自保存源码和校验记录。陈氏定理的源码包与终验包属于同一版本。
 
@@ -12,7 +12,7 @@
 |:--|:--|--:|:--|
 | [Fermat–Catalan (2, 3, 7)](L-goldbach-fct-cube7/) | 官方验收 · Accepted | 128 | [清单](L-goldbach-fct-cube7/SHA256SUMS) |
 | [Fermat–Catalan · dot](L-goldbach-fct-cube7-dot/) | 本地独立版本 · Local | 127 | [清单](L-goldbach-fct-cube7-dot/SHA256SUMS) |
-| [陈氏定理 · Chen](L-goldbach-alpoge-liu-chen-explicit-large-range/) | 本地条件性结论 · Conditional | 1,446 (ZIP) | [两份压缩包](L-goldbach-alpoge-liu-chen-explicit-large-range/packages/SHA256SUMS) |
+| [陈氏定理 · Chen](L-goldbach-alpoge-liu-chen-explicit-large-range/) | 本地条件性结论 · GRH assumption | 1,446 (ZIP) | [两份 ZIP 的校验清单](L-goldbach-alpoge-liu-chen-explicit-large-range/packages/SHA256SUMS) |
 | [Maynard 11/21](L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/) | 研究快照 · Snapshot | 229 | [清单](L-goldbach-maynard-2025-fixed-residue-11over21-convenient-divisors/SHA256SUMS) |
 | [广义 Fermat · x⁵ + y⁵ ≠ z¹⁷](L-goldbach-anon16-fermat5p17/) | 预检与审计 · Preflight | 106 | [清单](L-goldbach-anon16-fermat5p17/SHA256SUMS) |
 
