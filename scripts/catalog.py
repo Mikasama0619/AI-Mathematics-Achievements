@@ -116,6 +116,42 @@ def spreadsheet(rows):
     return buf.getvalue()
 
 
+def topic_page(rows):
+    by_gap = {row["gap"]: row for row in rows}
+    sections = {}
+    names = {}
+    with (ROOT / "catalog/topics.csv").open(encoding="utf-8", newline="") as source:
+        for item in csv.DictReader(source):
+            key = item["key"]
+            label = item["topic_zh"] + " · " + item["topic_en"]
+            if not re.fullmatch(r"[a-z-]+", key) or names.setdefault(key, label) != label:
+                raise ValueError(f"Inconsistent topic: {key}")
+            gap = item["gap"]
+            if gap not in by_gap:
+                raise ValueError(f"Unknown or repeated topic assignment: {gap}")
+            sections.setdefault(key, []).append(by_gap.pop(gap))
+    if by_gap:
+        raise ValueError("Missing topic assignments: " + ", ".join(by_gap))
+    out = ["# 数学主题 · Browse by subject", "",
+           "[首页 / Home](../README.md) · [核验状态 / Status](README.md) · [论文与证明 / Papers](papers.md)", "",
+           f"**{len(rows)} 项 · {len(sections)} 个主题**　点击标题打开 Lean 源码。用浏览器查找题号或英文关键词。", "",
+           "Each entry links to its Lean source. Refutations concern the stated lemma only.", "",
+           "| 主题 / Subject | 证明 / Proof | 反驳 / Refutation | 合计 / Total |", "|:--|--:|--:|--:|"]
+    for key, items in sections.items():
+        counts = Counter(row["kind"] for row in items)
+        out.append(f"| [{names[key]}](#{key}) | {counts['prove']} | {counts['refute']} | {len(items)} |")
+    for key, items in sections.items():
+        out.extend(["", f'<a id="{key}"></a>', "", "## " + names[key], "",
+                    "| 源码 / Source | 类型 / Type | 归档 / Status |", "|:--|:--|:--|"])
+        for row in items:
+            title = (row["title_zh"] + " · " + row["title_en"]).replace("|", "&#124;")
+            kind = {"prove": "证明", "refute": "反驳"}[row["kind"]]
+            group = row["group"]
+            out.append(f"| [{title}](../{row['repo_file']})<br>`{row['gap']}` | {kind} | [{GROUPS[group][0]}]({group}.md) |")
+        out.extend(["", "[↑ 主题导航 / Subjects](#top)"])
+    return "\n".join(out) + "\n"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Check without writing changes")
@@ -127,6 +163,7 @@ def main():
         raise ValueError("Expected one overview block in README.md")
     updated = re.sub(block, lambda m: m[1] + overview(rows) + "\n" + m[2], home, flags=re.DOTALL)
     outputs = {"README.md": updated, "catalog/records.csv": spreadsheet(rows)}
+    outputs["catalog/topics.md"] = topic_page(rows)
     for group in GROUPS:
         outputs[f"catalog/{group}.md"] = group_page(group, rows)
     changes = []
