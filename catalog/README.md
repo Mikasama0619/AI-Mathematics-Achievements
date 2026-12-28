@@ -2,7 +2,7 @@
 
 [← 首页](../README.md)　/　[检索全部常规题](records.csv)　/　[前沿项目](../goldbach/frontier-proofs/)
 
-[按数学主题浏览 · Subjects](topics.md)　/　[按论文作者浏览 · Papers](papers.md)
+[按数学主题浏览 · Subjects](topics.md)　/　[逐项题源与论文作者 · Sources and papers](papers.md)
 
 知道题号时，在 [CSV 总表](records.csv) 搜索完整的 `L-…` 编号、中文标题或 Lean 模块名。想直接读代码时，在下面的索引中点击题号。
 
@@ -28,7 +28,7 @@
 
 | 研究台 / Desk | 题目与摘要 / Entries | 源码 / Lean | 元数据 / Records |
 |:--|:--|:--|:--|
-| Goldbach | [按难度](../goldbach/difficulty/) · [多模块项目](../goldbach/frontier-proofs/) | [源码](../goldbach/lean/Conjectures/Goldbach/) | [JSON](../goldbach/records.json) |
+| Goldbach | [按行数](../goldbach/difficulty/) · [多模块项目](../goldbach/frontier-proofs/) | [源码](../goldbach/lean/Conjectures/Goldbach/) | [JSON](../goldbach/records.json) |
 | Triangle Log Saving | [证明](../triangle-log-saving/proofs.md) · [反驳](../triangle-log-saving/refutations.md) | [证明](../triangle-log-saving/lean/Conjectures/TriangleLogSaving/) · [反驳](../triangle-log-saving/lean/Conjectures/Cuts/) | [JSON](../triangle-log-saving/records.json) |
 | Twin Primes | [函数域反例](../twin-primes/) | [Cuts](../twin-primes/lean/Conjectures/Cuts/) | [JSON](../twin-primes/records.json) |
 | EH Moment Frontier | [独立复证](../eh-moment-frontier/) · [校验值](../eh-moment-frontier/SHA256SUMS) | [EH](../eh-moment-frontier/lean/Conjectures/EhMomentFrontier/) | [JSON](../eh-moment-frontier/records.json) |
@@ -53,4 +53,4 @@ python3 scripts/catalog.py
 python3 scripts/catalog.py --check
 ```
 
-[索引脚本](../scripts/catalog.py)从四份清单生成首页统计、主题索引、三张状态表及 CSV。`--check` 只读检查题号、模块路径、行数、已有源码摘要与生成结果。专题说明和前沿项目由作者单独维护。
+[索引脚本](../scripts/catalog.py)从四份清单生成首页统计、主题索引、三张状态表及 CSV。`--check` 只读检查题号、模块路径、行数、已有源码摘要与生成结果。[题源专栏](papers.md)由人工核对。新增记录时在对应的 `sources/` 页面补入题面、作者、资料及 Lean 范围，核对索引计数。没有可靠依据时保留待核标记。
