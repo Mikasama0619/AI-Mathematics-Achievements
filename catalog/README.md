@@ -2,6 +2,8 @@
 
 [← 首页](../README.md)　/　[检索全部常规题](records.csv)　/　[前沿项目](../goldbach/frontier-proofs/)
 
+[按数学主题浏览 · Subjects](topics.md)　/　[按论文作者浏览 · Papers](papers.md)
+
 知道题号时，在 [CSV 总表](records.csv) 搜索完整的 `L-…` 编号、中文标题或 Lean 模块名。想直接读代码时，在下面的索引中点击题号。
 
 *Search the CSV by task ID, title or Lean module. Select a task ID on any status page to open its source.*
@@ -18,7 +20,7 @@
 
 ## [原创定理 · Original theorems](../original-theorems/)
 
-[全球首创候选及优先权记录](../original-theorems/) · [独立研究分类](../independent/)
+[原创性评估及优先权记录](../original-theorems/) · [独立研究分类](../independent/)
 
 [代数数论 / 虚二次整环中的加法表示](../independent/algebraic-number-theory/quadratic-gap/) · 1 个项目，5 项 Lean 定理。独立核验记录与平台验收分列，不计入常规题总数。[源码](../independent/algebraic-number-theory/quadratic-gap/QuadraticGap.lean) · [核验摘录](../independent/algebraic-number-theory/quadratic-gap/audit.txt)
 
@@ -44,11 +46,11 @@
 
 ## 维护索引 · Maintenance
 
-新增常规题时，按原模块路径放入对应研究台的 `lean/`，补充该目录的 `records.json` 和双语专题页。在仓库根目录用 Python 3.9 或更高版本运行下列命令。
+新增常规题时，按原模块路径放入对应研究台的 `lean/`，补充该目录的 `records.json` 和双语专题页。在 [topics.csv](topics.csv) 为每个题号填写一条主题记录，沿用相同主题的英文键与双语名称。在仓库根目录用 Python 3.9 或更高版本运行下列命令。
 
 ```bash
 python3 scripts/catalog.py
 python3 scripts/catalog.py --check
 ```
 
-[索引脚本](../scripts/catalog.py)从四份清单生成首页统计、三张状态表及 CSV。`--check` 只读检查题号、模块路径、行数、已有源码摘要与生成结果。专题说明和前沿项目由作者单独维护。
+[索引脚本](../scripts/catalog.py)从四份清单生成首页统计、主题索引、三张状态表及 CSV。`--check` 只读检查题号、模块路径、行数、已有源码摘要与生成结果。专题说明和前沿项目由作者单独维护。
