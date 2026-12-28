@@ -23,7 +23,7 @@
 
 | 研究台 / Desk | 题数 | 索引 / Browse |
 |:--|--:|:--|
-| [强哥德巴赫猜想 · Goldbach](goldbach/) | **85** | [难度](goldbach/difficulty/) · [源码](goldbach/lean/) |
+| [强哥德巴赫猜想 · Goldbach](goldbach/) | **85** | [行数 / Lines](goldbach/difficulty/) · [源码](goldbach/lean/) |
 | [单点零点分析 · Triangle Log Saving](triangle-log-saving/) | **24** | [证明](triangle-log-saving/proofs.md) · [反驳](triangle-log-saving/refutations.md) |
 | [孪生素数 · Twin Primes](twin-primes/) | **2** | [函数域反例](twin-primes/README.md) |
 | [EH 矩 · EH Moment Frontier](eh-moment-frontier/) | **9** | [复证](eh-moment-frontier/README.md) · [校验](eh-moment-frontier/SHA256SUMS) |
@@ -37,7 +37,7 @@
 
 ## 从哪里读起 · Reading paths
 
-- **第一次读 Lean**　从 [Turán 极值度与 Mantel 阈值](goldbach/lean/Conjectures/Goldbach/SynthB50TuranDegreeForcingAndMantelThreshold.lean) 的 30 行证明开始，再按 [五档难度](goldbach/difficulty/) 选题。
+- **第一次读 Lean**　从 [Turán 极值度与 Mantel 阈值](goldbach/lean/Conjectures/Goldbach/SynthB50TuranDegreeForcingAndMantelThreshold.lean) 的 30 行证明开始，再按 [源码行数](goldbach/difficulty/) 选题。
 - **想看一个反例**　[特征 3 下的截断欧拉积](twin-primes/) 把等式两边分别算成 3/2 和 1。反例针对指定引理，孪生素数猜想仍然开放。
 - **想看多模块证明**　[Fermat–Catalan (2, 3, 7)](goldbach/frontier-proofs/L-goldbach-fct-cube7/) 将 128 个模块汇入一个显式上界。官方编译与独立内核重放均通过，获 **1,488 分**。
 
